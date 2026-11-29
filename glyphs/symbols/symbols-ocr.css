@@ -1,0 +1,92 @@
+@layer optical-character-recognition {
+:root {
+--ocr-amount-of-check:'\2447';
+--ocr-belt-buckle:'\2444';
+--ocr-bow-tie:'\2445';
+--ocr-branch-bank-identification:'\2446';
+--ocr-chair:'\2441';
+--ocr-customer-account-number:'\2449';
+--ocr-dash:'\2448';
+--ocr-double-backslash:'\244A';
+--ocr-fork:'\2442';
+--ocr-hook:'\2440';
+--ocr-inverted-fork:'\2443';
+}
+
+
+
+.ocr-amount-of-check::before, .ocr-amount-of-check-before::before{ content:var(--ocr-amount-of-check)}
+.ocr-amount-of-check-after::after{content:var(--ocr-amount-of-check)}
+.ocr-amount-of-check-both::after, .ocr-amount-of-check-both::before {content:var(--ocr-amount-of-check)}
+.ocr-amount-of-check-list { list-style: var(--ocr-amount-of-check)}
+
+
+
+.ocr-belt-buckle::before, .ocr-belt-buckle-before::before{ content:var(--ocr-belt-buckle)}
+.ocr-belt-buckle-after::after{content:var(--ocr-belt-buckle)}
+.ocr-belt-buckle-both::after, .ocr-belt-buckle-both::before {content:var(--ocr-belt-buckle)}
+.ocr-belt-buckle-list { list-style: var(--ocr-belt-buckle)}
+
+
+
+.ocr-bow-tie::before, .ocr-bow-tie-before::before{ content:var(--ocr-bow-tie)}
+.ocr-bow-tie-after::after{content:var(--ocr-bow-tie)}
+.ocr-bow-tie-both::after, .ocr-bow-tie-both::before {content:var(--ocr-bow-tie)}
+.ocr-bow-tie-list { list-style: var(--ocr-bow-tie)}
+
+
+
+.ocr-branch-bank-identification::before, .ocr-branch-bank-identification-before::before{ content:var(--ocr-branch-bank-identification)}
+.ocr-branch-bank-identification-after::after{content:var(--ocr-branch-bank-identification)}
+.ocr-branch-bank-identification-both::after, .ocr-branch-bank-identification-both::before {content:var(--ocr-branch-bank-identification)}
+.ocr-branch-bank-identification-list { list-style: var(--ocr-branch-bank-identification)}
+
+
+
+.ocr-chair::before, .ocr-chair-before::before{ content:var(--ocr-chair)}
+.ocr-chair-after::after{content:var(--ocr-chair)}
+.ocr-chair-both::after, .ocr-chair-both::before {content:var(--ocr-chair)}
+.ocr-chair-list { list-style: var(--ocr-chair)}
+
+
+
+.ocr-customer-account-number::before, .ocr-customer-account-number-before::before{ content:var(--ocr-customer-account-number)}
+.ocr-customer-account-number-after::after{content:var(--ocr-customer-account-number)}
+.ocr-customer-account-number-both::after, .ocr-customer-account-number-both::before {content:var(--ocr-customer-account-number)}
+.ocr-customer-account-number-list { list-style: var(--ocr-customer-account-number)}
+
+
+
+.ocr-dash::before, .ocr-dash-before::before{ content:var(--ocr-dash)}
+.ocr-dash-after::after{content:var(--ocr-dash)}
+.ocr-dash-both::after, .ocr-dash-both::before {content:var(--ocr-dash)}
+.ocr-dash-list { list-style: var(--ocr-dash)}
+
+
+
+.ocr-double-backslash::before, .ocr-double-backslash-before::before{ content:var(--ocr-double-backslash)}
+.ocr-double-backslash-after::after{content:var(--ocr-double-backslash)}
+.ocr-double-backslash-both::after, .ocr-double-backslash-both::before {content:var(--ocr-double-backslash)}
+.ocr-double-backslash-list { list-style: var(--ocr-double-backslash)}
+
+
+
+.ocr-fork::before, .ocr-fork-before::before{ content:var(--ocr-fork)}
+.ocr-fork-after::after{content:var(--ocr-fork)}
+.ocr-fork-both::after, .ocr-fork-both::before {content:var(--ocr-fork)}
+.ocr-fork-list { list-style: var(--ocr-fork)}
+
+
+
+.ocr-hook::before, .ocr-hook-before::before{ content:var(--ocr-hook)}
+.ocr-hook-after::after{content:var(--ocr-hook)}
+.ocr-hook-both::after, .ocr-hook-both::before {content:var(--ocr-hook)}
+.ocr-hook-list { list-style: var(--ocr-hook)}
+
+
+
+.ocr-inverted-fork::before, .ocr-inverted-fork-before::before{ content:var(--ocr-inverted-fork)}
+.ocr-inverted-fork-after::after{content:var(--ocr-inverted-fork)}
+.ocr-inverted-fork-both::after, .ocr-inverted-fork-both::before {content:var(--ocr-inverted-fork)}
+.ocr-inverted-fork-list { list-style: var(--ocr-inverted-fork)}
+}

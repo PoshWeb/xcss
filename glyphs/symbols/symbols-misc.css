@@ -1,0 +1,2052 @@
+@layer miscellaneous-symbols {
+:root {
+--adi-shakti:'\262C';
+--alembic:'\2697';
+--alternate-one-way-left-way-traffic:'\26D5';
+--anchor:'\2693';
+--ankh:'\2625';
+--aquarius:'\2652';
+--aries:'\2648';
+--ascending-node:'\260A';
+--astronomical-symbol-for-uranus:'\26E2';
+--atom-symbol:'\269B';
+--ballot-box:'\2610';
+--ballot-box-with-check:'\2611';
+--ballot-box-with-x:'\2612';
+--baseball:'\26BE';
+--beamed-eighth-notes:'\266B';
+--beamed-sixteenth-notes:'\266C';
+--biohazard-sign:'\2623';
+--black-chess-bishop:'\265D';
+--black-chess-king:'\265A';
+--black-chess-knight:'\265E';
+--black-chess-pawn:'\265F';
+--black-chess-queen:'\265B';
+--black-chess-rook:'\265C';
+--black-circle-with-two-white-dots:'\2689';
+--black-circle-with-white-dot-right:'\2688';
+--black-club-suit:'\2663';
+--black-cross-on-shield:'\26E8';
+--black-diamond-suit:'\2666';
+--black-draughts-king:'\26C3';
+--black-draughts-man:'\26C2';
+--black-flag:'\2691';
+--black-heart-suit:'\2665';
+--black-left-lane-merge:'\26D8';
+--black-left-pointing-index:'\261A';
+--black-moon-lilith:'\26B8';
+--black-right-pointing-index:'\261B';
+--black-shogi-piece:'\2617';
+--black-smiling-face:'\263B';
+--black-snowman:'\26C7';
+--black-spade-suit:'\2660';
+--black-star:'\2605';
+--black-sun-with-rays:'\2600';
+--black-telephone:'\260E';
+--black-truck:'\26DF';
+--black-two-way-left-way-traffic:'\26D6';
+--black-universal-recycling-symbol:'\267B';
+--caduceus:'\2624';
+--cancer:'\264B';
+--capricorn:'\2651';
+--car-sliding:'\26D0';
+--castle:'\26EB';
+--caution-sign:'\2621';
+--ceres:'\26B3';
+--chains:'\26D3';
+--chi-rho:'\2627';
+--chiron:'\26B7';
+--church:'\26EA';
+--circled-crossing-lanes:'\26D2';
+--cloud:'\2601';
+--coffin:'\26B0';
+--comet:'\2604';
+--conjunction:'\260C';
+--cross-of-jerusalem:'\2629';
+--cross-of-lorraine:'\2628';
+--crossed-swords:'\2694';
+--crossing-lanes:'\26CC';
+--cup-on-black-square:'\26FE';
+--descending-node:'\260B';
+--die-face-1:'\2680';
+--die-face-2:'\2681';
+--die-face-3:'\2682';
+--die-face-4:'\2683';
+--die-face-5:'\2684';
+--die-face-6:'\2685';
+--digram-for-greater-yang:'\268C';
+--digram-for-greater-yin:'\268F';
+--digram-for-lesser-yang:'\268E';
+--digram-for-lesser-yin:'\268D';
+--disabled-car:'\26CD';
+--divorce-symbol:'\26AE';
+--doubled-female-sign:'\26A2';
+--doubled-male-sign:'\26A3';
+--drive-slow-sign:'\26DA';
+--earth:'\2641';
+--east-syriac-cross:'\2671';
+--eighth-note:'\266A';
+--falling-diagonal-in-white-circle-in-black-square:'\26DE';
+--farsi-symbol:'\262B';
+--female-sign:'\2640';
+--ferry:'\26F4';
+--first-quarter-moon:'\263D';
+--flag-in-hole:'\26F3';
+--fleur-de-lis:'\269C';
+--flower:'\2698';
+--fountain:'\26F2';
+--fuel-pump:'\26FD';
+--funeral-urn:'\26B1';
+--gear:'\2699';
+--gear-with-handles:'\26EE';
+--gear-without-hub:'\26ED';
+--gemini:'\264A';
+--hammer-and-pick:'\2692';
+--hammer-and-sickle:'\262D';
+--headstone-graveyard-symbol:'\26FC';
+--heavy-circle-with-stroke-and-two-dots-above:'\26E3';
+--heavy-white-down-pointing-triangle:'\26DB';
+--helmet-with-white-cross:'\26D1';
+--high-voltage-sign:'\26A1';
+--historic-site:'\26EC';
+--horizontal-male-with-stroke-sign:'\26A9';
+--hot-beverage:'\2615';
+--hot-springs:'\2668';
+--ice-skate:'\26F8';
+--interlocked-female-and-male-sign:'\26A4';
+--inverted-pentagram:'\26E7';
+--japanese-bank-symbol:'\26FB';
+--juno:'\26B5';
+--jupiter:'\2643';
+--last-quarter-moon:'\263E';
+--left-closed-entry:'\26DC';
+--left-handed-interlaced-pentagram:'\26E6';
+--leo:'\264C';
+--libra:'\264E';
+--lightning:'\2607';
+--male-and-female-sign:'\26A5';
+--male-sign:'\2642';
+--male-with-stroke-and-male-and-female-sign:'\26A7';
+--male-with-stroke-sign:'\26A6';
+--map-symbol-for-lighthouse:'\26EF';
+--marriage-symbol:'\26AD';
+--medium-black-circle:'\26AB';
+--medium-small-white-circle:'\26AC';
+--medium-white-circle:'\26AA';
+--mercury:'\263F';
+--monogram-for-yang:'\268A';
+--monogram-for-yin:'\268B';
+--mountain:'\26F0';
+--music-flat-sign:'\266D';
+--music-natural-sign:'\266E';
+--music-sharp-sign:'\266F';
+--neptune:'\2646';
+--neuter:'\26B2';
+--no-entry:'\26D4';
+--ophiuchus:'\26CE';
+--opposition:'\260D';
+--orthodox-cross:'\2626';
+--outlined-white-star:'\269D';
+--pallas:'\26B4';
+--partially-recycled-paper-symbol:'\267D';
+--peace-symbol:'\262E';
+--pentagram:'\26E4';
+--permanent-paper-sign:'\267E';
+--person-with-ball:'\26F9';
+--pick:'\26CF';
+--pisces:'\2653';
+--pluto:'\2647';
+--quarter-note:'\2669';
+--quincunx:'\26BB';
+--radioactive-sign:'\2622';
+--rain:'\26C6';
+--recycled-paper-symbol:'\267C';
+--recycling-symbol-for-generic-materials:'\267A';
+--recycling-symbol-for-type-1-plastics:'\2673';
+--recycling-symbol-for-type-2-plastics:'\2674';
+--recycling-symbol-for-type-3-plastics:'\2675';
+--recycling-symbol-for-type-4-plastics:'\2676';
+--recycling-symbol-for-type-5-plastics:'\2677';
+--recycling-symbol-for-type-6-plastics:'\2678';
+--recycling-symbol-for-type-7-plastics:'\2679';
+--restricted-left-entry-1:'\26E0';
+--restricted-left-entry-2:'\26E1';
+--reversed-rotated-floral-heart-bullet:'\2619';
+--right-handed-interlaced-pentagram:'\26E5';
+--sagittarius:'\2650';
+--sailboat:'\26F5';
+--saltire:'\2613';
+--saturn:'\2644';
+--scales:'\2696';
+--scorpius:'\264F';
+--semisextile:'\26BA';
+--sesquiquadrate:'\26BC';
+--sextile:'\26B9';
+--shamrock:'\2618';
+--shinto-shrine:'\26E9';
+--skier:'\26F7';
+--skull-and-crossbones:'\2620';
+--snowman:'\2603';
+--snowman-without-snow:'\26C4';
+--soccer-ball:'\26BD';
+--square-four-corners:'\26F6';
+--squared-key:'\26BF';
+--squared-saltire:'\26DD';
+--staff-of-aesculapius:'\2695';
+--staff-of-hermes:'\269A';
+--star-and-crescent:'\262A';
+--sun:'\2609';
+--sun-behind-cloud:'\26C5';
+--taurus:'\2649';
+--tent:'\26FA';
+--three-lines-converging-left:'\269F';
+--three-lines-converging-right:'\269E';
+--thunder-cloud-and-rain:'\26C8';
+--thunderstorm:'\2608';
+--trigram-for-earth:'\2637';
+--trigram-for-fire:'\2632';
+--trigram-for-heaven:'\2630';
+--trigram-for-lake:'\2631';
+--trigram-for-mountain:'\2636';
+--trigram-for-thunder:'\2633';
+--trigram-for-water:'\2635';
+--trigram-for-wind:'\2634';
+--turned-black-shogi-piece:'\26CA';
+--turned-white-shogi-piece:'\26C9';
+--umbrella:'\2602';
+--umbrella-on-ground:'\26F1';
+--umbrella-with-rain-drops:'\2614';
+--universal-recycling-symbol:'\2672';
+--unmarried-partnership-symbol:'\26AF';
+--uranus:'\2645';
+--vertical-male-with-stroke-sign:'\26A8';
+--vesta:'\26B6';
+--virgo:'\264D';
+--warning-sign:'\26A0';
+--west-syriac-cross:'\2670';
+--wheel-of-dharma:'\2638';
+--wheelchair-symbol:'\267F';
+--white-chess-bishop:'\2657';
+--white-chess-king:'\2654';
+--white-chess-knight:'\2658';
+--white-chess-pawn:'\2659';
+--white-chess-queen:'\2655';
+--white-chess-rook:'\2656';
+--white-circle-with-dot-right:'\2686';
+--white-circle-with-two-dots:'\2687';
+--white-club-suit:'\2667';
+--white-diamond-in-square:'\26CB';
+--white-diamond-suit:'\2662';
+--white-down-pointing-index:'\261F';
+--white-draughts-king:'\26C1';
+--white-draughts-man:'\26C0';
+--white-flag:'\2690';
+--white-flag-with-horizontal-middle-black-stripe:'\26FF';
+--white-frowning-face:'\2639';
+--white-heart-suit:'\2661';
+--white-left-lane-merge:'\26D9';
+--white-left-pointing-index:'\261C';
+--white-right-pointing-index:'\261E';
+--white-shogi-piece:'\2616';
+--white-smiling-face:'\263A';
+--white-spade-suit:'\2664';
+--white-star:'\2606';
+--white-sun-with-rays:'\263C';
+--white-telephone:'\260F';
+--white-two-way-left-way-traffic:'\26D7';
+--white-up-pointing-index:'\261D';
+--yin-yang:'\262F';
+}
+
+
+
+.adi-shakti::before, .adi-shakti-before::before{ content:var(--adi-shakti)}
+.adi-shakti-after::after{content:var(--adi-shakti)}
+.adi-shakti-both::after, .adi-shakti-both::before {content:var(--adi-shakti)}
+.adi-shakti-list { list-style: var(--adi-shakti)}
+
+
+
+.alembic::before, .alembic-before::before{ content:var(--alembic)}
+.alembic-after::after{content:var(--alembic)}
+.alembic-both::after, .alembic-both::before {content:var(--alembic)}
+.alembic-list { list-style: var(--alembic)}
+
+
+
+.alternate-one-way-left-way-traffic::before, .alternate-one-way-left-way-traffic-before::before{ content:var(--alternate-one-way-left-way-traffic)}
+.alternate-one-way-left-way-traffic-after::after{content:var(--alternate-one-way-left-way-traffic)}
+.alternate-one-way-left-way-traffic-both::after, .alternate-one-way-left-way-traffic-both::before {content:var(--alternate-one-way-left-way-traffic)}
+.alternate-one-way-left-way-traffic-list { list-style: var(--alternate-one-way-left-way-traffic)}
+
+
+
+.anchor::before, .anchor-before::before{ content:var(--anchor)}
+.anchor-after::after{content:var(--anchor)}
+.anchor-both::after, .anchor-both::before {content:var(--anchor)}
+.anchor-list { list-style: var(--anchor)}
+
+
+
+.ankh::before, .ankh-before::before{ content:var(--ankh)}
+.ankh-after::after{content:var(--ankh)}
+.ankh-both::after, .ankh-both::before {content:var(--ankh)}
+.ankh-list { list-style: var(--ankh)}
+
+
+
+.aquarius::before, .aquarius-before::before{ content:var(--aquarius)}
+.aquarius-after::after{content:var(--aquarius)}
+.aquarius-both::after, .aquarius-both::before {content:var(--aquarius)}
+.aquarius-list { list-style: var(--aquarius)}
+
+
+
+.aries::before, .aries-before::before{ content:var(--aries)}
+.aries-after::after{content:var(--aries)}
+.aries-both::after, .aries-both::before {content:var(--aries)}
+.aries-list { list-style: var(--aries)}
+
+
+
+.ascending-node::before, .ascending-node-before::before{ content:var(--ascending-node)}
+.ascending-node-after::after{content:var(--ascending-node)}
+.ascending-node-both::after, .ascending-node-both::before {content:var(--ascending-node)}
+.ascending-node-list { list-style: var(--ascending-node)}
+
+
+
+.astronomical-symbol-for-uranus::before, .astronomical-symbol-for-uranus-before::before{ content:var(--astronomical-symbol-for-uranus)}
+.astronomical-symbol-for-uranus-after::after{content:var(--astronomical-symbol-for-uranus)}
+.astronomical-symbol-for-uranus-both::after, .astronomical-symbol-for-uranus-both::before {content:var(--astronomical-symbol-for-uranus)}
+.astronomical-symbol-for-uranus-list { list-style: var(--astronomical-symbol-for-uranus)}
+
+
+
+.atom-symbol::before, .atom-symbol-before::before{ content:var(--atom-symbol)}
+.atom-symbol-after::after{content:var(--atom-symbol)}
+.atom-symbol-both::after, .atom-symbol-both::before {content:var(--atom-symbol)}
+.atom-symbol-list { list-style: var(--atom-symbol)}
+
+
+
+.ballot-box::before, .ballot-box-before::before{ content:var(--ballot-box)}
+.ballot-box-after::after{content:var(--ballot-box)}
+.ballot-box-both::after, .ballot-box-both::before {content:var(--ballot-box)}
+.ballot-box-list { list-style: var(--ballot-box)}
+
+
+
+.ballot-box-with-check::before, .ballot-box-with-check-before::before{ content:var(--ballot-box-with-check)}
+.ballot-box-with-check-after::after{content:var(--ballot-box-with-check)}
+.ballot-box-with-check-both::after, .ballot-box-with-check-both::before {content:var(--ballot-box-with-check)}
+.ballot-box-with-check-list { list-style: var(--ballot-box-with-check)}
+
+
+
+.ballot-box-with-x::before, .ballot-box-with-x-before::before{ content:var(--ballot-box-with-x)}
+.ballot-box-with-x-after::after{content:var(--ballot-box-with-x)}
+.ballot-box-with-x-both::after, .ballot-box-with-x-both::before {content:var(--ballot-box-with-x)}
+.ballot-box-with-x-list { list-style: var(--ballot-box-with-x)}
+
+
+
+.baseball::before, .baseball-before::before{ content:var(--baseball)}
+.baseball-after::after{content:var(--baseball)}
+.baseball-both::after, .baseball-both::before {content:var(--baseball)}
+.baseball-list { list-style: var(--baseball)}
+
+
+
+.beamed-eighth-notes::before, .beamed-eighth-notes-before::before{ content:var(--beamed-eighth-notes)}
+.beamed-eighth-notes-after::after{content:var(--beamed-eighth-notes)}
+.beamed-eighth-notes-both::after, .beamed-eighth-notes-both::before {content:var(--beamed-eighth-notes)}
+.beamed-eighth-notes-list { list-style: var(--beamed-eighth-notes)}
+
+
+
+.beamed-sixteenth-notes::before, .beamed-sixteenth-notes-before::before{ content:var(--beamed-sixteenth-notes)}
+.beamed-sixteenth-notes-after::after{content:var(--beamed-sixteenth-notes)}
+.beamed-sixteenth-notes-both::after, .beamed-sixteenth-notes-both::before {content:var(--beamed-sixteenth-notes)}
+.beamed-sixteenth-notes-list { list-style: var(--beamed-sixteenth-notes)}
+
+
+
+.biohazard-sign::before, .biohazard-sign-before::before{ content:var(--biohazard-sign)}
+.biohazard-sign-after::after{content:var(--biohazard-sign)}
+.biohazard-sign-both::after, .biohazard-sign-both::before {content:var(--biohazard-sign)}
+.biohazard-sign-list { list-style: var(--biohazard-sign)}
+
+
+
+.black-chess-bishop::before, .black-chess-bishop-before::before{ content:var(--black-chess-bishop)}
+.black-chess-bishop-after::after{content:var(--black-chess-bishop)}
+.black-chess-bishop-both::after, .black-chess-bishop-both::before {content:var(--black-chess-bishop)}
+.black-chess-bishop-list { list-style: var(--black-chess-bishop)}
+
+
+
+.black-chess-king::before, .black-chess-king-before::before{ content:var(--black-chess-king)}
+.black-chess-king-after::after{content:var(--black-chess-king)}
+.black-chess-king-both::after, .black-chess-king-both::before {content:var(--black-chess-king)}
+.black-chess-king-list { list-style: var(--black-chess-king)}
+
+
+
+.black-chess-knight::before, .black-chess-knight-before::before{ content:var(--black-chess-knight)}
+.black-chess-knight-after::after{content:var(--black-chess-knight)}
+.black-chess-knight-both::after, .black-chess-knight-both::before {content:var(--black-chess-knight)}
+.black-chess-knight-list { list-style: var(--black-chess-knight)}
+
+
+
+.black-chess-pawn::before, .black-chess-pawn-before::before{ content:var(--black-chess-pawn)}
+.black-chess-pawn-after::after{content:var(--black-chess-pawn)}
+.black-chess-pawn-both::after, .black-chess-pawn-both::before {content:var(--black-chess-pawn)}
+.black-chess-pawn-list { list-style: var(--black-chess-pawn)}
+
+
+
+.black-chess-queen::before, .black-chess-queen-before::before{ content:var(--black-chess-queen)}
+.black-chess-queen-after::after{content:var(--black-chess-queen)}
+.black-chess-queen-both::after, .black-chess-queen-both::before {content:var(--black-chess-queen)}
+.black-chess-queen-list { list-style: var(--black-chess-queen)}
+
+
+
+.black-chess-rook::before, .black-chess-rook-before::before{ content:var(--black-chess-rook)}
+.black-chess-rook-after::after{content:var(--black-chess-rook)}
+.black-chess-rook-both::after, .black-chess-rook-both::before {content:var(--black-chess-rook)}
+.black-chess-rook-list { list-style: var(--black-chess-rook)}
+
+
+
+.black-circle-with-two-white-dots::before, .black-circle-with-two-white-dots-before::before{ content:var(--black-circle-with-two-white-dots)}
+.black-circle-with-two-white-dots-after::after{content:var(--black-circle-with-two-white-dots)}
+.black-circle-with-two-white-dots-both::after, .black-circle-with-two-white-dots-both::before {content:var(--black-circle-with-two-white-dots)}
+.black-circle-with-two-white-dots-list { list-style: var(--black-circle-with-two-white-dots)}
+
+
+
+.black-circle-with-white-dot-right::before, .black-circle-with-white-dot-right-before::before{ content:var(--black-circle-with-white-dot-right)}
+.black-circle-with-white-dot-right-after::after{content:var(--black-circle-with-white-dot-right)}
+.black-circle-with-white-dot-right-both::after, .black-circle-with-white-dot-right-both::before {content:var(--black-circle-with-white-dot-right)}
+.black-circle-with-white-dot-right-list { list-style: var(--black-circle-with-white-dot-right)}
+
+
+
+.black-club-suit::before, .black-club-suit-before::before{ content:var(--black-club-suit)}
+.black-club-suit-after::after{content:var(--black-club-suit)}
+.black-club-suit-both::after, .black-club-suit-both::before {content:var(--black-club-suit)}
+.black-club-suit-list { list-style: var(--black-club-suit)}
+
+
+
+.black-cross-on-shield::before, .black-cross-on-shield-before::before{ content:var(--black-cross-on-shield)}
+.black-cross-on-shield-after::after{content:var(--black-cross-on-shield)}
+.black-cross-on-shield-both::after, .black-cross-on-shield-both::before {content:var(--black-cross-on-shield)}
+.black-cross-on-shield-list { list-style: var(--black-cross-on-shield)}
+
+
+
+.black-diamond-suit::before, .black-diamond-suit-before::before{ content:var(--black-diamond-suit)}
+.black-diamond-suit-after::after{content:var(--black-diamond-suit)}
+.black-diamond-suit-both::after, .black-diamond-suit-both::before {content:var(--black-diamond-suit)}
+.black-diamond-suit-list { list-style: var(--black-diamond-suit)}
+
+
+
+.black-draughts-king::before, .black-draughts-king-before::before{ content:var(--black-draughts-king)}
+.black-draughts-king-after::after{content:var(--black-draughts-king)}
+.black-draughts-king-both::after, .black-draughts-king-both::before {content:var(--black-draughts-king)}
+.black-draughts-king-list { list-style: var(--black-draughts-king)}
+
+
+
+.black-draughts-man::before, .black-draughts-man-before::before{ content:var(--black-draughts-man)}
+.black-draughts-man-after::after{content:var(--black-draughts-man)}
+.black-draughts-man-both::after, .black-draughts-man-both::before {content:var(--black-draughts-man)}
+.black-draughts-man-list { list-style: var(--black-draughts-man)}
+
+
+
+.black-flag::before, .black-flag-before::before{ content:var(--black-flag)}
+.black-flag-after::after{content:var(--black-flag)}
+.black-flag-both::after, .black-flag-both::before {content:var(--black-flag)}
+.black-flag-list { list-style: var(--black-flag)}
+
+
+
+.black-heart-suit::before, .black-heart-suit-before::before{ content:var(--black-heart-suit)}
+.black-heart-suit-after::after{content:var(--black-heart-suit)}
+.black-heart-suit-both::after, .black-heart-suit-both::before {content:var(--black-heart-suit)}
+.black-heart-suit-list { list-style: var(--black-heart-suit)}
+
+
+
+.black-left-lane-merge::before, .black-left-lane-merge-before::before{ content:var(--black-left-lane-merge)}
+.black-left-lane-merge-after::after{content:var(--black-left-lane-merge)}
+.black-left-lane-merge-both::after, .black-left-lane-merge-both::before {content:var(--black-left-lane-merge)}
+.black-left-lane-merge-list { list-style: var(--black-left-lane-merge)}
+
+
+
+.black-left-pointing-index::before, .black-left-pointing-index-before::before{ content:var(--black-left-pointing-index)}
+.black-left-pointing-index-after::after{content:var(--black-left-pointing-index)}
+.black-left-pointing-index-both::after, .black-left-pointing-index-both::before {content:var(--black-left-pointing-index)}
+.black-left-pointing-index-list { list-style: var(--black-left-pointing-index)}
+
+
+
+.black-moon-lilith::before, .black-moon-lilith-before::before{ content:var(--black-moon-lilith)}
+.black-moon-lilith-after::after{content:var(--black-moon-lilith)}
+.black-moon-lilith-both::after, .black-moon-lilith-both::before {content:var(--black-moon-lilith)}
+.black-moon-lilith-list { list-style: var(--black-moon-lilith)}
+
+
+
+.black-right-pointing-index::before, .black-right-pointing-index-before::before{ content:var(--black-right-pointing-index)}
+.black-right-pointing-index-after::after{content:var(--black-right-pointing-index)}
+.black-right-pointing-index-both::after, .black-right-pointing-index-both::before {content:var(--black-right-pointing-index)}
+.black-right-pointing-index-list { list-style: var(--black-right-pointing-index)}
+
+
+
+.black-shogi-piece::before, .black-shogi-piece-before::before{ content:var(--black-shogi-piece)}
+.black-shogi-piece-after::after{content:var(--black-shogi-piece)}
+.black-shogi-piece-both::after, .black-shogi-piece-both::before {content:var(--black-shogi-piece)}
+.black-shogi-piece-list { list-style: var(--black-shogi-piece)}
+
+
+
+.black-smiling-face::before, .black-smiling-face-before::before{ content:var(--black-smiling-face)}
+.black-smiling-face-after::after{content:var(--black-smiling-face)}
+.black-smiling-face-both::after, .black-smiling-face-both::before {content:var(--black-smiling-face)}
+.black-smiling-face-list { list-style: var(--black-smiling-face)}
+
+
+
+.black-snowman::before, .black-snowman-before::before{ content:var(--black-snowman)}
+.black-snowman-after::after{content:var(--black-snowman)}
+.black-snowman-both::after, .black-snowman-both::before {content:var(--black-snowman)}
+.black-snowman-list { list-style: var(--black-snowman)}
+
+
+
+.black-spade-suit::before, .black-spade-suit-before::before{ content:var(--black-spade-suit)}
+.black-spade-suit-after::after{content:var(--black-spade-suit)}
+.black-spade-suit-both::after, .black-spade-suit-both::before {content:var(--black-spade-suit)}
+.black-spade-suit-list { list-style: var(--black-spade-suit)}
+
+
+
+.black-star::before, .black-star-before::before{ content:var(--black-star)}
+.black-star-after::after{content:var(--black-star)}
+.black-star-both::after, .black-star-both::before {content:var(--black-star)}
+.black-star-list { list-style: var(--black-star)}
+
+
+
+.black-sun-with-rays::before, .black-sun-with-rays-before::before{ content:var(--black-sun-with-rays)}
+.black-sun-with-rays-after::after{content:var(--black-sun-with-rays)}
+.black-sun-with-rays-both::after, .black-sun-with-rays-both::before {content:var(--black-sun-with-rays)}
+.black-sun-with-rays-list { list-style: var(--black-sun-with-rays)}
+
+
+
+.black-telephone::before, .black-telephone-before::before{ content:var(--black-telephone)}
+.black-telephone-after::after{content:var(--black-telephone)}
+.black-telephone-both::after, .black-telephone-both::before {content:var(--black-telephone)}
+.black-telephone-list { list-style: var(--black-telephone)}
+
+
+
+.black-truck::before, .black-truck-before::before{ content:var(--black-truck)}
+.black-truck-after::after{content:var(--black-truck)}
+.black-truck-both::after, .black-truck-both::before {content:var(--black-truck)}
+.black-truck-list { list-style: var(--black-truck)}
+
+
+
+.black-two-way-left-way-traffic::before, .black-two-way-left-way-traffic-before::before{ content:var(--black-two-way-left-way-traffic)}
+.black-two-way-left-way-traffic-after::after{content:var(--black-two-way-left-way-traffic)}
+.black-two-way-left-way-traffic-both::after, .black-two-way-left-way-traffic-both::before {content:var(--black-two-way-left-way-traffic)}
+.black-two-way-left-way-traffic-list { list-style: var(--black-two-way-left-way-traffic)}
+
+
+
+.black-universal-recycling-symbol::before, .black-universal-recycling-symbol-before::before{ content:var(--black-universal-recycling-symbol)}
+.black-universal-recycling-symbol-after::after{content:var(--black-universal-recycling-symbol)}
+.black-universal-recycling-symbol-both::after, .black-universal-recycling-symbol-both::before {content:var(--black-universal-recycling-symbol)}
+.black-universal-recycling-symbol-list { list-style: var(--black-universal-recycling-symbol)}
+
+
+
+.caduceus::before, .caduceus-before::before{ content:var(--caduceus)}
+.caduceus-after::after{content:var(--caduceus)}
+.caduceus-both::after, .caduceus-both::before {content:var(--caduceus)}
+.caduceus-list { list-style: var(--caduceus)}
+
+
+
+.cancer::before, .cancer-before::before{ content:var(--cancer)}
+.cancer-after::after{content:var(--cancer)}
+.cancer-both::after, .cancer-both::before {content:var(--cancer)}
+.cancer-list { list-style: var(--cancer)}
+
+
+
+.capricorn::before, .capricorn-before::before{ content:var(--capricorn)}
+.capricorn-after::after{content:var(--capricorn)}
+.capricorn-both::after, .capricorn-both::before {content:var(--capricorn)}
+.capricorn-list { list-style: var(--capricorn)}
+
+
+
+.car-sliding::before, .car-sliding-before::before{ content:var(--car-sliding)}
+.car-sliding-after::after{content:var(--car-sliding)}
+.car-sliding-both::after, .car-sliding-both::before {content:var(--car-sliding)}
+.car-sliding-list { list-style: var(--car-sliding)}
+
+
+
+.castle::before, .castle-before::before{ content:var(--castle)}
+.castle-after::after{content:var(--castle)}
+.castle-both::after, .castle-both::before {content:var(--castle)}
+.castle-list { list-style: var(--castle)}
+
+
+
+.caution-sign::before, .caution-sign-before::before{ content:var(--caution-sign)}
+.caution-sign-after::after{content:var(--caution-sign)}
+.caution-sign-both::after, .caution-sign-both::before {content:var(--caution-sign)}
+.caution-sign-list { list-style: var(--caution-sign)}
+
+
+
+.ceres::before, .ceres-before::before{ content:var(--ceres)}
+.ceres-after::after{content:var(--ceres)}
+.ceres-both::after, .ceres-both::before {content:var(--ceres)}
+.ceres-list { list-style: var(--ceres)}
+
+
+
+.chains::before, .chains-before::before{ content:var(--chains)}
+.chains-after::after{content:var(--chains)}
+.chains-both::after, .chains-both::before {content:var(--chains)}
+.chains-list { list-style: var(--chains)}
+
+
+
+.chi-rho::before, .chi-rho-before::before{ content:var(--chi-rho)}
+.chi-rho-after::after{content:var(--chi-rho)}
+.chi-rho-both::after, .chi-rho-both::before {content:var(--chi-rho)}
+.chi-rho-list { list-style: var(--chi-rho)}
+
+
+
+.chiron::before, .chiron-before::before{ content:var(--chiron)}
+.chiron-after::after{content:var(--chiron)}
+.chiron-both::after, .chiron-both::before {content:var(--chiron)}
+.chiron-list { list-style: var(--chiron)}
+
+
+
+.church::before, .church-before::before{ content:var(--church)}
+.church-after::after{content:var(--church)}
+.church-both::after, .church-both::before {content:var(--church)}
+.church-list { list-style: var(--church)}
+
+
+
+.circled-crossing-lanes::before, .circled-crossing-lanes-before::before{ content:var(--circled-crossing-lanes)}
+.circled-crossing-lanes-after::after{content:var(--circled-crossing-lanes)}
+.circled-crossing-lanes-both::after, .circled-crossing-lanes-both::before {content:var(--circled-crossing-lanes)}
+.circled-crossing-lanes-list { list-style: var(--circled-crossing-lanes)}
+
+
+
+.cloud::before, .cloud-before::before{ content:var(--cloud)}
+.cloud-after::after{content:var(--cloud)}
+.cloud-both::after, .cloud-both::before {content:var(--cloud)}
+.cloud-list { list-style: var(--cloud)}
+
+
+
+.coffin::before, .coffin-before::before{ content:var(--coffin)}
+.coffin-after::after{content:var(--coffin)}
+.coffin-both::after, .coffin-both::before {content:var(--coffin)}
+.coffin-list { list-style: var(--coffin)}
+
+
+
+.comet::before, .comet-before::before{ content:var(--comet)}
+.comet-after::after{content:var(--comet)}
+.comet-both::after, .comet-both::before {content:var(--comet)}
+.comet-list { list-style: var(--comet)}
+
+
+
+.conjunction::before, .conjunction-before::before{ content:var(--conjunction)}
+.conjunction-after::after{content:var(--conjunction)}
+.conjunction-both::after, .conjunction-both::before {content:var(--conjunction)}
+.conjunction-list { list-style: var(--conjunction)}
+
+
+
+.cross-of-jerusalem::before, .cross-of-jerusalem-before::before{ content:var(--cross-of-jerusalem)}
+.cross-of-jerusalem-after::after{content:var(--cross-of-jerusalem)}
+.cross-of-jerusalem-both::after, .cross-of-jerusalem-both::before {content:var(--cross-of-jerusalem)}
+.cross-of-jerusalem-list { list-style: var(--cross-of-jerusalem)}
+
+
+
+.cross-of-lorraine::before, .cross-of-lorraine-before::before{ content:var(--cross-of-lorraine)}
+.cross-of-lorraine-after::after{content:var(--cross-of-lorraine)}
+.cross-of-lorraine-both::after, .cross-of-lorraine-both::before {content:var(--cross-of-lorraine)}
+.cross-of-lorraine-list { list-style: var(--cross-of-lorraine)}
+
+
+
+.crossed-swords::before, .crossed-swords-before::before{ content:var(--crossed-swords)}
+.crossed-swords-after::after{content:var(--crossed-swords)}
+.crossed-swords-both::after, .crossed-swords-both::before {content:var(--crossed-swords)}
+.crossed-swords-list { list-style: var(--crossed-swords)}
+
+
+
+.crossing-lanes::before, .crossing-lanes-before::before{ content:var(--crossing-lanes)}
+.crossing-lanes-after::after{content:var(--crossing-lanes)}
+.crossing-lanes-both::after, .crossing-lanes-both::before {content:var(--crossing-lanes)}
+.crossing-lanes-list { list-style: var(--crossing-lanes)}
+
+
+
+.cup-on-black-square::before, .cup-on-black-square-before::before{ content:var(--cup-on-black-square)}
+.cup-on-black-square-after::after{content:var(--cup-on-black-square)}
+.cup-on-black-square-both::after, .cup-on-black-square-both::before {content:var(--cup-on-black-square)}
+.cup-on-black-square-list { list-style: var(--cup-on-black-square)}
+
+
+
+.descending-node::before, .descending-node-before::before{ content:var(--descending-node)}
+.descending-node-after::after{content:var(--descending-node)}
+.descending-node-both::after, .descending-node-both::before {content:var(--descending-node)}
+.descending-node-list { list-style: var(--descending-node)}
+
+
+
+.die-face-1::before, .die-face-1-before::before{ content:var(--die-face-1)}
+.die-face-1-after::after{content:var(--die-face-1)}
+.die-face-1-both::after, .die-face-1-both::before {content:var(--die-face-1)}
+.die-face-1-list { list-style: var(--die-face-1)}
+
+
+
+.die-face-2::before, .die-face-2-before::before{ content:var(--die-face-2)}
+.die-face-2-after::after{content:var(--die-face-2)}
+.die-face-2-both::after, .die-face-2-both::before {content:var(--die-face-2)}
+.die-face-2-list { list-style: var(--die-face-2)}
+
+
+
+.die-face-3::before, .die-face-3-before::before{ content:var(--die-face-3)}
+.die-face-3-after::after{content:var(--die-face-3)}
+.die-face-3-both::after, .die-face-3-both::before {content:var(--die-face-3)}
+.die-face-3-list { list-style: var(--die-face-3)}
+
+
+
+.die-face-4::before, .die-face-4-before::before{ content:var(--die-face-4)}
+.die-face-4-after::after{content:var(--die-face-4)}
+.die-face-4-both::after, .die-face-4-both::before {content:var(--die-face-4)}
+.die-face-4-list { list-style: var(--die-face-4)}
+
+
+
+.die-face-5::before, .die-face-5-before::before{ content:var(--die-face-5)}
+.die-face-5-after::after{content:var(--die-face-5)}
+.die-face-5-both::after, .die-face-5-both::before {content:var(--die-face-5)}
+.die-face-5-list { list-style: var(--die-face-5)}
+
+
+
+.die-face-6::before, .die-face-6-before::before{ content:var(--die-face-6)}
+.die-face-6-after::after{content:var(--die-face-6)}
+.die-face-6-both::after, .die-face-6-both::before {content:var(--die-face-6)}
+.die-face-6-list { list-style: var(--die-face-6)}
+
+
+
+.digram-for-greater-yang::before, .digram-for-greater-yang-before::before{ content:var(--digram-for-greater-yang)}
+.digram-for-greater-yang-after::after{content:var(--digram-for-greater-yang)}
+.digram-for-greater-yang-both::after, .digram-for-greater-yang-both::before {content:var(--digram-for-greater-yang)}
+.digram-for-greater-yang-list { list-style: var(--digram-for-greater-yang)}
+
+
+
+.digram-for-greater-yin::before, .digram-for-greater-yin-before::before{ content:var(--digram-for-greater-yin)}
+.digram-for-greater-yin-after::after{content:var(--digram-for-greater-yin)}
+.digram-for-greater-yin-both::after, .digram-for-greater-yin-both::before {content:var(--digram-for-greater-yin)}
+.digram-for-greater-yin-list { list-style: var(--digram-for-greater-yin)}
+
+
+
+.digram-for-lesser-yang::before, .digram-for-lesser-yang-before::before{ content:var(--digram-for-lesser-yang)}
+.digram-for-lesser-yang-after::after{content:var(--digram-for-lesser-yang)}
+.digram-for-lesser-yang-both::after, .digram-for-lesser-yang-both::before {content:var(--digram-for-lesser-yang)}
+.digram-for-lesser-yang-list { list-style: var(--digram-for-lesser-yang)}
+
+
+
+.digram-for-lesser-yin::before, .digram-for-lesser-yin-before::before{ content:var(--digram-for-lesser-yin)}
+.digram-for-lesser-yin-after::after{content:var(--digram-for-lesser-yin)}
+.digram-for-lesser-yin-both::after, .digram-for-lesser-yin-both::before {content:var(--digram-for-lesser-yin)}
+.digram-for-lesser-yin-list { list-style: var(--digram-for-lesser-yin)}
+
+
+
+.disabled-car::before, .disabled-car-before::before{ content:var(--disabled-car)}
+.disabled-car-after::after{content:var(--disabled-car)}
+.disabled-car-both::after, .disabled-car-both::before {content:var(--disabled-car)}
+.disabled-car-list { list-style: var(--disabled-car)}
+
+
+
+.divorce-symbol::before, .divorce-symbol-before::before{ content:var(--divorce-symbol)}
+.divorce-symbol-after::after{content:var(--divorce-symbol)}
+.divorce-symbol-both::after, .divorce-symbol-both::before {content:var(--divorce-symbol)}
+.divorce-symbol-list { list-style: var(--divorce-symbol)}
+
+
+
+.doubled-female-sign::before, .doubled-female-sign-before::before{ content:var(--doubled-female-sign)}
+.doubled-female-sign-after::after{content:var(--doubled-female-sign)}
+.doubled-female-sign-both::after, .doubled-female-sign-both::before {content:var(--doubled-female-sign)}
+.doubled-female-sign-list { list-style: var(--doubled-female-sign)}
+
+
+
+.doubled-male-sign::before, .doubled-male-sign-before::before{ content:var(--doubled-male-sign)}
+.doubled-male-sign-after::after{content:var(--doubled-male-sign)}
+.doubled-male-sign-both::after, .doubled-male-sign-both::before {content:var(--doubled-male-sign)}
+.doubled-male-sign-list { list-style: var(--doubled-male-sign)}
+
+
+
+.drive-slow-sign::before, .drive-slow-sign-before::before{ content:var(--drive-slow-sign)}
+.drive-slow-sign-after::after{content:var(--drive-slow-sign)}
+.drive-slow-sign-both::after, .drive-slow-sign-both::before {content:var(--drive-slow-sign)}
+.drive-slow-sign-list { list-style: var(--drive-slow-sign)}
+
+
+
+.earth::before, .earth-before::before{ content:var(--earth)}
+.earth-after::after{content:var(--earth)}
+.earth-both::after, .earth-both::before {content:var(--earth)}
+.earth-list { list-style: var(--earth)}
+
+
+
+.east-syriac-cross::before, .east-syriac-cross-before::before{ content:var(--east-syriac-cross)}
+.east-syriac-cross-after::after{content:var(--east-syriac-cross)}
+.east-syriac-cross-both::after, .east-syriac-cross-both::before {content:var(--east-syriac-cross)}
+.east-syriac-cross-list { list-style: var(--east-syriac-cross)}
+
+
+
+.eighth-note::before, .eighth-note-before::before{ content:var(--eighth-note)}
+.eighth-note-after::after{content:var(--eighth-note)}
+.eighth-note-both::after, .eighth-note-both::before {content:var(--eighth-note)}
+.eighth-note-list { list-style: var(--eighth-note)}
+
+
+
+.falling-diagonal-in-white-circle-in-black-square::before, .falling-diagonal-in-white-circle-in-black-square-before::before{ content:var(--falling-diagonal-in-white-circle-in-black-square)}
+.falling-diagonal-in-white-circle-in-black-square-after::after{content:var(--falling-diagonal-in-white-circle-in-black-square)}
+.falling-diagonal-in-white-circle-in-black-square-both::after, .falling-diagonal-in-white-circle-in-black-square-both::before {content:var(--falling-diagonal-in-white-circle-in-black-square)}
+.falling-diagonal-in-white-circle-in-black-square-list { list-style: var(--falling-diagonal-in-white-circle-in-black-square)}
+
+
+
+.farsi-symbol::before, .farsi-symbol-before::before{ content:var(--farsi-symbol)}
+.farsi-symbol-after::after{content:var(--farsi-symbol)}
+.farsi-symbol-both::after, .farsi-symbol-both::before {content:var(--farsi-symbol)}
+.farsi-symbol-list { list-style: var(--farsi-symbol)}
+
+
+
+.female-sign::before, .female-sign-before::before{ content:var(--female-sign)}
+.female-sign-after::after{content:var(--female-sign)}
+.female-sign-both::after, .female-sign-both::before {content:var(--female-sign)}
+.female-sign-list { list-style: var(--female-sign)}
+
+
+
+.ferry::before, .ferry-before::before{ content:var(--ferry)}
+.ferry-after::after{content:var(--ferry)}
+.ferry-both::after, .ferry-both::before {content:var(--ferry)}
+.ferry-list { list-style: var(--ferry)}
+
+
+
+.first-quarter-moon::before, .first-quarter-moon-before::before{ content:var(--first-quarter-moon)}
+.first-quarter-moon-after::after{content:var(--first-quarter-moon)}
+.first-quarter-moon-both::after, .first-quarter-moon-both::before {content:var(--first-quarter-moon)}
+.first-quarter-moon-list { list-style: var(--first-quarter-moon)}
+
+
+
+.flag-in-hole::before, .flag-in-hole-before::before{ content:var(--flag-in-hole)}
+.flag-in-hole-after::after{content:var(--flag-in-hole)}
+.flag-in-hole-both::after, .flag-in-hole-both::before {content:var(--flag-in-hole)}
+.flag-in-hole-list { list-style: var(--flag-in-hole)}
+
+
+
+.fleur-de-lis::before, .fleur-de-lis-before::before{ content:var(--fleur-de-lis)}
+.fleur-de-lis-after::after{content:var(--fleur-de-lis)}
+.fleur-de-lis-both::after, .fleur-de-lis-both::before {content:var(--fleur-de-lis)}
+.fleur-de-lis-list { list-style: var(--fleur-de-lis)}
+
+
+
+.flower::before, .flower-before::before{ content:var(--flower)}
+.flower-after::after{content:var(--flower)}
+.flower-both::after, .flower-both::before {content:var(--flower)}
+.flower-list { list-style: var(--flower)}
+
+
+
+.fountain::before, .fountain-before::before{ content:var(--fountain)}
+.fountain-after::after{content:var(--fountain)}
+.fountain-both::after, .fountain-both::before {content:var(--fountain)}
+.fountain-list { list-style: var(--fountain)}
+
+
+
+.fuel-pump::before, .fuel-pump-before::before{ content:var(--fuel-pump)}
+.fuel-pump-after::after{content:var(--fuel-pump)}
+.fuel-pump-both::after, .fuel-pump-both::before {content:var(--fuel-pump)}
+.fuel-pump-list { list-style: var(--fuel-pump)}
+
+
+
+.funeral-urn::before, .funeral-urn-before::before{ content:var(--funeral-urn)}
+.funeral-urn-after::after{content:var(--funeral-urn)}
+.funeral-urn-both::after, .funeral-urn-both::before {content:var(--funeral-urn)}
+.funeral-urn-list { list-style: var(--funeral-urn)}
+
+
+
+.gear::before, .gear-before::before{ content:var(--gear)}
+.gear-after::after{content:var(--gear)}
+.gear-both::after, .gear-both::before {content:var(--gear)}
+.gear-list { list-style: var(--gear)}
+
+
+
+.gear-with-handles::before, .gear-with-handles-before::before{ content:var(--gear-with-handles)}
+.gear-with-handles-after::after{content:var(--gear-with-handles)}
+.gear-with-handles-both::after, .gear-with-handles-both::before {content:var(--gear-with-handles)}
+.gear-with-handles-list { list-style: var(--gear-with-handles)}
+
+
+
+.gear-without-hub::before, .gear-without-hub-before::before{ content:var(--gear-without-hub)}
+.gear-without-hub-after::after{content:var(--gear-without-hub)}
+.gear-without-hub-both::after, .gear-without-hub-both::before {content:var(--gear-without-hub)}
+.gear-without-hub-list { list-style: var(--gear-without-hub)}
+
+
+
+.gemini::before, .gemini-before::before{ content:var(--gemini)}
+.gemini-after::after{content:var(--gemini)}
+.gemini-both::after, .gemini-both::before {content:var(--gemini)}
+.gemini-list { list-style: var(--gemini)}
+
+
+
+.hammer-and-pick::before, .hammer-and-pick-before::before{ content:var(--hammer-and-pick)}
+.hammer-and-pick-after::after{content:var(--hammer-and-pick)}
+.hammer-and-pick-both::after, .hammer-and-pick-both::before {content:var(--hammer-and-pick)}
+.hammer-and-pick-list { list-style: var(--hammer-and-pick)}
+
+
+
+.hammer-and-sickle::before, .hammer-and-sickle-before::before{ content:var(--hammer-and-sickle)}
+.hammer-and-sickle-after::after{content:var(--hammer-and-sickle)}
+.hammer-and-sickle-both::after, .hammer-and-sickle-both::before {content:var(--hammer-and-sickle)}
+.hammer-and-sickle-list { list-style: var(--hammer-and-sickle)}
+
+
+
+.headstone-graveyard-symbol::before, .headstone-graveyard-symbol-before::before{ content:var(--headstone-graveyard-symbol)}
+.headstone-graveyard-symbol-after::after{content:var(--headstone-graveyard-symbol)}
+.headstone-graveyard-symbol-both::after, .headstone-graveyard-symbol-both::before {content:var(--headstone-graveyard-symbol)}
+.headstone-graveyard-symbol-list { list-style: var(--headstone-graveyard-symbol)}
+
+
+
+.heavy-circle-with-stroke-and-two-dots-above::before, .heavy-circle-with-stroke-and-two-dots-above-before::before{ content:var(--heavy-circle-with-stroke-and-two-dots-above)}
+.heavy-circle-with-stroke-and-two-dots-above-after::after{content:var(--heavy-circle-with-stroke-and-two-dots-above)}
+.heavy-circle-with-stroke-and-two-dots-above-both::after, .heavy-circle-with-stroke-and-two-dots-above-both::before {content:var(--heavy-circle-with-stroke-and-two-dots-above)}
+.heavy-circle-with-stroke-and-two-dots-above-list { list-style: var(--heavy-circle-with-stroke-and-two-dots-above)}
+
+
+
+.heavy-white-down-pointing-triangle::before, .heavy-white-down-pointing-triangle-before::before{ content:var(--heavy-white-down-pointing-triangle)}
+.heavy-white-down-pointing-triangle-after::after{content:var(--heavy-white-down-pointing-triangle)}
+.heavy-white-down-pointing-triangle-both::after, .heavy-white-down-pointing-triangle-both::before {content:var(--heavy-white-down-pointing-triangle)}
+.heavy-white-down-pointing-triangle-list { list-style: var(--heavy-white-down-pointing-triangle)}
+
+
+
+.helmet-with-white-cross::before, .helmet-with-white-cross-before::before{ content:var(--helmet-with-white-cross)}
+.helmet-with-white-cross-after::after{content:var(--helmet-with-white-cross)}
+.helmet-with-white-cross-both::after, .helmet-with-white-cross-both::before {content:var(--helmet-with-white-cross)}
+.helmet-with-white-cross-list { list-style: var(--helmet-with-white-cross)}
+
+
+
+.high-voltage-sign::before, .high-voltage-sign-before::before{ content:var(--high-voltage-sign)}
+.high-voltage-sign-after::after{content:var(--high-voltage-sign)}
+.high-voltage-sign-both::after, .high-voltage-sign-both::before {content:var(--high-voltage-sign)}
+.high-voltage-sign-list { list-style: var(--high-voltage-sign)}
+
+
+
+.historic-site::before, .historic-site-before::before{ content:var(--historic-site)}
+.historic-site-after::after{content:var(--historic-site)}
+.historic-site-both::after, .historic-site-both::before {content:var(--historic-site)}
+.historic-site-list { list-style: var(--historic-site)}
+
+
+
+.horizontal-male-with-stroke-sign::before, .horizontal-male-with-stroke-sign-before::before{ content:var(--horizontal-male-with-stroke-sign)}
+.horizontal-male-with-stroke-sign-after::after{content:var(--horizontal-male-with-stroke-sign)}
+.horizontal-male-with-stroke-sign-both::after, .horizontal-male-with-stroke-sign-both::before {content:var(--horizontal-male-with-stroke-sign)}
+.horizontal-male-with-stroke-sign-list { list-style: var(--horizontal-male-with-stroke-sign)}
+
+
+
+.hot-beverage::before, .hot-beverage-before::before{ content:var(--hot-beverage)}
+.hot-beverage-after::after{content:var(--hot-beverage)}
+.hot-beverage-both::after, .hot-beverage-both::before {content:var(--hot-beverage)}
+.hot-beverage-list { list-style: var(--hot-beverage)}
+
+
+
+.hot-springs::before, .hot-springs-before::before{ content:var(--hot-springs)}
+.hot-springs-after::after{content:var(--hot-springs)}
+.hot-springs-both::after, .hot-springs-both::before {content:var(--hot-springs)}
+.hot-springs-list { list-style: var(--hot-springs)}
+
+
+
+.ice-skate::before, .ice-skate-before::before{ content:var(--ice-skate)}
+.ice-skate-after::after{content:var(--ice-skate)}
+.ice-skate-both::after, .ice-skate-both::before {content:var(--ice-skate)}
+.ice-skate-list { list-style: var(--ice-skate)}
+
+
+
+.interlocked-female-and-male-sign::before, .interlocked-female-and-male-sign-before::before{ content:var(--interlocked-female-and-male-sign)}
+.interlocked-female-and-male-sign-after::after{content:var(--interlocked-female-and-male-sign)}
+.interlocked-female-and-male-sign-both::after, .interlocked-female-and-male-sign-both::before {content:var(--interlocked-female-and-male-sign)}
+.interlocked-female-and-male-sign-list { list-style: var(--interlocked-female-and-male-sign)}
+
+
+
+.inverted-pentagram::before, .inverted-pentagram-before::before{ content:var(--inverted-pentagram)}
+.inverted-pentagram-after::after{content:var(--inverted-pentagram)}
+.inverted-pentagram-both::after, .inverted-pentagram-both::before {content:var(--inverted-pentagram)}
+.inverted-pentagram-list { list-style: var(--inverted-pentagram)}
+
+
+
+.japanese-bank-symbol::before, .japanese-bank-symbol-before::before{ content:var(--japanese-bank-symbol)}
+.japanese-bank-symbol-after::after{content:var(--japanese-bank-symbol)}
+.japanese-bank-symbol-both::after, .japanese-bank-symbol-both::before {content:var(--japanese-bank-symbol)}
+.japanese-bank-symbol-list { list-style: var(--japanese-bank-symbol)}
+
+
+
+.juno::before, .juno-before::before{ content:var(--juno)}
+.juno-after::after{content:var(--juno)}
+.juno-both::after, .juno-both::before {content:var(--juno)}
+.juno-list { list-style: var(--juno)}
+
+
+
+.jupiter::before, .jupiter-before::before{ content:var(--jupiter)}
+.jupiter-after::after{content:var(--jupiter)}
+.jupiter-both::after, .jupiter-both::before {content:var(--jupiter)}
+.jupiter-list { list-style: var(--jupiter)}
+
+
+
+.last-quarter-moon::before, .last-quarter-moon-before::before{ content:var(--last-quarter-moon)}
+.last-quarter-moon-after::after{content:var(--last-quarter-moon)}
+.last-quarter-moon-both::after, .last-quarter-moon-both::before {content:var(--last-quarter-moon)}
+.last-quarter-moon-list { list-style: var(--last-quarter-moon)}
+
+
+
+.left-closed-entry::before, .left-closed-entry-before::before{ content:var(--left-closed-entry)}
+.left-closed-entry-after::after{content:var(--left-closed-entry)}
+.left-closed-entry-both::after, .left-closed-entry-both::before {content:var(--left-closed-entry)}
+.left-closed-entry-list { list-style: var(--left-closed-entry)}
+
+
+
+.left-handed-interlaced-pentagram::before, .left-handed-interlaced-pentagram-before::before{ content:var(--left-handed-interlaced-pentagram)}
+.left-handed-interlaced-pentagram-after::after{content:var(--left-handed-interlaced-pentagram)}
+.left-handed-interlaced-pentagram-both::after, .left-handed-interlaced-pentagram-both::before {content:var(--left-handed-interlaced-pentagram)}
+.left-handed-interlaced-pentagram-list { list-style: var(--left-handed-interlaced-pentagram)}
+
+
+
+.leo::before, .leo-before::before{ content:var(--leo)}
+.leo-after::after{content:var(--leo)}
+.leo-both::after, .leo-both::before {content:var(--leo)}
+.leo-list { list-style: var(--leo)}
+
+
+
+.libra::before, .libra-before::before{ content:var(--libra)}
+.libra-after::after{content:var(--libra)}
+.libra-both::after, .libra-both::before {content:var(--libra)}
+.libra-list { list-style: var(--libra)}
+
+
+
+.lightning::before, .lightning-before::before{ content:var(--lightning)}
+.lightning-after::after{content:var(--lightning)}
+.lightning-both::after, .lightning-both::before {content:var(--lightning)}
+.lightning-list { list-style: var(--lightning)}
+
+
+
+.male-and-female-sign::before, .male-and-female-sign-before::before{ content:var(--male-and-female-sign)}
+.male-and-female-sign-after::after{content:var(--male-and-female-sign)}
+.male-and-female-sign-both::after, .male-and-female-sign-both::before {content:var(--male-and-female-sign)}
+.male-and-female-sign-list { list-style: var(--male-and-female-sign)}
+
+
+
+.male-sign::before, .male-sign-before::before{ content:var(--male-sign)}
+.male-sign-after::after{content:var(--male-sign)}
+.male-sign-both::after, .male-sign-both::before {content:var(--male-sign)}
+.male-sign-list { list-style: var(--male-sign)}
+
+
+
+.male-with-stroke-and-male-and-female-sign::before, .male-with-stroke-and-male-and-female-sign-before::before{ content:var(--male-with-stroke-and-male-and-female-sign)}
+.male-with-stroke-and-male-and-female-sign-after::after{content:var(--male-with-stroke-and-male-and-female-sign)}
+.male-with-stroke-and-male-and-female-sign-both::after, .male-with-stroke-and-male-and-female-sign-both::before {content:var(--male-with-stroke-and-male-and-female-sign)}
+.male-with-stroke-and-male-and-female-sign-list { list-style: var(--male-with-stroke-and-male-and-female-sign)}
+
+
+
+.male-with-stroke-sign::before, .male-with-stroke-sign-before::before{ content:var(--male-with-stroke-sign)}
+.male-with-stroke-sign-after::after{content:var(--male-with-stroke-sign)}
+.male-with-stroke-sign-both::after, .male-with-stroke-sign-both::before {content:var(--male-with-stroke-sign)}
+.male-with-stroke-sign-list { list-style: var(--male-with-stroke-sign)}
+
+
+
+.map-symbol-for-lighthouse::before, .map-symbol-for-lighthouse-before::before{ content:var(--map-symbol-for-lighthouse)}
+.map-symbol-for-lighthouse-after::after{content:var(--map-symbol-for-lighthouse)}
+.map-symbol-for-lighthouse-both::after, .map-symbol-for-lighthouse-both::before {content:var(--map-symbol-for-lighthouse)}
+.map-symbol-for-lighthouse-list { list-style: var(--map-symbol-for-lighthouse)}
+
+
+
+.marriage-symbol::before, .marriage-symbol-before::before{ content:var(--marriage-symbol)}
+.marriage-symbol-after::after{content:var(--marriage-symbol)}
+.marriage-symbol-both::after, .marriage-symbol-both::before {content:var(--marriage-symbol)}
+.marriage-symbol-list { list-style: var(--marriage-symbol)}
+
+
+
+.medium-black-circle::before, .medium-black-circle-before::before{ content:var(--medium-black-circle)}
+.medium-black-circle-after::after{content:var(--medium-black-circle)}
+.medium-black-circle-both::after, .medium-black-circle-both::before {content:var(--medium-black-circle)}
+.medium-black-circle-list { list-style: var(--medium-black-circle)}
+
+
+
+.medium-small-white-circle::before, .medium-small-white-circle-before::before{ content:var(--medium-small-white-circle)}
+.medium-small-white-circle-after::after{content:var(--medium-small-white-circle)}
+.medium-small-white-circle-both::after, .medium-small-white-circle-both::before {content:var(--medium-small-white-circle)}
+.medium-small-white-circle-list { list-style: var(--medium-small-white-circle)}
+
+
+
+.medium-white-circle::before, .medium-white-circle-before::before{ content:var(--medium-white-circle)}
+.medium-white-circle-after::after{content:var(--medium-white-circle)}
+.medium-white-circle-both::after, .medium-white-circle-both::before {content:var(--medium-white-circle)}
+.medium-white-circle-list { list-style: var(--medium-white-circle)}
+
+
+
+.mercury::before, .mercury-before::before{ content:var(--mercury)}
+.mercury-after::after{content:var(--mercury)}
+.mercury-both::after, .mercury-both::before {content:var(--mercury)}
+.mercury-list { list-style: var(--mercury)}
+
+
+
+.monogram-for-yang::before, .monogram-for-yang-before::before{ content:var(--monogram-for-yang)}
+.monogram-for-yang-after::after{content:var(--monogram-for-yang)}
+.monogram-for-yang-both::after, .monogram-for-yang-both::before {content:var(--monogram-for-yang)}
+.monogram-for-yang-list { list-style: var(--monogram-for-yang)}
+
+
+
+.monogram-for-yin::before, .monogram-for-yin-before::before{ content:var(--monogram-for-yin)}
+.monogram-for-yin-after::after{content:var(--monogram-for-yin)}
+.monogram-for-yin-both::after, .monogram-for-yin-both::before {content:var(--monogram-for-yin)}
+.monogram-for-yin-list { list-style: var(--monogram-for-yin)}
+
+
+
+.mountain::before, .mountain-before::before{ content:var(--mountain)}
+.mountain-after::after{content:var(--mountain)}
+.mountain-both::after, .mountain-both::before {content:var(--mountain)}
+.mountain-list { list-style: var(--mountain)}
+
+
+
+.music-flat-sign::before, .music-flat-sign-before::before{ content:var(--music-flat-sign)}
+.music-flat-sign-after::after{content:var(--music-flat-sign)}
+.music-flat-sign-both::after, .music-flat-sign-both::before {content:var(--music-flat-sign)}
+.music-flat-sign-list { list-style: var(--music-flat-sign)}
+
+
+
+.music-natural-sign::before, .music-natural-sign-before::before{ content:var(--music-natural-sign)}
+.music-natural-sign-after::after{content:var(--music-natural-sign)}
+.music-natural-sign-both::after, .music-natural-sign-both::before {content:var(--music-natural-sign)}
+.music-natural-sign-list { list-style: var(--music-natural-sign)}
+
+
+
+.music-sharp-sign::before, .music-sharp-sign-before::before{ content:var(--music-sharp-sign)}
+.music-sharp-sign-after::after{content:var(--music-sharp-sign)}
+.music-sharp-sign-both::after, .music-sharp-sign-both::before {content:var(--music-sharp-sign)}
+.music-sharp-sign-list { list-style: var(--music-sharp-sign)}
+
+
+
+.neptune::before, .neptune-before::before{ content:var(--neptune)}
+.neptune-after::after{content:var(--neptune)}
+.neptune-both::after, .neptune-both::before {content:var(--neptune)}
+.neptune-list { list-style: var(--neptune)}
+
+
+
+.neuter::before, .neuter-before::before{ content:var(--neuter)}
+.neuter-after::after{content:var(--neuter)}
+.neuter-both::after, .neuter-both::before {content:var(--neuter)}
+.neuter-list { list-style: var(--neuter)}
+
+
+
+.no-entry::before, .no-entry-before::before{ content:var(--no-entry)}
+.no-entry-after::after{content:var(--no-entry)}
+.no-entry-both::after, .no-entry-both::before {content:var(--no-entry)}
+.no-entry-list { list-style: var(--no-entry)}
+
+
+
+.ophiuchus::before, .ophiuchus-before::before{ content:var(--ophiuchus)}
+.ophiuchus-after::after{content:var(--ophiuchus)}
+.ophiuchus-both::after, .ophiuchus-both::before {content:var(--ophiuchus)}
+.ophiuchus-list { list-style: var(--ophiuchus)}
+
+
+
+.opposition::before, .opposition-before::before{ content:var(--opposition)}
+.opposition-after::after{content:var(--opposition)}
+.opposition-both::after, .opposition-both::before {content:var(--opposition)}
+.opposition-list { list-style: var(--opposition)}
+
+
+
+.orthodox-cross::before, .orthodox-cross-before::before{ content:var(--orthodox-cross)}
+.orthodox-cross-after::after{content:var(--orthodox-cross)}
+.orthodox-cross-both::after, .orthodox-cross-both::before {content:var(--orthodox-cross)}
+.orthodox-cross-list { list-style: var(--orthodox-cross)}
+
+
+
+.outlined-white-star::before, .outlined-white-star-before::before{ content:var(--outlined-white-star)}
+.outlined-white-star-after::after{content:var(--outlined-white-star)}
+.outlined-white-star-both::after, .outlined-white-star-both::before {content:var(--outlined-white-star)}
+.outlined-white-star-list { list-style: var(--outlined-white-star)}
+
+
+
+.pallas::before, .pallas-before::before{ content:var(--pallas)}
+.pallas-after::after{content:var(--pallas)}
+.pallas-both::after, .pallas-both::before {content:var(--pallas)}
+.pallas-list { list-style: var(--pallas)}
+
+
+
+.partially-recycled-paper-symbol::before, .partially-recycled-paper-symbol-before::before{ content:var(--partially-recycled-paper-symbol)}
+.partially-recycled-paper-symbol-after::after{content:var(--partially-recycled-paper-symbol)}
+.partially-recycled-paper-symbol-both::after, .partially-recycled-paper-symbol-both::before {content:var(--partially-recycled-paper-symbol)}
+.partially-recycled-paper-symbol-list { list-style: var(--partially-recycled-paper-symbol)}
+
+
+
+.peace-symbol::before, .peace-symbol-before::before{ content:var(--peace-symbol)}
+.peace-symbol-after::after{content:var(--peace-symbol)}
+.peace-symbol-both::after, .peace-symbol-both::before {content:var(--peace-symbol)}
+.peace-symbol-list { list-style: var(--peace-symbol)}
+
+
+
+.pentagram::before, .pentagram-before::before{ content:var(--pentagram)}
+.pentagram-after::after{content:var(--pentagram)}
+.pentagram-both::after, .pentagram-both::before {content:var(--pentagram)}
+.pentagram-list { list-style: var(--pentagram)}
+
+
+
+.permanent-paper-sign::before, .permanent-paper-sign-before::before{ content:var(--permanent-paper-sign)}
+.permanent-paper-sign-after::after{content:var(--permanent-paper-sign)}
+.permanent-paper-sign-both::after, .permanent-paper-sign-both::before {content:var(--permanent-paper-sign)}
+.permanent-paper-sign-list { list-style: var(--permanent-paper-sign)}
+
+
+
+.person-with-ball::before, .person-with-ball-before::before{ content:var(--person-with-ball)}
+.person-with-ball-after::after{content:var(--person-with-ball)}
+.person-with-ball-both::after, .person-with-ball-both::before {content:var(--person-with-ball)}
+.person-with-ball-list { list-style: var(--person-with-ball)}
+
+
+
+.pick::before, .pick-before::before{ content:var(--pick)}
+.pick-after::after{content:var(--pick)}
+.pick-both::after, .pick-both::before {content:var(--pick)}
+.pick-list { list-style: var(--pick)}
+
+
+
+.pisces::before, .pisces-before::before{ content:var(--pisces)}
+.pisces-after::after{content:var(--pisces)}
+.pisces-both::after, .pisces-both::before {content:var(--pisces)}
+.pisces-list { list-style: var(--pisces)}
+
+
+
+.pluto::before, .pluto-before::before{ content:var(--pluto)}
+.pluto-after::after{content:var(--pluto)}
+.pluto-both::after, .pluto-both::before {content:var(--pluto)}
+.pluto-list { list-style: var(--pluto)}
+
+
+
+.quarter-note::before, .quarter-note-before::before{ content:var(--quarter-note)}
+.quarter-note-after::after{content:var(--quarter-note)}
+.quarter-note-both::after, .quarter-note-both::before {content:var(--quarter-note)}
+.quarter-note-list { list-style: var(--quarter-note)}
+
+
+
+.quincunx::before, .quincunx-before::before{ content:var(--quincunx)}
+.quincunx-after::after{content:var(--quincunx)}
+.quincunx-both::after, .quincunx-both::before {content:var(--quincunx)}
+.quincunx-list { list-style: var(--quincunx)}
+
+
+
+.radioactive-sign::before, .radioactive-sign-before::before{ content:var(--radioactive-sign)}
+.radioactive-sign-after::after{content:var(--radioactive-sign)}
+.radioactive-sign-both::after, .radioactive-sign-both::before {content:var(--radioactive-sign)}
+.radioactive-sign-list { list-style: var(--radioactive-sign)}
+
+
+
+.rain::before, .rain-before::before{ content:var(--rain)}
+.rain-after::after{content:var(--rain)}
+.rain-both::after, .rain-both::before {content:var(--rain)}
+.rain-list { list-style: var(--rain)}
+
+
+
+.recycled-paper-symbol::before, .recycled-paper-symbol-before::before{ content:var(--recycled-paper-symbol)}
+.recycled-paper-symbol-after::after{content:var(--recycled-paper-symbol)}
+.recycled-paper-symbol-both::after, .recycled-paper-symbol-both::before {content:var(--recycled-paper-symbol)}
+.recycled-paper-symbol-list { list-style: var(--recycled-paper-symbol)}
+
+
+
+.recycling-symbol-for-generic-materials::before, .recycling-symbol-for-generic-materials-before::before{ content:var(--recycling-symbol-for-generic-materials)}
+.recycling-symbol-for-generic-materials-after::after{content:var(--recycling-symbol-for-generic-materials)}
+.recycling-symbol-for-generic-materials-both::after, .recycling-symbol-for-generic-materials-both::before {content:var(--recycling-symbol-for-generic-materials)}
+.recycling-symbol-for-generic-materials-list { list-style: var(--recycling-symbol-for-generic-materials)}
+
+
+
+.recycling-symbol-for-type-1-plastics::before, .recycling-symbol-for-type-1-plastics-before::before{ content:var(--recycling-symbol-for-type-1-plastics)}
+.recycling-symbol-for-type-1-plastics-after::after{content:var(--recycling-symbol-for-type-1-plastics)}
+.recycling-symbol-for-type-1-plastics-both::after, .recycling-symbol-for-type-1-plastics-both::before {content:var(--recycling-symbol-for-type-1-plastics)}
+.recycling-symbol-for-type-1-plastics-list { list-style: var(--recycling-symbol-for-type-1-plastics)}
+
+
+
+.recycling-symbol-for-type-2-plastics::before, .recycling-symbol-for-type-2-plastics-before::before{ content:var(--recycling-symbol-for-type-2-plastics)}
+.recycling-symbol-for-type-2-plastics-after::after{content:var(--recycling-symbol-for-type-2-plastics)}
+.recycling-symbol-for-type-2-plastics-both::after, .recycling-symbol-for-type-2-plastics-both::before {content:var(--recycling-symbol-for-type-2-plastics)}
+.recycling-symbol-for-type-2-plastics-list { list-style: var(--recycling-symbol-for-type-2-plastics)}
+
+
+
+.recycling-symbol-for-type-3-plastics::before, .recycling-symbol-for-type-3-plastics-before::before{ content:var(--recycling-symbol-for-type-3-plastics)}
+.recycling-symbol-for-type-3-plastics-after::after{content:var(--recycling-symbol-for-type-3-plastics)}
+.recycling-symbol-for-type-3-plastics-both::after, .recycling-symbol-for-type-3-plastics-both::before {content:var(--recycling-symbol-for-type-3-plastics)}
+.recycling-symbol-for-type-3-plastics-list { list-style: var(--recycling-symbol-for-type-3-plastics)}
+
+
+
+.recycling-symbol-for-type-4-plastics::before, .recycling-symbol-for-type-4-plastics-before::before{ content:var(--recycling-symbol-for-type-4-plastics)}
+.recycling-symbol-for-type-4-plastics-after::after{content:var(--recycling-symbol-for-type-4-plastics)}
+.recycling-symbol-for-type-4-plastics-both::after, .recycling-symbol-for-type-4-plastics-both::before {content:var(--recycling-symbol-for-type-4-plastics)}
+.recycling-symbol-for-type-4-plastics-list { list-style: var(--recycling-symbol-for-type-4-plastics)}
+
+
+
+.recycling-symbol-for-type-5-plastics::before, .recycling-symbol-for-type-5-plastics-before::before{ content:var(--recycling-symbol-for-type-5-plastics)}
+.recycling-symbol-for-type-5-plastics-after::after{content:var(--recycling-symbol-for-type-5-plastics)}
+.recycling-symbol-for-type-5-plastics-both::after, .recycling-symbol-for-type-5-plastics-both::before {content:var(--recycling-symbol-for-type-5-plastics)}
+.recycling-symbol-for-type-5-plastics-list { list-style: var(--recycling-symbol-for-type-5-plastics)}
+
+
+
+.recycling-symbol-for-type-6-plastics::before, .recycling-symbol-for-type-6-plastics-before::before{ content:var(--recycling-symbol-for-type-6-plastics)}
+.recycling-symbol-for-type-6-plastics-after::after{content:var(--recycling-symbol-for-type-6-plastics)}
+.recycling-symbol-for-type-6-plastics-both::after, .recycling-symbol-for-type-6-plastics-both::before {content:var(--recycling-symbol-for-type-6-plastics)}
+.recycling-symbol-for-type-6-plastics-list { list-style: var(--recycling-symbol-for-type-6-plastics)}
+
+
+
+.recycling-symbol-for-type-7-plastics::before, .recycling-symbol-for-type-7-plastics-before::before{ content:var(--recycling-symbol-for-type-7-plastics)}
+.recycling-symbol-for-type-7-plastics-after::after{content:var(--recycling-symbol-for-type-7-plastics)}
+.recycling-symbol-for-type-7-plastics-both::after, .recycling-symbol-for-type-7-plastics-both::before {content:var(--recycling-symbol-for-type-7-plastics)}
+.recycling-symbol-for-type-7-plastics-list { list-style: var(--recycling-symbol-for-type-7-plastics)}
+
+
+
+.restricted-left-entry-1::before, .restricted-left-entry-1-before::before{ content:var(--restricted-left-entry-1)}
+.restricted-left-entry-1-after::after{content:var(--restricted-left-entry-1)}
+.restricted-left-entry-1-both::after, .restricted-left-entry-1-both::before {content:var(--restricted-left-entry-1)}
+.restricted-left-entry-1-list { list-style: var(--restricted-left-entry-1)}
+
+
+
+.restricted-left-entry-2::before, .restricted-left-entry-2-before::before{ content:var(--restricted-left-entry-2)}
+.restricted-left-entry-2-after::after{content:var(--restricted-left-entry-2)}
+.restricted-left-entry-2-both::after, .restricted-left-entry-2-both::before {content:var(--restricted-left-entry-2)}
+.restricted-left-entry-2-list { list-style: var(--restricted-left-entry-2)}
+
+
+
+.reversed-rotated-floral-heart-bullet::before, .reversed-rotated-floral-heart-bullet-before::before{ content:var(--reversed-rotated-floral-heart-bullet)}
+.reversed-rotated-floral-heart-bullet-after::after{content:var(--reversed-rotated-floral-heart-bullet)}
+.reversed-rotated-floral-heart-bullet-both::after, .reversed-rotated-floral-heart-bullet-both::before {content:var(--reversed-rotated-floral-heart-bullet)}
+.reversed-rotated-floral-heart-bullet-list { list-style: var(--reversed-rotated-floral-heart-bullet)}
+
+
+
+.right-handed-interlaced-pentagram::before, .right-handed-interlaced-pentagram-before::before{ content:var(--right-handed-interlaced-pentagram)}
+.right-handed-interlaced-pentagram-after::after{content:var(--right-handed-interlaced-pentagram)}
+.right-handed-interlaced-pentagram-both::after, .right-handed-interlaced-pentagram-both::before {content:var(--right-handed-interlaced-pentagram)}
+.right-handed-interlaced-pentagram-list { list-style: var(--right-handed-interlaced-pentagram)}
+
+
+
+.sagittarius::before, .sagittarius-before::before{ content:var(--sagittarius)}
+.sagittarius-after::after{content:var(--sagittarius)}
+.sagittarius-both::after, .sagittarius-both::before {content:var(--sagittarius)}
+.sagittarius-list { list-style: var(--sagittarius)}
+
+
+
+.sailboat::before, .sailboat-before::before{ content:var(--sailboat)}
+.sailboat-after::after{content:var(--sailboat)}
+.sailboat-both::after, .sailboat-both::before {content:var(--sailboat)}
+.sailboat-list { list-style: var(--sailboat)}
+
+
+
+.saltire::before, .saltire-before::before{ content:var(--saltire)}
+.saltire-after::after{content:var(--saltire)}
+.saltire-both::after, .saltire-both::before {content:var(--saltire)}
+.saltire-list { list-style: var(--saltire)}
+
+
+
+.saturn::before, .saturn-before::before{ content:var(--saturn)}
+.saturn-after::after{content:var(--saturn)}
+.saturn-both::after, .saturn-both::before {content:var(--saturn)}
+.saturn-list { list-style: var(--saturn)}
+
+
+
+.scales::before, .scales-before::before{ content:var(--scales)}
+.scales-after::after{content:var(--scales)}
+.scales-both::after, .scales-both::before {content:var(--scales)}
+.scales-list { list-style: var(--scales)}
+
+
+
+.scorpius::before, .scorpius-before::before{ content:var(--scorpius)}
+.scorpius-after::after{content:var(--scorpius)}
+.scorpius-both::after, .scorpius-both::before {content:var(--scorpius)}
+.scorpius-list { list-style: var(--scorpius)}
+
+
+
+.semisextile::before, .semisextile-before::before{ content:var(--semisextile)}
+.semisextile-after::after{content:var(--semisextile)}
+.semisextile-both::after, .semisextile-both::before {content:var(--semisextile)}
+.semisextile-list { list-style: var(--semisextile)}
+
+
+
+.sesquiquadrate::before, .sesquiquadrate-before::before{ content:var(--sesquiquadrate)}
+.sesquiquadrate-after::after{content:var(--sesquiquadrate)}
+.sesquiquadrate-both::after, .sesquiquadrate-both::before {content:var(--sesquiquadrate)}
+.sesquiquadrate-list { list-style: var(--sesquiquadrate)}
+
+
+
+.sextile::before, .sextile-before::before{ content:var(--sextile)}
+.sextile-after::after{content:var(--sextile)}
+.sextile-both::after, .sextile-both::before {content:var(--sextile)}
+.sextile-list { list-style: var(--sextile)}
+
+
+
+.shamrock::before, .shamrock-before::before{ content:var(--shamrock)}
+.shamrock-after::after{content:var(--shamrock)}
+.shamrock-both::after, .shamrock-both::before {content:var(--shamrock)}
+.shamrock-list { list-style: var(--shamrock)}
+
+
+
+.shinto-shrine::before, .shinto-shrine-before::before{ content:var(--shinto-shrine)}
+.shinto-shrine-after::after{content:var(--shinto-shrine)}
+.shinto-shrine-both::after, .shinto-shrine-both::before {content:var(--shinto-shrine)}
+.shinto-shrine-list { list-style: var(--shinto-shrine)}
+
+
+
+.skier::before, .skier-before::before{ content:var(--skier)}
+.skier-after::after{content:var(--skier)}
+.skier-both::after, .skier-both::before {content:var(--skier)}
+.skier-list { list-style: var(--skier)}
+
+
+
+.skull-and-crossbones::before, .skull-and-crossbones-before::before{ content:var(--skull-and-crossbones)}
+.skull-and-crossbones-after::after{content:var(--skull-and-crossbones)}
+.skull-and-crossbones-both::after, .skull-and-crossbones-both::before {content:var(--skull-and-crossbones)}
+.skull-and-crossbones-list { list-style: var(--skull-and-crossbones)}
+
+
+
+.snowman::before, .snowman-before::before{ content:var(--snowman)}
+.snowman-after::after{content:var(--snowman)}
+.snowman-both::after, .snowman-both::before {content:var(--snowman)}
+.snowman-list { list-style: var(--snowman)}
+
+
+
+.snowman-without-snow::before, .snowman-without-snow-before::before{ content:var(--snowman-without-snow)}
+.snowman-without-snow-after::after{content:var(--snowman-without-snow)}
+.snowman-without-snow-both::after, .snowman-without-snow-both::before {content:var(--snowman-without-snow)}
+.snowman-without-snow-list { list-style: var(--snowman-without-snow)}
+
+
+
+.soccer-ball::before, .soccer-ball-before::before{ content:var(--soccer-ball)}
+.soccer-ball-after::after{content:var(--soccer-ball)}
+.soccer-ball-both::after, .soccer-ball-both::before {content:var(--soccer-ball)}
+.soccer-ball-list { list-style: var(--soccer-ball)}
+
+
+
+.square-four-corners::before, .square-four-corners-before::before{ content:var(--square-four-corners)}
+.square-four-corners-after::after{content:var(--square-four-corners)}
+.square-four-corners-both::after, .square-four-corners-both::before {content:var(--square-four-corners)}
+.square-four-corners-list { list-style: var(--square-four-corners)}
+
+
+
+.squared-key::before, .squared-key-before::before{ content:var(--squared-key)}
+.squared-key-after::after{content:var(--squared-key)}
+.squared-key-both::after, .squared-key-both::before {content:var(--squared-key)}
+.squared-key-list { list-style: var(--squared-key)}
+
+
+
+.squared-saltire::before, .squared-saltire-before::before{ content:var(--squared-saltire)}
+.squared-saltire-after::after{content:var(--squared-saltire)}
+.squared-saltire-both::after, .squared-saltire-both::before {content:var(--squared-saltire)}
+.squared-saltire-list { list-style: var(--squared-saltire)}
+
+
+
+.staff-of-aesculapius::before, .staff-of-aesculapius-before::before{ content:var(--staff-of-aesculapius)}
+.staff-of-aesculapius-after::after{content:var(--staff-of-aesculapius)}
+.staff-of-aesculapius-both::after, .staff-of-aesculapius-both::before {content:var(--staff-of-aesculapius)}
+.staff-of-aesculapius-list { list-style: var(--staff-of-aesculapius)}
+
+
+
+.staff-of-hermes::before, .staff-of-hermes-before::before{ content:var(--staff-of-hermes)}
+.staff-of-hermes-after::after{content:var(--staff-of-hermes)}
+.staff-of-hermes-both::after, .staff-of-hermes-both::before {content:var(--staff-of-hermes)}
+.staff-of-hermes-list { list-style: var(--staff-of-hermes)}
+
+
+
+.star-and-crescent::before, .star-and-crescent-before::before{ content:var(--star-and-crescent)}
+.star-and-crescent-after::after{content:var(--star-and-crescent)}
+.star-and-crescent-both::after, .star-and-crescent-both::before {content:var(--star-and-crescent)}
+.star-and-crescent-list { list-style: var(--star-and-crescent)}
+
+
+
+.sun::before, .sun-before::before{ content:var(--sun)}
+.sun-after::after{content:var(--sun)}
+.sun-both::after, .sun-both::before {content:var(--sun)}
+.sun-list { list-style: var(--sun)}
+
+
+
+.sun-behind-cloud::before, .sun-behind-cloud-before::before{ content:var(--sun-behind-cloud)}
+.sun-behind-cloud-after::after{content:var(--sun-behind-cloud)}
+.sun-behind-cloud-both::after, .sun-behind-cloud-both::before {content:var(--sun-behind-cloud)}
+.sun-behind-cloud-list { list-style: var(--sun-behind-cloud)}
+
+
+
+.taurus::before, .taurus-before::before{ content:var(--taurus)}
+.taurus-after::after{content:var(--taurus)}
+.taurus-both::after, .taurus-both::before {content:var(--taurus)}
+.taurus-list { list-style: var(--taurus)}
+
+
+
+.tent::before, .tent-before::before{ content:var(--tent)}
+.tent-after::after{content:var(--tent)}
+.tent-both::after, .tent-both::before {content:var(--tent)}
+.tent-list { list-style: var(--tent)}
+
+
+
+.three-lines-converging-left::before, .three-lines-converging-left-before::before{ content:var(--three-lines-converging-left)}
+.three-lines-converging-left-after::after{content:var(--three-lines-converging-left)}
+.three-lines-converging-left-both::after, .three-lines-converging-left-both::before {content:var(--three-lines-converging-left)}
+.three-lines-converging-left-list { list-style: var(--three-lines-converging-left)}
+
+
+
+.three-lines-converging-right::before, .three-lines-converging-right-before::before{ content:var(--three-lines-converging-right)}
+.three-lines-converging-right-after::after{content:var(--three-lines-converging-right)}
+.three-lines-converging-right-both::after, .three-lines-converging-right-both::before {content:var(--three-lines-converging-right)}
+.three-lines-converging-right-list { list-style: var(--three-lines-converging-right)}
+
+
+
+.thunder-cloud-and-rain::before, .thunder-cloud-and-rain-before::before{ content:var(--thunder-cloud-and-rain)}
+.thunder-cloud-and-rain-after::after{content:var(--thunder-cloud-and-rain)}
+.thunder-cloud-and-rain-both::after, .thunder-cloud-and-rain-both::before {content:var(--thunder-cloud-and-rain)}
+.thunder-cloud-and-rain-list { list-style: var(--thunder-cloud-and-rain)}
+
+
+
+.thunderstorm::before, .thunderstorm-before::before{ content:var(--thunderstorm)}
+.thunderstorm-after::after{content:var(--thunderstorm)}
+.thunderstorm-both::after, .thunderstorm-both::before {content:var(--thunderstorm)}
+.thunderstorm-list { list-style: var(--thunderstorm)}
+
+
+
+.trigram-for-earth::before, .trigram-for-earth-before::before{ content:var(--trigram-for-earth)}
+.trigram-for-earth-after::after{content:var(--trigram-for-earth)}
+.trigram-for-earth-both::after, .trigram-for-earth-both::before {content:var(--trigram-for-earth)}
+.trigram-for-earth-list { list-style: var(--trigram-for-earth)}
+
+
+
+.trigram-for-fire::before, .trigram-for-fire-before::before{ content:var(--trigram-for-fire)}
+.trigram-for-fire-after::after{content:var(--trigram-for-fire)}
+.trigram-for-fire-both::after, .trigram-for-fire-both::before {content:var(--trigram-for-fire)}
+.trigram-for-fire-list { list-style: var(--trigram-for-fire)}
+
+
+
+.trigram-for-heaven::before, .trigram-for-heaven-before::before{ content:var(--trigram-for-heaven)}
+.trigram-for-heaven-after::after{content:var(--trigram-for-heaven)}
+.trigram-for-heaven-both::after, .trigram-for-heaven-both::before {content:var(--trigram-for-heaven)}
+.trigram-for-heaven-list { list-style: var(--trigram-for-heaven)}
+
+
+
+.trigram-for-lake::before, .trigram-for-lake-before::before{ content:var(--trigram-for-lake)}
+.trigram-for-lake-after::after{content:var(--trigram-for-lake)}
+.trigram-for-lake-both::after, .trigram-for-lake-both::before {content:var(--trigram-for-lake)}
+.trigram-for-lake-list { list-style: var(--trigram-for-lake)}
+
+
+
+.trigram-for-mountain::before, .trigram-for-mountain-before::before{ content:var(--trigram-for-mountain)}
+.trigram-for-mountain-after::after{content:var(--trigram-for-mountain)}
+.trigram-for-mountain-both::after, .trigram-for-mountain-both::before {content:var(--trigram-for-mountain)}
+.trigram-for-mountain-list { list-style: var(--trigram-for-mountain)}
+
+
+
+.trigram-for-thunder::before, .trigram-for-thunder-before::before{ content:var(--trigram-for-thunder)}
+.trigram-for-thunder-after::after{content:var(--trigram-for-thunder)}
+.trigram-for-thunder-both::after, .trigram-for-thunder-both::before {content:var(--trigram-for-thunder)}
+.trigram-for-thunder-list { list-style: var(--trigram-for-thunder)}
+
+
+
+.trigram-for-water::before, .trigram-for-water-before::before{ content:var(--trigram-for-water)}
+.trigram-for-water-after::after{content:var(--trigram-for-water)}
+.trigram-for-water-both::after, .trigram-for-water-both::before {content:var(--trigram-for-water)}
+.trigram-for-water-list { list-style: var(--trigram-for-water)}
+
+
+
+.trigram-for-wind::before, .trigram-for-wind-before::before{ content:var(--trigram-for-wind)}
+.trigram-for-wind-after::after{content:var(--trigram-for-wind)}
+.trigram-for-wind-both::after, .trigram-for-wind-both::before {content:var(--trigram-for-wind)}
+.trigram-for-wind-list { list-style: var(--trigram-for-wind)}
+
+
+
+.turned-black-shogi-piece::before, .turned-black-shogi-piece-before::before{ content:var(--turned-black-shogi-piece)}
+.turned-black-shogi-piece-after::after{content:var(--turned-black-shogi-piece)}
+.turned-black-shogi-piece-both::after, .turned-black-shogi-piece-both::before {content:var(--turned-black-shogi-piece)}
+.turned-black-shogi-piece-list { list-style: var(--turned-black-shogi-piece)}
+
+
+
+.turned-white-shogi-piece::before, .turned-white-shogi-piece-before::before{ content:var(--turned-white-shogi-piece)}
+.turned-white-shogi-piece-after::after{content:var(--turned-white-shogi-piece)}
+.turned-white-shogi-piece-both::after, .turned-white-shogi-piece-both::before {content:var(--turned-white-shogi-piece)}
+.turned-white-shogi-piece-list { list-style: var(--turned-white-shogi-piece)}
+
+
+
+.umbrella::before, .umbrella-before::before{ content:var(--umbrella)}
+.umbrella-after::after{content:var(--umbrella)}
+.umbrella-both::after, .umbrella-both::before {content:var(--umbrella)}
+.umbrella-list { list-style: var(--umbrella)}
+
+
+
+.umbrella-on-ground::before, .umbrella-on-ground-before::before{ content:var(--umbrella-on-ground)}
+.umbrella-on-ground-after::after{content:var(--umbrella-on-ground)}
+.umbrella-on-ground-both::after, .umbrella-on-ground-both::before {content:var(--umbrella-on-ground)}
+.umbrella-on-ground-list { list-style: var(--umbrella-on-ground)}
+
+
+
+.umbrella-with-rain-drops::before, .umbrella-with-rain-drops-before::before{ content:var(--umbrella-with-rain-drops)}
+.umbrella-with-rain-drops-after::after{content:var(--umbrella-with-rain-drops)}
+.umbrella-with-rain-drops-both::after, .umbrella-with-rain-drops-both::before {content:var(--umbrella-with-rain-drops)}
+.umbrella-with-rain-drops-list { list-style: var(--umbrella-with-rain-drops)}
+
+
+
+.universal-recycling-symbol::before, .universal-recycling-symbol-before::before{ content:var(--universal-recycling-symbol)}
+.universal-recycling-symbol-after::after{content:var(--universal-recycling-symbol)}
+.universal-recycling-symbol-both::after, .universal-recycling-symbol-both::before {content:var(--universal-recycling-symbol)}
+.universal-recycling-symbol-list { list-style: var(--universal-recycling-symbol)}
+
+
+
+.unmarried-partnership-symbol::before, .unmarried-partnership-symbol-before::before{ content:var(--unmarried-partnership-symbol)}
+.unmarried-partnership-symbol-after::after{content:var(--unmarried-partnership-symbol)}
+.unmarried-partnership-symbol-both::after, .unmarried-partnership-symbol-both::before {content:var(--unmarried-partnership-symbol)}
+.unmarried-partnership-symbol-list { list-style: var(--unmarried-partnership-symbol)}
+
+
+
+.uranus::before, .uranus-before::before{ content:var(--uranus)}
+.uranus-after::after{content:var(--uranus)}
+.uranus-both::after, .uranus-both::before {content:var(--uranus)}
+.uranus-list { list-style: var(--uranus)}
+
+
+
+.vertical-male-with-stroke-sign::before, .vertical-male-with-stroke-sign-before::before{ content:var(--vertical-male-with-stroke-sign)}
+.vertical-male-with-stroke-sign-after::after{content:var(--vertical-male-with-stroke-sign)}
+.vertical-male-with-stroke-sign-both::after, .vertical-male-with-stroke-sign-both::before {content:var(--vertical-male-with-stroke-sign)}
+.vertical-male-with-stroke-sign-list { list-style: var(--vertical-male-with-stroke-sign)}
+
+
+
+.vesta::before, .vesta-before::before{ content:var(--vesta)}
+.vesta-after::after{content:var(--vesta)}
+.vesta-both::after, .vesta-both::before {content:var(--vesta)}
+.vesta-list { list-style: var(--vesta)}
+
+
+
+.virgo::before, .virgo-before::before{ content:var(--virgo)}
+.virgo-after::after{content:var(--virgo)}
+.virgo-both::after, .virgo-both::before {content:var(--virgo)}
+.virgo-list { list-style: var(--virgo)}
+
+
+
+.warning-sign::before, .warning-sign-before::before{ content:var(--warning-sign)}
+.warning-sign-after::after{content:var(--warning-sign)}
+.warning-sign-both::after, .warning-sign-both::before {content:var(--warning-sign)}
+.warning-sign-list { list-style: var(--warning-sign)}
+
+
+
+.west-syriac-cross::before, .west-syriac-cross-before::before{ content:var(--west-syriac-cross)}
+.west-syriac-cross-after::after{content:var(--west-syriac-cross)}
+.west-syriac-cross-both::after, .west-syriac-cross-both::before {content:var(--west-syriac-cross)}
+.west-syriac-cross-list { list-style: var(--west-syriac-cross)}
+
+
+
+.wheel-of-dharma::before, .wheel-of-dharma-before::before{ content:var(--wheel-of-dharma)}
+.wheel-of-dharma-after::after{content:var(--wheel-of-dharma)}
+.wheel-of-dharma-both::after, .wheel-of-dharma-both::before {content:var(--wheel-of-dharma)}
+.wheel-of-dharma-list { list-style: var(--wheel-of-dharma)}
+
+
+
+.wheelchair-symbol::before, .wheelchair-symbol-before::before{ content:var(--wheelchair-symbol)}
+.wheelchair-symbol-after::after{content:var(--wheelchair-symbol)}
+.wheelchair-symbol-both::after, .wheelchair-symbol-both::before {content:var(--wheelchair-symbol)}
+.wheelchair-symbol-list { list-style: var(--wheelchair-symbol)}
+
+
+
+.white-chess-bishop::before, .white-chess-bishop-before::before{ content:var(--white-chess-bishop)}
+.white-chess-bishop-after::after{content:var(--white-chess-bishop)}
+.white-chess-bishop-both::after, .white-chess-bishop-both::before {content:var(--white-chess-bishop)}
+.white-chess-bishop-list { list-style: var(--white-chess-bishop)}
+
+
+
+.white-chess-king::before, .white-chess-king-before::before{ content:var(--white-chess-king)}
+.white-chess-king-after::after{content:var(--white-chess-king)}
+.white-chess-king-both::after, .white-chess-king-both::before {content:var(--white-chess-king)}
+.white-chess-king-list { list-style: var(--white-chess-king)}
+
+
+
+.white-chess-knight::before, .white-chess-knight-before::before{ content:var(--white-chess-knight)}
+.white-chess-knight-after::after{content:var(--white-chess-knight)}
+.white-chess-knight-both::after, .white-chess-knight-both::before {content:var(--white-chess-knight)}
+.white-chess-knight-list { list-style: var(--white-chess-knight)}
+
+
+
+.white-chess-pawn::before, .white-chess-pawn-before::before{ content:var(--white-chess-pawn)}
+.white-chess-pawn-after::after{content:var(--white-chess-pawn)}
+.white-chess-pawn-both::after, .white-chess-pawn-both::before {content:var(--white-chess-pawn)}
+.white-chess-pawn-list { list-style: var(--white-chess-pawn)}
+
+
+
+.white-chess-queen::before, .white-chess-queen-before::before{ content:var(--white-chess-queen)}
+.white-chess-queen-after::after{content:var(--white-chess-queen)}
+.white-chess-queen-both::after, .white-chess-queen-both::before {content:var(--white-chess-queen)}
+.white-chess-queen-list { list-style: var(--white-chess-queen)}
+
+
+
+.white-chess-rook::before, .white-chess-rook-before::before{ content:var(--white-chess-rook)}
+.white-chess-rook-after::after{content:var(--white-chess-rook)}
+.white-chess-rook-both::after, .white-chess-rook-both::before {content:var(--white-chess-rook)}
+.white-chess-rook-list { list-style: var(--white-chess-rook)}
+
+
+
+.white-circle-with-dot-right::before, .white-circle-with-dot-right-before::before{ content:var(--white-circle-with-dot-right)}
+.white-circle-with-dot-right-after::after{content:var(--white-circle-with-dot-right)}
+.white-circle-with-dot-right-both::after, .white-circle-with-dot-right-both::before {content:var(--white-circle-with-dot-right)}
+.white-circle-with-dot-right-list { list-style: var(--white-circle-with-dot-right)}
+
+
+
+.white-circle-with-two-dots::before, .white-circle-with-two-dots-before::before{ content:var(--white-circle-with-two-dots)}
+.white-circle-with-two-dots-after::after{content:var(--white-circle-with-two-dots)}
+.white-circle-with-two-dots-both::after, .white-circle-with-two-dots-both::before {content:var(--white-circle-with-two-dots)}
+.white-circle-with-two-dots-list { list-style: var(--white-circle-with-two-dots)}
+
+
+
+.white-club-suit::before, .white-club-suit-before::before{ content:var(--white-club-suit)}
+.white-club-suit-after::after{content:var(--white-club-suit)}
+.white-club-suit-both::after, .white-club-suit-both::before {content:var(--white-club-suit)}
+.white-club-suit-list { list-style: var(--white-club-suit)}
+
+
+
+.white-diamond-in-square::before, .white-diamond-in-square-before::before{ content:var(--white-diamond-in-square)}
+.white-diamond-in-square-after::after{content:var(--white-diamond-in-square)}
+.white-diamond-in-square-both::after, .white-diamond-in-square-both::before {content:var(--white-diamond-in-square)}
+.white-diamond-in-square-list { list-style: var(--white-diamond-in-square)}
+
+
+
+.white-diamond-suit::before, .white-diamond-suit-before::before{ content:var(--white-diamond-suit)}
+.white-diamond-suit-after::after{content:var(--white-diamond-suit)}
+.white-diamond-suit-both::after, .white-diamond-suit-both::before {content:var(--white-diamond-suit)}
+.white-diamond-suit-list { list-style: var(--white-diamond-suit)}
+
+
+
+.white-down-pointing-index::before, .white-down-pointing-index-before::before{ content:var(--white-down-pointing-index)}
+.white-down-pointing-index-after::after{content:var(--white-down-pointing-index)}
+.white-down-pointing-index-both::after, .white-down-pointing-index-both::before {content:var(--white-down-pointing-index)}
+.white-down-pointing-index-list { list-style: var(--white-down-pointing-index)}
+
+
+
+.white-draughts-king::before, .white-draughts-king-before::before{ content:var(--white-draughts-king)}
+.white-draughts-king-after::after{content:var(--white-draughts-king)}
+.white-draughts-king-both::after, .white-draughts-king-both::before {content:var(--white-draughts-king)}
+.white-draughts-king-list { list-style: var(--white-draughts-king)}
+
+
+
+.white-draughts-man::before, .white-draughts-man-before::before{ content:var(--white-draughts-man)}
+.white-draughts-man-after::after{content:var(--white-draughts-man)}
+.white-draughts-man-both::after, .white-draughts-man-both::before {content:var(--white-draughts-man)}
+.white-draughts-man-list { list-style: var(--white-draughts-man)}
+
+
+
+.white-flag::before, .white-flag-before::before{ content:var(--white-flag)}
+.white-flag-after::after{content:var(--white-flag)}
+.white-flag-both::after, .white-flag-both::before {content:var(--white-flag)}
+.white-flag-list { list-style: var(--white-flag)}
+
+
+
+.white-flag-with-horizontal-middle-black-stripe::before, .white-flag-with-horizontal-middle-black-stripe-before::before{ content:var(--white-flag-with-horizontal-middle-black-stripe)}
+.white-flag-with-horizontal-middle-black-stripe-after::after{content:var(--white-flag-with-horizontal-middle-black-stripe)}
+.white-flag-with-horizontal-middle-black-stripe-both::after, .white-flag-with-horizontal-middle-black-stripe-both::before {content:var(--white-flag-with-horizontal-middle-black-stripe)}
+.white-flag-with-horizontal-middle-black-stripe-list { list-style: var(--white-flag-with-horizontal-middle-black-stripe)}
+
+
+
+.white-frowning-face::before, .white-frowning-face-before::before{ content:var(--white-frowning-face)}
+.white-frowning-face-after::after{content:var(--white-frowning-face)}
+.white-frowning-face-both::after, .white-frowning-face-both::before {content:var(--white-frowning-face)}
+.white-frowning-face-list { list-style: var(--white-frowning-face)}
+
+
+
+.white-heart-suit::before, .white-heart-suit-before::before{ content:var(--white-heart-suit)}
+.white-heart-suit-after::after{content:var(--white-heart-suit)}
+.white-heart-suit-both::after, .white-heart-suit-both::before {content:var(--white-heart-suit)}
+.white-heart-suit-list { list-style: var(--white-heart-suit)}
+
+
+
+.white-left-lane-merge::before, .white-left-lane-merge-before::before{ content:var(--white-left-lane-merge)}
+.white-left-lane-merge-after::after{content:var(--white-left-lane-merge)}
+.white-left-lane-merge-both::after, .white-left-lane-merge-both::before {content:var(--white-left-lane-merge)}
+.white-left-lane-merge-list { list-style: var(--white-left-lane-merge)}
+
+
+
+.white-left-pointing-index::before, .white-left-pointing-index-before::before{ content:var(--white-left-pointing-index)}
+.white-left-pointing-index-after::after{content:var(--white-left-pointing-index)}
+.white-left-pointing-index-both::after, .white-left-pointing-index-both::before {content:var(--white-left-pointing-index)}
+.white-left-pointing-index-list { list-style: var(--white-left-pointing-index)}
+
+
+
+.white-right-pointing-index::before, .white-right-pointing-index-before::before{ content:var(--white-right-pointing-index)}
+.white-right-pointing-index-after::after{content:var(--white-right-pointing-index)}
+.white-right-pointing-index-both::after, .white-right-pointing-index-both::before {content:var(--white-right-pointing-index)}
+.white-right-pointing-index-list { list-style: var(--white-right-pointing-index)}
+
+
+
+.white-shogi-piece::before, .white-shogi-piece-before::before{ content:var(--white-shogi-piece)}
+.white-shogi-piece-after::after{content:var(--white-shogi-piece)}
+.white-shogi-piece-both::after, .white-shogi-piece-both::before {content:var(--white-shogi-piece)}
+.white-shogi-piece-list { list-style: var(--white-shogi-piece)}
+
+
+
+.white-smiling-face::before, .white-smiling-face-before::before{ content:var(--white-smiling-face)}
+.white-smiling-face-after::after{content:var(--white-smiling-face)}
+.white-smiling-face-both::after, .white-smiling-face-both::before {content:var(--white-smiling-face)}
+.white-smiling-face-list { list-style: var(--white-smiling-face)}
+
+
+
+.white-spade-suit::before, .white-spade-suit-before::before{ content:var(--white-spade-suit)}
+.white-spade-suit-after::after{content:var(--white-spade-suit)}
+.white-spade-suit-both::after, .white-spade-suit-both::before {content:var(--white-spade-suit)}
+.white-spade-suit-list { list-style: var(--white-spade-suit)}
+
+
+
+.white-star::before, .white-star-before::before{ content:var(--white-star)}
+.white-star-after::after{content:var(--white-star)}
+.white-star-both::after, .white-star-both::before {content:var(--white-star)}
+.white-star-list { list-style: var(--white-star)}
+
+
+
+.white-sun-with-rays::before, .white-sun-with-rays-before::before{ content:var(--white-sun-with-rays)}
+.white-sun-with-rays-after::after{content:var(--white-sun-with-rays)}
+.white-sun-with-rays-both::after, .white-sun-with-rays-both::before {content:var(--white-sun-with-rays)}
+.white-sun-with-rays-list { list-style: var(--white-sun-with-rays)}
+
+
+
+.white-telephone::before, .white-telephone-before::before{ content:var(--white-telephone)}
+.white-telephone-after::after{content:var(--white-telephone)}
+.white-telephone-both::after, .white-telephone-both::before {content:var(--white-telephone)}
+.white-telephone-list { list-style: var(--white-telephone)}
+
+
+
+.white-two-way-left-way-traffic::before, .white-two-way-left-way-traffic-before::before{ content:var(--white-two-way-left-way-traffic)}
+.white-two-way-left-way-traffic-after::after{content:var(--white-two-way-left-way-traffic)}
+.white-two-way-left-way-traffic-both::after, .white-two-way-left-way-traffic-both::before {content:var(--white-two-way-left-way-traffic)}
+.white-two-way-left-way-traffic-list { list-style: var(--white-two-way-left-way-traffic)}
+
+
+
+.white-up-pointing-index::before, .white-up-pointing-index-before::before{ content:var(--white-up-pointing-index)}
+.white-up-pointing-index-after::after{content:var(--white-up-pointing-index)}
+.white-up-pointing-index-both::after, .white-up-pointing-index-both::before {content:var(--white-up-pointing-index)}
+.white-up-pointing-index-list { list-style: var(--white-up-pointing-index)}
+
+
+
+.yin-yang::before, .yin-yang-before::before{ content:var(--yin-yang)}
+.yin-yang-after::after{content:var(--yin-yang)}
+.yin-yang-both::after, .yin-yang-both::before {content:var(--yin-yang)}
+.yin-yang-list { list-style: var(--yin-yang)}
+}

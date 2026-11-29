@@ -1,0 +1,644 @@
+@layer emoticons {
+:root {
+--angry-face:'\1F620';
+--anguished-face:'\1F627';
+--astonished-face:'\1F632';
+--cat-face-with-tears-of-joy:'\1F639';
+--cat-face-with-wry-smile:'\1F63C';
+--confounded-face:'\1F616';
+--confused-face:'\1F615';
+--crying-cat-face:'\1F63F';
+--crying-face:'\1F622';
+--disappointed-but-relieved-face:'\1F625';
+--disappointed-face:'\1F61E';
+--dizzy-face:'\1F635';
+--expressionless-face:'\1F611';
+--face-savouring-delicious-food:'\1F60B';
+--face-screaming-in-fear:'\1F631';
+--face-throwing-a-kiss:'\1F618';
+--face-with-cold-sweat:'\1F613';
+--face-with-look-of-triumph:'\1F624';
+--face-with-medical-mask:'\1F637';
+--face-with-no-good-gesture:'\1F645';
+--face-with-ok-gesture:'\1F646';
+--face-with-open-mouth:'\1F62E';
+--face-with-open-mouth-and-cold-sweat:'\1F630';
+--face-with-rolling-eyes:'\1F644';
+--face-with-stuck-out-tongue:'\1F61B';
+--face-with-stuck-out-tongue-and-tightly-closed-eyes:'\1F61D';
+--face-with-stuck-out-tongue-and-winking-eye:'\1F61C';
+--face-with-tears-of-joy:'\1F602';
+--face-without-mouth:'\1F636';
+--fearful-face:'\1F628';
+--flushed-face:'\1F633';
+--frowning-face-with-open-mouth:'\1F626';
+--grimacing-face:'\1F62C';
+--grinning-cat-face-with-smiling-eyes:'\1F638';
+--grinning-face:'\1F600';
+--grinning-face-with-smiling-eyes:'\1F601';
+--happy-person-raising-one-hand:'\1F64B';
+--hear-no-evil-monkey:'\1F649';
+--hushed-face:'\1F62F';
+--kissing-cat-face-with-closed-eyes:'\1F63D';
+--kissing-face:'\1F617';
+--kissing-face-with-closed-eyes:'\1F61A';
+--kissing-face-with-smiling-eyes:'\1F619';
+--loudly-crying-face:'\1F62D';
+--neutral-face:'\1F610';
+--pensive-face:'\1F614';
+--persevering-face:'\1F623';
+--person-bowing-deeply:'\1F647';
+--person-frowning:'\1F64D';
+--person-raising-both-hands-in-celebration:'\1F64C';
+--person-with-folded-hands:'\1F64F';
+--person-with-pouting-face:'\1F64E';
+--pouting-cat-face:'\1F63E';
+--pouting-face:'\1F621';
+--relieved-face:'\1F60C';
+--see-no-evil-monkey:'\1F648';
+--sleeping-face:'\1F634';
+--sleepy-face:'\1F62A';
+--slightly-frowning-face:'\1F641';
+--slightly-smiling-face:'\1F642';
+--smiling-cat-face-with-heart-shaped-eyes:'\1F63B';
+--smiling-cat-face-with-open-mouth:'\1F63A';
+--smiling-face-with-halo:'\1F607';
+--smiling-face-with-heart-shaped-eyes:'\1F60D';
+--smiling-face-with-horns:'\1F608';
+--smiling-face-with-open-mouth:'\1F603';
+--smiling-face-with-open-mouth-and-cold-sweat:'\1F605';
+--smiling-face-with-open-mouth-and-smiling-eyes:'\1F604';
+--smiling-face-with-open-mouth-and-tightly-closed-eyes:'\1F606';
+--smiling-face-with-smiling-eyes:'\1F60A';
+--smiling-face-with-sunglasses:'\1F60E';
+--smirking-face:'\1F60F';
+--speak-no-evil-monkey:'\1F64A';
+--tired-face:'\1F62B';
+--unamused-face:'\1F612';
+--upside-down-face:'\1F643';
+--weary-cat-face:'\1F640';
+--weary-face:'\1F629';
+--winking-face:'\1F609';
+--worried-face:'\1F61F';
+}
+
+
+
+.angry-face::before, .angry-face-before::before{ content:var(--angry-face)}
+.angry-face-after::after{content:var(--angry-face)}
+.angry-face-both::after, .angry-face-both::before {content:var(--angry-face)}
+.angry-face-list { list-style: var(--angry-face)}
+
+
+
+.anguished-face::before, .anguished-face-before::before{ content:var(--anguished-face)}
+.anguished-face-after::after{content:var(--anguished-face)}
+.anguished-face-both::after, .anguished-face-both::before {content:var(--anguished-face)}
+.anguished-face-list { list-style: var(--anguished-face)}
+
+
+
+.astonished-face::before, .astonished-face-before::before{ content:var(--astonished-face)}
+.astonished-face-after::after{content:var(--astonished-face)}
+.astonished-face-both::after, .astonished-face-both::before {content:var(--astonished-face)}
+.astonished-face-list { list-style: var(--astonished-face)}
+
+
+
+.cat-face-with-tears-of-joy::before, .cat-face-with-tears-of-joy-before::before{ content:var(--cat-face-with-tears-of-joy)}
+.cat-face-with-tears-of-joy-after::after{content:var(--cat-face-with-tears-of-joy)}
+.cat-face-with-tears-of-joy-both::after, .cat-face-with-tears-of-joy-both::before {content:var(--cat-face-with-tears-of-joy)}
+.cat-face-with-tears-of-joy-list { list-style: var(--cat-face-with-tears-of-joy)}
+
+
+
+.cat-face-with-wry-smile::before, .cat-face-with-wry-smile-before::before{ content:var(--cat-face-with-wry-smile)}
+.cat-face-with-wry-smile-after::after{content:var(--cat-face-with-wry-smile)}
+.cat-face-with-wry-smile-both::after, .cat-face-with-wry-smile-both::before {content:var(--cat-face-with-wry-smile)}
+.cat-face-with-wry-smile-list { list-style: var(--cat-face-with-wry-smile)}
+
+
+
+.confounded-face::before, .confounded-face-before::before{ content:var(--confounded-face)}
+.confounded-face-after::after{content:var(--confounded-face)}
+.confounded-face-both::after, .confounded-face-both::before {content:var(--confounded-face)}
+.confounded-face-list { list-style: var(--confounded-face)}
+
+
+
+.confused-face::before, .confused-face-before::before{ content:var(--confused-face)}
+.confused-face-after::after{content:var(--confused-face)}
+.confused-face-both::after, .confused-face-both::before {content:var(--confused-face)}
+.confused-face-list { list-style: var(--confused-face)}
+
+
+
+.crying-cat-face::before, .crying-cat-face-before::before{ content:var(--crying-cat-face)}
+.crying-cat-face-after::after{content:var(--crying-cat-face)}
+.crying-cat-face-both::after, .crying-cat-face-both::before {content:var(--crying-cat-face)}
+.crying-cat-face-list { list-style: var(--crying-cat-face)}
+
+
+
+.crying-face::before, .crying-face-before::before{ content:var(--crying-face)}
+.crying-face-after::after{content:var(--crying-face)}
+.crying-face-both::after, .crying-face-both::before {content:var(--crying-face)}
+.crying-face-list { list-style: var(--crying-face)}
+
+
+
+.disappointed-but-relieved-face::before, .disappointed-but-relieved-face-before::before{ content:var(--disappointed-but-relieved-face)}
+.disappointed-but-relieved-face-after::after{content:var(--disappointed-but-relieved-face)}
+.disappointed-but-relieved-face-both::after, .disappointed-but-relieved-face-both::before {content:var(--disappointed-but-relieved-face)}
+.disappointed-but-relieved-face-list { list-style: var(--disappointed-but-relieved-face)}
+
+
+
+.disappointed-face::before, .disappointed-face-before::before{ content:var(--disappointed-face)}
+.disappointed-face-after::after{content:var(--disappointed-face)}
+.disappointed-face-both::after, .disappointed-face-both::before {content:var(--disappointed-face)}
+.disappointed-face-list { list-style: var(--disappointed-face)}
+
+
+
+.dizzy-face::before, .dizzy-face-before::before{ content:var(--dizzy-face)}
+.dizzy-face-after::after{content:var(--dizzy-face)}
+.dizzy-face-both::after, .dizzy-face-both::before {content:var(--dizzy-face)}
+.dizzy-face-list { list-style: var(--dizzy-face)}
+
+
+
+.expressionless-face::before, .expressionless-face-before::before{ content:var(--expressionless-face)}
+.expressionless-face-after::after{content:var(--expressionless-face)}
+.expressionless-face-both::after, .expressionless-face-both::before {content:var(--expressionless-face)}
+.expressionless-face-list { list-style: var(--expressionless-face)}
+
+
+
+.face-savouring-delicious-food::before, .face-savouring-delicious-food-before::before{ content:var(--face-savouring-delicious-food)}
+.face-savouring-delicious-food-after::after{content:var(--face-savouring-delicious-food)}
+.face-savouring-delicious-food-both::after, .face-savouring-delicious-food-both::before {content:var(--face-savouring-delicious-food)}
+.face-savouring-delicious-food-list { list-style: var(--face-savouring-delicious-food)}
+
+
+
+.face-screaming-in-fear::before, .face-screaming-in-fear-before::before{ content:var(--face-screaming-in-fear)}
+.face-screaming-in-fear-after::after{content:var(--face-screaming-in-fear)}
+.face-screaming-in-fear-both::after, .face-screaming-in-fear-both::before {content:var(--face-screaming-in-fear)}
+.face-screaming-in-fear-list { list-style: var(--face-screaming-in-fear)}
+
+
+
+.face-throwing-a-kiss::before, .face-throwing-a-kiss-before::before{ content:var(--face-throwing-a-kiss)}
+.face-throwing-a-kiss-after::after{content:var(--face-throwing-a-kiss)}
+.face-throwing-a-kiss-both::after, .face-throwing-a-kiss-both::before {content:var(--face-throwing-a-kiss)}
+.face-throwing-a-kiss-list { list-style: var(--face-throwing-a-kiss)}
+
+
+
+.face-with-cold-sweat::before, .face-with-cold-sweat-before::before{ content:var(--face-with-cold-sweat)}
+.face-with-cold-sweat-after::after{content:var(--face-with-cold-sweat)}
+.face-with-cold-sweat-both::after, .face-with-cold-sweat-both::before {content:var(--face-with-cold-sweat)}
+.face-with-cold-sweat-list { list-style: var(--face-with-cold-sweat)}
+
+
+
+.face-with-look-of-triumph::before, .face-with-look-of-triumph-before::before{ content:var(--face-with-look-of-triumph)}
+.face-with-look-of-triumph-after::after{content:var(--face-with-look-of-triumph)}
+.face-with-look-of-triumph-both::after, .face-with-look-of-triumph-both::before {content:var(--face-with-look-of-triumph)}
+.face-with-look-of-triumph-list { list-style: var(--face-with-look-of-triumph)}
+
+
+
+.face-with-medical-mask::before, .face-with-medical-mask-before::before{ content:var(--face-with-medical-mask)}
+.face-with-medical-mask-after::after{content:var(--face-with-medical-mask)}
+.face-with-medical-mask-both::after, .face-with-medical-mask-both::before {content:var(--face-with-medical-mask)}
+.face-with-medical-mask-list { list-style: var(--face-with-medical-mask)}
+
+
+
+.face-with-no-good-gesture::before, .face-with-no-good-gesture-before::before{ content:var(--face-with-no-good-gesture)}
+.face-with-no-good-gesture-after::after{content:var(--face-with-no-good-gesture)}
+.face-with-no-good-gesture-both::after, .face-with-no-good-gesture-both::before {content:var(--face-with-no-good-gesture)}
+.face-with-no-good-gesture-list { list-style: var(--face-with-no-good-gesture)}
+
+
+
+.face-with-ok-gesture::before, .face-with-ok-gesture-before::before{ content:var(--face-with-ok-gesture)}
+.face-with-ok-gesture-after::after{content:var(--face-with-ok-gesture)}
+.face-with-ok-gesture-both::after, .face-with-ok-gesture-both::before {content:var(--face-with-ok-gesture)}
+.face-with-ok-gesture-list { list-style: var(--face-with-ok-gesture)}
+
+
+
+.face-with-open-mouth::before, .face-with-open-mouth-before::before{ content:var(--face-with-open-mouth)}
+.face-with-open-mouth-after::after{content:var(--face-with-open-mouth)}
+.face-with-open-mouth-both::after, .face-with-open-mouth-both::before {content:var(--face-with-open-mouth)}
+.face-with-open-mouth-list { list-style: var(--face-with-open-mouth)}
+
+
+
+.face-with-open-mouth-and-cold-sweat::before, .face-with-open-mouth-and-cold-sweat-before::before{ content:var(--face-with-open-mouth-and-cold-sweat)}
+.face-with-open-mouth-and-cold-sweat-after::after{content:var(--face-with-open-mouth-and-cold-sweat)}
+.face-with-open-mouth-and-cold-sweat-both::after, .face-with-open-mouth-and-cold-sweat-both::before {content:var(--face-with-open-mouth-and-cold-sweat)}
+.face-with-open-mouth-and-cold-sweat-list { list-style: var(--face-with-open-mouth-and-cold-sweat)}
+
+
+
+.face-with-rolling-eyes::before, .face-with-rolling-eyes-before::before{ content:var(--face-with-rolling-eyes)}
+.face-with-rolling-eyes-after::after{content:var(--face-with-rolling-eyes)}
+.face-with-rolling-eyes-both::after, .face-with-rolling-eyes-both::before {content:var(--face-with-rolling-eyes)}
+.face-with-rolling-eyes-list { list-style: var(--face-with-rolling-eyes)}
+
+
+
+.face-with-stuck-out-tongue::before, .face-with-stuck-out-tongue-before::before{ content:var(--face-with-stuck-out-tongue)}
+.face-with-stuck-out-tongue-after::after{content:var(--face-with-stuck-out-tongue)}
+.face-with-stuck-out-tongue-both::after, .face-with-stuck-out-tongue-both::before {content:var(--face-with-stuck-out-tongue)}
+.face-with-stuck-out-tongue-list { list-style: var(--face-with-stuck-out-tongue)}
+
+
+
+.face-with-stuck-out-tongue-and-tightly-closed-eyes::before, .face-with-stuck-out-tongue-and-tightly-closed-eyes-before::before{ content:var(--face-with-stuck-out-tongue-and-tightly-closed-eyes)}
+.face-with-stuck-out-tongue-and-tightly-closed-eyes-after::after{content:var(--face-with-stuck-out-tongue-and-tightly-closed-eyes)}
+.face-with-stuck-out-tongue-and-tightly-closed-eyes-both::after, .face-with-stuck-out-tongue-and-tightly-closed-eyes-both::before {content:var(--face-with-stuck-out-tongue-and-tightly-closed-eyes)}
+.face-with-stuck-out-tongue-and-tightly-closed-eyes-list { list-style: var(--face-with-stuck-out-tongue-and-tightly-closed-eyes)}
+
+
+
+.face-with-stuck-out-tongue-and-winking-eye::before, .face-with-stuck-out-tongue-and-winking-eye-before::before{ content:var(--face-with-stuck-out-tongue-and-winking-eye)}
+.face-with-stuck-out-tongue-and-winking-eye-after::after{content:var(--face-with-stuck-out-tongue-and-winking-eye)}
+.face-with-stuck-out-tongue-and-winking-eye-both::after, .face-with-stuck-out-tongue-and-winking-eye-both::before {content:var(--face-with-stuck-out-tongue-and-winking-eye)}
+.face-with-stuck-out-tongue-and-winking-eye-list { list-style: var(--face-with-stuck-out-tongue-and-winking-eye)}
+
+
+
+.face-with-tears-of-joy::before, .face-with-tears-of-joy-before::before{ content:var(--face-with-tears-of-joy)}
+.face-with-tears-of-joy-after::after{content:var(--face-with-tears-of-joy)}
+.face-with-tears-of-joy-both::after, .face-with-tears-of-joy-both::before {content:var(--face-with-tears-of-joy)}
+.face-with-tears-of-joy-list { list-style: var(--face-with-tears-of-joy)}
+
+
+
+.face-without-mouth::before, .face-without-mouth-before::before{ content:var(--face-without-mouth)}
+.face-without-mouth-after::after{content:var(--face-without-mouth)}
+.face-without-mouth-both::after, .face-without-mouth-both::before {content:var(--face-without-mouth)}
+.face-without-mouth-list { list-style: var(--face-without-mouth)}
+
+
+
+.fearful-face::before, .fearful-face-before::before{ content:var(--fearful-face)}
+.fearful-face-after::after{content:var(--fearful-face)}
+.fearful-face-both::after, .fearful-face-both::before {content:var(--fearful-face)}
+.fearful-face-list { list-style: var(--fearful-face)}
+
+
+
+.flushed-face::before, .flushed-face-before::before{ content:var(--flushed-face)}
+.flushed-face-after::after{content:var(--flushed-face)}
+.flushed-face-both::after, .flushed-face-both::before {content:var(--flushed-face)}
+.flushed-face-list { list-style: var(--flushed-face)}
+
+
+
+.frowning-face-with-open-mouth::before, .frowning-face-with-open-mouth-before::before{ content:var(--frowning-face-with-open-mouth)}
+.frowning-face-with-open-mouth-after::after{content:var(--frowning-face-with-open-mouth)}
+.frowning-face-with-open-mouth-both::after, .frowning-face-with-open-mouth-both::before {content:var(--frowning-face-with-open-mouth)}
+.frowning-face-with-open-mouth-list { list-style: var(--frowning-face-with-open-mouth)}
+
+
+
+.grimacing-face::before, .grimacing-face-before::before{ content:var(--grimacing-face)}
+.grimacing-face-after::after{content:var(--grimacing-face)}
+.grimacing-face-both::after, .grimacing-face-both::before {content:var(--grimacing-face)}
+.grimacing-face-list { list-style: var(--grimacing-face)}
+
+
+
+.grinning-cat-face-with-smiling-eyes::before, .grinning-cat-face-with-smiling-eyes-before::before{ content:var(--grinning-cat-face-with-smiling-eyes)}
+.grinning-cat-face-with-smiling-eyes-after::after{content:var(--grinning-cat-face-with-smiling-eyes)}
+.grinning-cat-face-with-smiling-eyes-both::after, .grinning-cat-face-with-smiling-eyes-both::before {content:var(--grinning-cat-face-with-smiling-eyes)}
+.grinning-cat-face-with-smiling-eyes-list { list-style: var(--grinning-cat-face-with-smiling-eyes)}
+
+
+
+.grinning-face::before, .grinning-face-before::before{ content:var(--grinning-face)}
+.grinning-face-after::after{content:var(--grinning-face)}
+.grinning-face-both::after, .grinning-face-both::before {content:var(--grinning-face)}
+.grinning-face-list { list-style: var(--grinning-face)}
+
+
+
+.grinning-face-with-smiling-eyes::before, .grinning-face-with-smiling-eyes-before::before{ content:var(--grinning-face-with-smiling-eyes)}
+.grinning-face-with-smiling-eyes-after::after{content:var(--grinning-face-with-smiling-eyes)}
+.grinning-face-with-smiling-eyes-both::after, .grinning-face-with-smiling-eyes-both::before {content:var(--grinning-face-with-smiling-eyes)}
+.grinning-face-with-smiling-eyes-list { list-style: var(--grinning-face-with-smiling-eyes)}
+
+
+
+.happy-person-raising-one-hand::before, .happy-person-raising-one-hand-before::before{ content:var(--happy-person-raising-one-hand)}
+.happy-person-raising-one-hand-after::after{content:var(--happy-person-raising-one-hand)}
+.happy-person-raising-one-hand-both::after, .happy-person-raising-one-hand-both::before {content:var(--happy-person-raising-one-hand)}
+.happy-person-raising-one-hand-list { list-style: var(--happy-person-raising-one-hand)}
+
+
+
+.hear-no-evil-monkey::before, .hear-no-evil-monkey-before::before{ content:var(--hear-no-evil-monkey)}
+.hear-no-evil-monkey-after::after{content:var(--hear-no-evil-monkey)}
+.hear-no-evil-monkey-both::after, .hear-no-evil-monkey-both::before {content:var(--hear-no-evil-monkey)}
+.hear-no-evil-monkey-list { list-style: var(--hear-no-evil-monkey)}
+
+
+
+.hushed-face::before, .hushed-face-before::before{ content:var(--hushed-face)}
+.hushed-face-after::after{content:var(--hushed-face)}
+.hushed-face-both::after, .hushed-face-both::before {content:var(--hushed-face)}
+.hushed-face-list { list-style: var(--hushed-face)}
+
+
+
+.kissing-cat-face-with-closed-eyes::before, .kissing-cat-face-with-closed-eyes-before::before{ content:var(--kissing-cat-face-with-closed-eyes)}
+.kissing-cat-face-with-closed-eyes-after::after{content:var(--kissing-cat-face-with-closed-eyes)}
+.kissing-cat-face-with-closed-eyes-both::after, .kissing-cat-face-with-closed-eyes-both::before {content:var(--kissing-cat-face-with-closed-eyes)}
+.kissing-cat-face-with-closed-eyes-list { list-style: var(--kissing-cat-face-with-closed-eyes)}
+
+
+
+.kissing-face::before, .kissing-face-before::before{ content:var(--kissing-face)}
+.kissing-face-after::after{content:var(--kissing-face)}
+.kissing-face-both::after, .kissing-face-both::before {content:var(--kissing-face)}
+.kissing-face-list { list-style: var(--kissing-face)}
+
+
+
+.kissing-face-with-closed-eyes::before, .kissing-face-with-closed-eyes-before::before{ content:var(--kissing-face-with-closed-eyes)}
+.kissing-face-with-closed-eyes-after::after{content:var(--kissing-face-with-closed-eyes)}
+.kissing-face-with-closed-eyes-both::after, .kissing-face-with-closed-eyes-both::before {content:var(--kissing-face-with-closed-eyes)}
+.kissing-face-with-closed-eyes-list { list-style: var(--kissing-face-with-closed-eyes)}
+
+
+
+.kissing-face-with-smiling-eyes::before, .kissing-face-with-smiling-eyes-before::before{ content:var(--kissing-face-with-smiling-eyes)}
+.kissing-face-with-smiling-eyes-after::after{content:var(--kissing-face-with-smiling-eyes)}
+.kissing-face-with-smiling-eyes-both::after, .kissing-face-with-smiling-eyes-both::before {content:var(--kissing-face-with-smiling-eyes)}
+.kissing-face-with-smiling-eyes-list { list-style: var(--kissing-face-with-smiling-eyes)}
+
+
+
+.loudly-crying-face::before, .loudly-crying-face-before::before{ content:var(--loudly-crying-face)}
+.loudly-crying-face-after::after{content:var(--loudly-crying-face)}
+.loudly-crying-face-both::after, .loudly-crying-face-both::before {content:var(--loudly-crying-face)}
+.loudly-crying-face-list { list-style: var(--loudly-crying-face)}
+
+
+
+.neutral-face::before, .neutral-face-before::before{ content:var(--neutral-face)}
+.neutral-face-after::after{content:var(--neutral-face)}
+.neutral-face-both::after, .neutral-face-both::before {content:var(--neutral-face)}
+.neutral-face-list { list-style: var(--neutral-face)}
+
+
+
+.pensive-face::before, .pensive-face-before::before{ content:var(--pensive-face)}
+.pensive-face-after::after{content:var(--pensive-face)}
+.pensive-face-both::after, .pensive-face-both::before {content:var(--pensive-face)}
+.pensive-face-list { list-style: var(--pensive-face)}
+
+
+
+.persevering-face::before, .persevering-face-before::before{ content:var(--persevering-face)}
+.persevering-face-after::after{content:var(--persevering-face)}
+.persevering-face-both::after, .persevering-face-both::before {content:var(--persevering-face)}
+.persevering-face-list { list-style: var(--persevering-face)}
+
+
+
+.person-bowing-deeply::before, .person-bowing-deeply-before::before{ content:var(--person-bowing-deeply)}
+.person-bowing-deeply-after::after{content:var(--person-bowing-deeply)}
+.person-bowing-deeply-both::after, .person-bowing-deeply-both::before {content:var(--person-bowing-deeply)}
+.person-bowing-deeply-list { list-style: var(--person-bowing-deeply)}
+
+
+
+.person-frowning::before, .person-frowning-before::before{ content:var(--person-frowning)}
+.person-frowning-after::after{content:var(--person-frowning)}
+.person-frowning-both::after, .person-frowning-both::before {content:var(--person-frowning)}
+.person-frowning-list { list-style: var(--person-frowning)}
+
+
+
+.person-raising-both-hands-in-celebration::before, .person-raising-both-hands-in-celebration-before::before{ content:var(--person-raising-both-hands-in-celebration)}
+.person-raising-both-hands-in-celebration-after::after{content:var(--person-raising-both-hands-in-celebration)}
+.person-raising-both-hands-in-celebration-both::after, .person-raising-both-hands-in-celebration-both::before {content:var(--person-raising-both-hands-in-celebration)}
+.person-raising-both-hands-in-celebration-list { list-style: var(--person-raising-both-hands-in-celebration)}
+
+
+
+.person-with-folded-hands::before, .person-with-folded-hands-before::before{ content:var(--person-with-folded-hands)}
+.person-with-folded-hands-after::after{content:var(--person-with-folded-hands)}
+.person-with-folded-hands-both::after, .person-with-folded-hands-both::before {content:var(--person-with-folded-hands)}
+.person-with-folded-hands-list { list-style: var(--person-with-folded-hands)}
+
+
+
+.person-with-pouting-face::before, .person-with-pouting-face-before::before{ content:var(--person-with-pouting-face)}
+.person-with-pouting-face-after::after{content:var(--person-with-pouting-face)}
+.person-with-pouting-face-both::after, .person-with-pouting-face-both::before {content:var(--person-with-pouting-face)}
+.person-with-pouting-face-list { list-style: var(--person-with-pouting-face)}
+
+
+
+.pouting-cat-face::before, .pouting-cat-face-before::before{ content:var(--pouting-cat-face)}
+.pouting-cat-face-after::after{content:var(--pouting-cat-face)}
+.pouting-cat-face-both::after, .pouting-cat-face-both::before {content:var(--pouting-cat-face)}
+.pouting-cat-face-list { list-style: var(--pouting-cat-face)}
+
+
+
+.pouting-face::before, .pouting-face-before::before{ content:var(--pouting-face)}
+.pouting-face-after::after{content:var(--pouting-face)}
+.pouting-face-both::after, .pouting-face-both::before {content:var(--pouting-face)}
+.pouting-face-list { list-style: var(--pouting-face)}
+
+
+
+.relieved-face::before, .relieved-face-before::before{ content:var(--relieved-face)}
+.relieved-face-after::after{content:var(--relieved-face)}
+.relieved-face-both::after, .relieved-face-both::before {content:var(--relieved-face)}
+.relieved-face-list { list-style: var(--relieved-face)}
+
+
+
+.see-no-evil-monkey::before, .see-no-evil-monkey-before::before{ content:var(--see-no-evil-monkey)}
+.see-no-evil-monkey-after::after{content:var(--see-no-evil-monkey)}
+.see-no-evil-monkey-both::after, .see-no-evil-monkey-both::before {content:var(--see-no-evil-monkey)}
+.see-no-evil-monkey-list { list-style: var(--see-no-evil-monkey)}
+
+
+
+.sleeping-face::before, .sleeping-face-before::before{ content:var(--sleeping-face)}
+.sleeping-face-after::after{content:var(--sleeping-face)}
+.sleeping-face-both::after, .sleeping-face-both::before {content:var(--sleeping-face)}
+.sleeping-face-list { list-style: var(--sleeping-face)}
+
+
+
+.sleepy-face::before, .sleepy-face-before::before{ content:var(--sleepy-face)}
+.sleepy-face-after::after{content:var(--sleepy-face)}
+.sleepy-face-both::after, .sleepy-face-both::before {content:var(--sleepy-face)}
+.sleepy-face-list { list-style: var(--sleepy-face)}
+
+
+
+.slightly-frowning-face::before, .slightly-frowning-face-before::before{ content:var(--slightly-frowning-face)}
+.slightly-frowning-face-after::after{content:var(--slightly-frowning-face)}
+.slightly-frowning-face-both::after, .slightly-frowning-face-both::before {content:var(--slightly-frowning-face)}
+.slightly-frowning-face-list { list-style: var(--slightly-frowning-face)}
+
+
+
+.slightly-smiling-face::before, .slightly-smiling-face-before::before{ content:var(--slightly-smiling-face)}
+.slightly-smiling-face-after::after{content:var(--slightly-smiling-face)}
+.slightly-smiling-face-both::after, .slightly-smiling-face-both::before {content:var(--slightly-smiling-face)}
+.slightly-smiling-face-list { list-style: var(--slightly-smiling-face)}
+
+
+
+.smiling-cat-face-with-heart-shaped-eyes::before, .smiling-cat-face-with-heart-shaped-eyes-before::before{ content:var(--smiling-cat-face-with-heart-shaped-eyes)}
+.smiling-cat-face-with-heart-shaped-eyes-after::after{content:var(--smiling-cat-face-with-heart-shaped-eyes)}
+.smiling-cat-face-with-heart-shaped-eyes-both::after, .smiling-cat-face-with-heart-shaped-eyes-both::before {content:var(--smiling-cat-face-with-heart-shaped-eyes)}
+.smiling-cat-face-with-heart-shaped-eyes-list { list-style: var(--smiling-cat-face-with-heart-shaped-eyes)}
+
+
+
+.smiling-cat-face-with-open-mouth::before, .smiling-cat-face-with-open-mouth-before::before{ content:var(--smiling-cat-face-with-open-mouth)}
+.smiling-cat-face-with-open-mouth-after::after{content:var(--smiling-cat-face-with-open-mouth)}
+.smiling-cat-face-with-open-mouth-both::after, .smiling-cat-face-with-open-mouth-both::before {content:var(--smiling-cat-face-with-open-mouth)}
+.smiling-cat-face-with-open-mouth-list { list-style: var(--smiling-cat-face-with-open-mouth)}
+
+
+
+.smiling-face-with-halo::before, .smiling-face-with-halo-before::before{ content:var(--smiling-face-with-halo)}
+.smiling-face-with-halo-after::after{content:var(--smiling-face-with-halo)}
+.smiling-face-with-halo-both::after, .smiling-face-with-halo-both::before {content:var(--smiling-face-with-halo)}
+.smiling-face-with-halo-list { list-style: var(--smiling-face-with-halo)}
+
+
+
+.smiling-face-with-heart-shaped-eyes::before, .smiling-face-with-heart-shaped-eyes-before::before{ content:var(--smiling-face-with-heart-shaped-eyes)}
+.smiling-face-with-heart-shaped-eyes-after::after{content:var(--smiling-face-with-heart-shaped-eyes)}
+.smiling-face-with-heart-shaped-eyes-both::after, .smiling-face-with-heart-shaped-eyes-both::before {content:var(--smiling-face-with-heart-shaped-eyes)}
+.smiling-face-with-heart-shaped-eyes-list { list-style: var(--smiling-face-with-heart-shaped-eyes)}
+
+
+
+.smiling-face-with-horns::before, .smiling-face-with-horns-before::before{ content:var(--smiling-face-with-horns)}
+.smiling-face-with-horns-after::after{content:var(--smiling-face-with-horns)}
+.smiling-face-with-horns-both::after, .smiling-face-with-horns-both::before {content:var(--smiling-face-with-horns)}
+.smiling-face-with-horns-list { list-style: var(--smiling-face-with-horns)}
+
+
+
+.smiling-face-with-open-mouth::before, .smiling-face-with-open-mouth-before::before{ content:var(--smiling-face-with-open-mouth)}
+.smiling-face-with-open-mouth-after::after{content:var(--smiling-face-with-open-mouth)}
+.smiling-face-with-open-mouth-both::after, .smiling-face-with-open-mouth-both::before {content:var(--smiling-face-with-open-mouth)}
+.smiling-face-with-open-mouth-list { list-style: var(--smiling-face-with-open-mouth)}
+
+
+
+.smiling-face-with-open-mouth-and-cold-sweat::before, .smiling-face-with-open-mouth-and-cold-sweat-before::before{ content:var(--smiling-face-with-open-mouth-and-cold-sweat)}
+.smiling-face-with-open-mouth-and-cold-sweat-after::after{content:var(--smiling-face-with-open-mouth-and-cold-sweat)}
+.smiling-face-with-open-mouth-and-cold-sweat-both::after, .smiling-face-with-open-mouth-and-cold-sweat-both::before {content:var(--smiling-face-with-open-mouth-and-cold-sweat)}
+.smiling-face-with-open-mouth-and-cold-sweat-list { list-style: var(--smiling-face-with-open-mouth-and-cold-sweat)}
+
+
+
+.smiling-face-with-open-mouth-and-smiling-eyes::before, .smiling-face-with-open-mouth-and-smiling-eyes-before::before{ content:var(--smiling-face-with-open-mouth-and-smiling-eyes)}
+.smiling-face-with-open-mouth-and-smiling-eyes-after::after{content:var(--smiling-face-with-open-mouth-and-smiling-eyes)}
+.smiling-face-with-open-mouth-and-smiling-eyes-both::after, .smiling-face-with-open-mouth-and-smiling-eyes-both::before {content:var(--smiling-face-with-open-mouth-and-smiling-eyes)}
+.smiling-face-with-open-mouth-and-smiling-eyes-list { list-style: var(--smiling-face-with-open-mouth-and-smiling-eyes)}
+
+
+
+.smiling-face-with-open-mouth-and-tightly-closed-eyes::before, .smiling-face-with-open-mouth-and-tightly-closed-eyes-before::before{ content:var(--smiling-face-with-open-mouth-and-tightly-closed-eyes)}
+.smiling-face-with-open-mouth-and-tightly-closed-eyes-after::after{content:var(--smiling-face-with-open-mouth-and-tightly-closed-eyes)}
+.smiling-face-with-open-mouth-and-tightly-closed-eyes-both::after, .smiling-face-with-open-mouth-and-tightly-closed-eyes-both::before {content:var(--smiling-face-with-open-mouth-and-tightly-closed-eyes)}
+.smiling-face-with-open-mouth-and-tightly-closed-eyes-list { list-style: var(--smiling-face-with-open-mouth-and-tightly-closed-eyes)}
+
+
+
+.smiling-face-with-smiling-eyes::before, .smiling-face-with-smiling-eyes-before::before{ content:var(--smiling-face-with-smiling-eyes)}
+.smiling-face-with-smiling-eyes-after::after{content:var(--smiling-face-with-smiling-eyes)}
+.smiling-face-with-smiling-eyes-both::after, .smiling-face-with-smiling-eyes-both::before {content:var(--smiling-face-with-smiling-eyes)}
+.smiling-face-with-smiling-eyes-list { list-style: var(--smiling-face-with-smiling-eyes)}
+
+
+
+.smiling-face-with-sunglasses::before, .smiling-face-with-sunglasses-before::before{ content:var(--smiling-face-with-sunglasses)}
+.smiling-face-with-sunglasses-after::after{content:var(--smiling-face-with-sunglasses)}
+.smiling-face-with-sunglasses-both::after, .smiling-face-with-sunglasses-both::before {content:var(--smiling-face-with-sunglasses)}
+.smiling-face-with-sunglasses-list { list-style: var(--smiling-face-with-sunglasses)}
+
+
+
+.smirking-face::before, .smirking-face-before::before{ content:var(--smirking-face)}
+.smirking-face-after::after{content:var(--smirking-face)}
+.smirking-face-both::after, .smirking-face-both::before {content:var(--smirking-face)}
+.smirking-face-list { list-style: var(--smirking-face)}
+
+
+
+.speak-no-evil-monkey::before, .speak-no-evil-monkey-before::before{ content:var(--speak-no-evil-monkey)}
+.speak-no-evil-monkey-after::after{content:var(--speak-no-evil-monkey)}
+.speak-no-evil-monkey-both::after, .speak-no-evil-monkey-both::before {content:var(--speak-no-evil-monkey)}
+.speak-no-evil-monkey-list { list-style: var(--speak-no-evil-monkey)}
+
+
+
+.tired-face::before, .tired-face-before::before{ content:var(--tired-face)}
+.tired-face-after::after{content:var(--tired-face)}
+.tired-face-both::after, .tired-face-both::before {content:var(--tired-face)}
+.tired-face-list { list-style: var(--tired-face)}
+
+
+
+.unamused-face::before, .unamused-face-before::before{ content:var(--unamused-face)}
+.unamused-face-after::after{content:var(--unamused-face)}
+.unamused-face-both::after, .unamused-face-both::before {content:var(--unamused-face)}
+.unamused-face-list { list-style: var(--unamused-face)}
+
+
+
+.upside-down-face::before, .upside-down-face-before::before{ content:var(--upside-down-face)}
+.upside-down-face-after::after{content:var(--upside-down-face)}
+.upside-down-face-both::after, .upside-down-face-both::before {content:var(--upside-down-face)}
+.upside-down-face-list { list-style: var(--upside-down-face)}
+
+
+
+.weary-cat-face::before, .weary-cat-face-before::before{ content:var(--weary-cat-face)}
+.weary-cat-face-after::after{content:var(--weary-cat-face)}
+.weary-cat-face-both::after, .weary-cat-face-both::before {content:var(--weary-cat-face)}
+.weary-cat-face-list { list-style: var(--weary-cat-face)}
+
+
+
+.weary-face::before, .weary-face-before::before{ content:var(--weary-face)}
+.weary-face-after::after{content:var(--weary-face)}
+.weary-face-both::after, .weary-face-both::before {content:var(--weary-face)}
+.weary-face-list { list-style: var(--weary-face)}
+
+
+
+.winking-face::before, .winking-face-before::before{ content:var(--winking-face)}
+.winking-face-after::after{content:var(--winking-face)}
+.winking-face-both::after, .winking-face-both::before {content:var(--winking-face)}
+.winking-face-list { list-style: var(--winking-face)}
+
+
+
+.worried-face::before, .worried-face-before::before{ content:var(--worried-face)}
+.worried-face-after::after{content:var(--worried-face)}
+.worried-face-both::after, .worried-face-both::before {content:var(--worried-face)}
+.worried-face-list { list-style: var(--worried-face)}
+}

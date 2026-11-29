@@ -1,0 +1,268 @@
+@layer currency-symbols {
+:root {
+--austral-sign:'\20B3';
+--bitcoin-sign:'\20BF';
+--cedi-sign:'\20B5';
+--colon-sign:'\20A1';
+--cruzeiro-sign:'\20A2';
+--dong-sign:'\20AB';
+--drachma-sign:'\20AF';
+--euro-sign:'\20AC';
+--euro-currency-sign:'\20A0';
+--french-franc-sign:'\20A3';
+--german-penny-sign:'\20B0';
+--guarani-sign:'\20B2';
+--hryvnia-sign:'\20B4';
+--indian-rupee-sign:'\20B9';
+--kip-sign:'\20AD';
+--lari-sign:'\20BE';
+--lira-sign:'\20A4';
+--livre-tournois-sign:'\20B6';
+--manat-sign:'\20BC';
+--mill-sign:'\20A5';
+--naira-sign:'\20A6';
+--new-sheqel-sign:'\20AA';
+--nordic-mark-sign:'\20BB';
+--peseta-sign:'\20A7';
+--peso-sign:'\20B1';
+--ruble-sign:'\20BD';
+--rupee-sign:'\20A8';
+--som-sign:'\20C0';
+--spesmilo-sign:'\20B7';
+--tenge-sign:'\20B8';
+--tugrik-sign:'\20AE';
+--turkish-lira-sign:'\20BA';
+--won-sign:'\20A9';
+}
+
+
+
+.austral-sign::before, .austral-sign-before::before{ content:var(--austral-sign)}
+.austral-sign-after::after{content:var(--austral-sign)}
+.austral-sign-both::after, .austral-sign-both::before {content:var(--austral-sign)}
+.austral-sign-list { list-style: var(--austral-sign)}
+
+
+
+.bitcoin-sign::before, .bitcoin-sign-before::before{ content:var(--bitcoin-sign)}
+.bitcoin-sign-after::after{content:var(--bitcoin-sign)}
+.bitcoin-sign-both::after, .bitcoin-sign-both::before {content:var(--bitcoin-sign)}
+.bitcoin-sign-list { list-style: var(--bitcoin-sign)}
+
+
+
+.cedi-sign::before, .cedi-sign-before::before{ content:var(--cedi-sign)}
+.cedi-sign-after::after{content:var(--cedi-sign)}
+.cedi-sign-both::after, .cedi-sign-both::before {content:var(--cedi-sign)}
+.cedi-sign-list { list-style: var(--cedi-sign)}
+
+
+
+.colon-sign::before, .colon-sign-before::before{ content:var(--colon-sign)}
+.colon-sign-after::after{content:var(--colon-sign)}
+.colon-sign-both::after, .colon-sign-both::before {content:var(--colon-sign)}
+.colon-sign-list { list-style: var(--colon-sign)}
+
+
+
+.cruzeiro-sign::before, .cruzeiro-sign-before::before{ content:var(--cruzeiro-sign)}
+.cruzeiro-sign-after::after{content:var(--cruzeiro-sign)}
+.cruzeiro-sign-both::after, .cruzeiro-sign-both::before {content:var(--cruzeiro-sign)}
+.cruzeiro-sign-list { list-style: var(--cruzeiro-sign)}
+
+
+
+.dong-sign::before, .dong-sign-before::before{ content:var(--dong-sign)}
+.dong-sign-after::after{content:var(--dong-sign)}
+.dong-sign-both::after, .dong-sign-both::before {content:var(--dong-sign)}
+.dong-sign-list { list-style: var(--dong-sign)}
+
+
+
+.drachma-sign::before, .drachma-sign-before::before{ content:var(--drachma-sign)}
+.drachma-sign-after::after{content:var(--drachma-sign)}
+.drachma-sign-both::after, .drachma-sign-both::before {content:var(--drachma-sign)}
+.drachma-sign-list { list-style: var(--drachma-sign)}
+
+
+
+.euro-sign::before, .euro-sign-before::before{ content:var(--euro-sign)}
+.euro-sign-after::after{content:var(--euro-sign)}
+.euro-sign-both::after, .euro-sign-both::before {content:var(--euro-sign)}
+.euro-sign-list { list-style: var(--euro-sign)}
+
+
+
+.euro-currency-sign::before, .euro-currency-sign-before::before{ content:var(--euro-currency-sign)}
+.euro-currency-sign-after::after{content:var(--euro-currency-sign)}
+.euro-currency-sign-both::after, .euro-currency-sign-both::before {content:var(--euro-currency-sign)}
+.euro-currency-sign-list { list-style: var(--euro-currency-sign)}
+
+
+
+.french-franc-sign::before, .french-franc-sign-before::before{ content:var(--french-franc-sign)}
+.french-franc-sign-after::after{content:var(--french-franc-sign)}
+.french-franc-sign-both::after, .french-franc-sign-both::before {content:var(--french-franc-sign)}
+.french-franc-sign-list { list-style: var(--french-franc-sign)}
+
+
+
+.german-penny-sign::before, .german-penny-sign-before::before{ content:var(--german-penny-sign)}
+.german-penny-sign-after::after{content:var(--german-penny-sign)}
+.german-penny-sign-both::after, .german-penny-sign-both::before {content:var(--german-penny-sign)}
+.german-penny-sign-list { list-style: var(--german-penny-sign)}
+
+
+
+.guarani-sign::before, .guarani-sign-before::before{ content:var(--guarani-sign)}
+.guarani-sign-after::after{content:var(--guarani-sign)}
+.guarani-sign-both::after, .guarani-sign-both::before {content:var(--guarani-sign)}
+.guarani-sign-list { list-style: var(--guarani-sign)}
+
+
+
+.hryvnia-sign::before, .hryvnia-sign-before::before{ content:var(--hryvnia-sign)}
+.hryvnia-sign-after::after{content:var(--hryvnia-sign)}
+.hryvnia-sign-both::after, .hryvnia-sign-both::before {content:var(--hryvnia-sign)}
+.hryvnia-sign-list { list-style: var(--hryvnia-sign)}
+
+
+
+.indian-rupee-sign::before, .indian-rupee-sign-before::before{ content:var(--indian-rupee-sign)}
+.indian-rupee-sign-after::after{content:var(--indian-rupee-sign)}
+.indian-rupee-sign-both::after, .indian-rupee-sign-both::before {content:var(--indian-rupee-sign)}
+.indian-rupee-sign-list { list-style: var(--indian-rupee-sign)}
+
+
+
+.kip-sign::before, .kip-sign-before::before{ content:var(--kip-sign)}
+.kip-sign-after::after{content:var(--kip-sign)}
+.kip-sign-both::after, .kip-sign-both::before {content:var(--kip-sign)}
+.kip-sign-list { list-style: var(--kip-sign)}
+
+
+
+.lari-sign::before, .lari-sign-before::before{ content:var(--lari-sign)}
+.lari-sign-after::after{content:var(--lari-sign)}
+.lari-sign-both::after, .lari-sign-both::before {content:var(--lari-sign)}
+.lari-sign-list { list-style: var(--lari-sign)}
+
+
+
+.lira-sign::before, .lira-sign-before::before{ content:var(--lira-sign)}
+.lira-sign-after::after{content:var(--lira-sign)}
+.lira-sign-both::after, .lira-sign-both::before {content:var(--lira-sign)}
+.lira-sign-list { list-style: var(--lira-sign)}
+
+
+
+.livre-tournois-sign::before, .livre-tournois-sign-before::before{ content:var(--livre-tournois-sign)}
+.livre-tournois-sign-after::after{content:var(--livre-tournois-sign)}
+.livre-tournois-sign-both::after, .livre-tournois-sign-both::before {content:var(--livre-tournois-sign)}
+.livre-tournois-sign-list { list-style: var(--livre-tournois-sign)}
+
+
+
+.manat-sign::before, .manat-sign-before::before{ content:var(--manat-sign)}
+.manat-sign-after::after{content:var(--manat-sign)}
+.manat-sign-both::after, .manat-sign-both::before {content:var(--manat-sign)}
+.manat-sign-list { list-style: var(--manat-sign)}
+
+
+
+.mill-sign::before, .mill-sign-before::before{ content:var(--mill-sign)}
+.mill-sign-after::after{content:var(--mill-sign)}
+.mill-sign-both::after, .mill-sign-both::before {content:var(--mill-sign)}
+.mill-sign-list { list-style: var(--mill-sign)}
+
+
+
+.naira-sign::before, .naira-sign-before::before{ content:var(--naira-sign)}
+.naira-sign-after::after{content:var(--naira-sign)}
+.naira-sign-both::after, .naira-sign-both::before {content:var(--naira-sign)}
+.naira-sign-list { list-style: var(--naira-sign)}
+
+
+
+.new-sheqel-sign::before, .new-sheqel-sign-before::before{ content:var(--new-sheqel-sign)}
+.new-sheqel-sign-after::after{content:var(--new-sheqel-sign)}
+.new-sheqel-sign-both::after, .new-sheqel-sign-both::before {content:var(--new-sheqel-sign)}
+.new-sheqel-sign-list { list-style: var(--new-sheqel-sign)}
+
+
+
+.nordic-mark-sign::before, .nordic-mark-sign-before::before{ content:var(--nordic-mark-sign)}
+.nordic-mark-sign-after::after{content:var(--nordic-mark-sign)}
+.nordic-mark-sign-both::after, .nordic-mark-sign-both::before {content:var(--nordic-mark-sign)}
+.nordic-mark-sign-list { list-style: var(--nordic-mark-sign)}
+
+
+
+.peseta-sign::before, .peseta-sign-before::before{ content:var(--peseta-sign)}
+.peseta-sign-after::after{content:var(--peseta-sign)}
+.peseta-sign-both::after, .peseta-sign-both::before {content:var(--peseta-sign)}
+.peseta-sign-list { list-style: var(--peseta-sign)}
+
+
+
+.peso-sign::before, .peso-sign-before::before{ content:var(--peso-sign)}
+.peso-sign-after::after{content:var(--peso-sign)}
+.peso-sign-both::after, .peso-sign-both::before {content:var(--peso-sign)}
+.peso-sign-list { list-style: var(--peso-sign)}
+
+
+
+.ruble-sign::before, .ruble-sign-before::before{ content:var(--ruble-sign)}
+.ruble-sign-after::after{content:var(--ruble-sign)}
+.ruble-sign-both::after, .ruble-sign-both::before {content:var(--ruble-sign)}
+.ruble-sign-list { list-style: var(--ruble-sign)}
+
+
+
+.rupee-sign::before, .rupee-sign-before::before{ content:var(--rupee-sign)}
+.rupee-sign-after::after{content:var(--rupee-sign)}
+.rupee-sign-both::after, .rupee-sign-both::before {content:var(--rupee-sign)}
+.rupee-sign-list { list-style: var(--rupee-sign)}
+
+
+
+.som-sign::before, .som-sign-before::before{ content:var(--som-sign)}
+.som-sign-after::after{content:var(--som-sign)}
+.som-sign-both::after, .som-sign-both::before {content:var(--som-sign)}
+.som-sign-list { list-style: var(--som-sign)}
+
+
+
+.spesmilo-sign::before, .spesmilo-sign-before::before{ content:var(--spesmilo-sign)}
+.spesmilo-sign-after::after{content:var(--spesmilo-sign)}
+.spesmilo-sign-both::after, .spesmilo-sign-both::before {content:var(--spesmilo-sign)}
+.spesmilo-sign-list { list-style: var(--spesmilo-sign)}
+
+
+
+.tenge-sign::before, .tenge-sign-before::before{ content:var(--tenge-sign)}
+.tenge-sign-after::after{content:var(--tenge-sign)}
+.tenge-sign-both::after, .tenge-sign-both::before {content:var(--tenge-sign)}
+.tenge-sign-list { list-style: var(--tenge-sign)}
+
+
+
+.tugrik-sign::before, .tugrik-sign-before::before{ content:var(--tugrik-sign)}
+.tugrik-sign-after::after{content:var(--tugrik-sign)}
+.tugrik-sign-both::after, .tugrik-sign-both::before {content:var(--tugrik-sign)}
+.tugrik-sign-list { list-style: var(--tugrik-sign)}
+
+
+
+.turkish-lira-sign::before, .turkish-lira-sign-before::before{ content:var(--turkish-lira-sign)}
+.turkish-lira-sign-after::after{content:var(--turkish-lira-sign)}
+.turkish-lira-sign-both::after, .turkish-lira-sign-both::before {content:var(--turkish-lira-sign)}
+.turkish-lira-sign-list { list-style: var(--turkish-lira-sign)}
+
+
+
+.won-sign::before, .won-sign-before::before{ content:var(--won-sign)}
+.won-sign-after::after{content:var(--won-sign)}
+.won-sign-both::after, .won-sign-both::before {content:var(--won-sign)}
+.won-sign-list { list-style: var(--won-sign)}
+}
