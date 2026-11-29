@@ -145,16 +145,15 @@ const paletteLink = document.getElementById("palette");
 function updatePaletteLinks() {
     var paletteName = getComputedStyle(paletteLink).getPropertyValue('--name');
     var paletteFileName = getComputedStyle(paletteLink).getPropertyValue('--paletteFileName');
-    var paletteBy = getComputedStyle(paletteLink).getPropertyValue('--by');
-    console.log(paletteName)
+    const paletteBy = getComputedStyle(paletteLink).getPropertyValue('--by');    
 
-    if (paletteBy == '') {
+    for (const byline of [...document.querySelectorAll('.palette-by-line')]) {
+        byline.style.display = 'none'
+    }
+                
+    if (paletteBy.length > 0) {
         for (const byline of [...document.querySelectorAll('.palette-by-line')]) {
-            byline.style.visibility = 'collapsed'
-        }
-    } else {
-        for (const byline of [...document.querySelectorAll('.palette-by-line')]) {
-            byline.style.visibility = 'visible'
+            byline.style.display = 'block'
         }
         for (const byLink of [...document.querySelectorAll('.palette-by-link')]) {
             byLink.innerText = paletteBy
