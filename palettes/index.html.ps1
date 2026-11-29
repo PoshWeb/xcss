@@ -64,9 +64,40 @@ filter viewPalette {
         display: grid; place-items: center;
     }
     .palette-tabs {
-        display: flex;
-        flex-direction: row;        
+        display: grid;
+        place-content: center;
         justify-content: space-evenly;
+    }
+    .palette-tabs > details { 
+        display: grid;
+        grid-template-columns: subgrid;
+        grid-template-rows: subgrid;
+        grid-column: 1 / -1;
+        grid-row: 1 / span 3;
+    }
+
+    .palette-tabs > details::details-content {
+        grid-row: 2; /* position in the second row */
+        grid-column: 1 / -1; /* cover all three columns */
+        padding: 1rem;        
+    }
+
+    .palette-tabs > details:not([open])::details-content {
+        display: none;
+    }
+
+    .palette-tabs {
+        summary {
+            grid-row: 1; /* First subgrid row */
+            display: grid;
+            padding: 1rem; /* Some breathing room */            
+            cursor: pointer; /* Update the cursor when hovered */
+        }
+
+        /* Style the <summary> element when <details> is [open] */
+        details[open] summary {
+            font-weight: bold;
+        }
     }
     </style>"    
     "<h1>"
@@ -76,6 +107,7 @@ filter viewPalette {
     "</h1>"
     
     "<h2><a href='/palettes'>$($palettes.Count) palettes</a></h2>"
+
     "<section class='palette-info'>"
         "<section class='palette-by-line'>"
         if ($palette.By) {
@@ -92,27 +124,22 @@ filter viewPalette {
         ).css</a>"
     "</section>"
 
-    "<section class='palette-tabs'>"
-    @(
-        "<div class='demoContainer'>"        
-            "<div>"
-            $palettePreviewEllipse
+    $paletteTabs = [Ordered]@{
+        "Animation" = @(
+            "<div class='demoContainer'>"
+                "<div>"
+                $palettePreviewEllipse
+                "</div>"
             "</div>"
-        "</div>"
-    ) |
-        paletteInstructions -Summary "Animation" -Open
-
-    @(
-        "<div class='demoContainer'>"        
-            "<div>"
-            colorSquare
-            "</div>"
-        "</div>"
-    ) |
-        paletteInstructions -Summary "Square"    
-
-    @(
-@"
+        )
+        Square = @(
+            "<div class='demoContainer'>"        
+                "<div>"
+                colorSquare
+                "</div>"
+            "</div>"        
+        )
+        "Color Table" = @"
 |ANSI  |Color       |Sample                       |
 |------|------------|-----------------------------|
 |ANSI0 |Black       |<span class='ANSI0'>█</span> |
@@ -134,10 +161,10 @@ filter viewPalette {
 "@ | 
     ConvertFrom-Markdown |
     Select-Object -ExpandProperty html
-    
-    ) |
-        paletteInstructions -Summary "Color Table"    
-    "</section>"
+            
+    }
+
+    /includes/tabs $paletteTabs -TabName palette-tabs    
     "<script type='module'>"
 @"
 
