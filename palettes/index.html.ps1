@@ -66,6 +66,7 @@ filter viewPalette {
     .palette-tabs {
         display: flex;
         flex-direction: row;        
+        justify-content: space-evenly;
     }
     </style>"    
     "<h1>"
