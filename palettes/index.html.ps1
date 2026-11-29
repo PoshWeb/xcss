@@ -15,7 +15,7 @@ if ($PSScriptRoot) { Push-Location $PSScriptRoot }
 
 $palettePreviewEllipse = Get-Content ./ellipse.svg -Raw
 
-function colorSquare() {
+function colorRectangle() {
 
     $colorOrder = 
         'black', 'brightBlack', 'red', 'brightRed', 
@@ -27,7 +27,7 @@ function colorSquare() {
     $rowHeight = 25
     $columnWidth = 25
     
-    "<svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' preserveAspectRatio='xMidYMid meet'>"
+    "<svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%'>"
     foreach ($row in 0..3) {
         foreach ($column in 0..3) {
             $color = $colorOrder[$index % $colorOrder.Count]
@@ -97,21 +97,21 @@ filter viewPalette {
     "</section>"
 
     $paletteTabs = [Ordered]@{
-        "Animation" = @(
+        Demo = @(
             "<div class='demoContainer'>"
                 "<div>"
                 $palettePreviewEllipse
                 "</div>"
             "</div>"
         )
-        Square = @(
+        Rectangle = @(
             "<div class='demoContainer'>"        
                 "<div>"
-                colorSquare
+                colorRectangle
                 "</div>"
             "</div>"        
         )
-        "Color Table" = @"
+        "Table" = @"
 |ANSI  |Color       |Sample                       |
 |------|------------|-----------------------------|
 |ANSI0 |Black       |<span class='ANSI0'>█</span> |
@@ -130,7 +130,7 @@ filter viewPalette {
 |ANSI13|BrightPurple|<span class='ANSI13'>█</span>|
 |ANSI14|BrightCyan  |<span class='ANSI14'>█</span>|
 |ANSI15|BrightWhite |<span class='ANSI15'>█</span>|
-"@ | 
+"@ |
     ConvertFrom-Markdown |
     Select-Object -ExpandProperty html
             
@@ -141,7 +141,6 @@ filter viewPalette {
 @"
 
 const paletteLink = document.getElementById("palette");
-
 
 // Palettes 
 function updatePaletteLinks() {
@@ -185,7 +184,8 @@ const paletteObserver = new MutationObserver(function(mutations) {
     mutations.forEach(function(mutationRecord) {
         console.log('palette changing');        
         console.log(mutationRecord);
-        setTimeout(50, updatePaletteLinks())        
+        // Give it a bit to update the stylesheet
+        setTimeout(50, updatePaletteLinks())
     });
 });
 
