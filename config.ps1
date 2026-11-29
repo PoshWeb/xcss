@@ -104,7 +104,7 @@ if ($site.PSScriptRoot) {
 
 #region Site Metadata
 $Site.Title = 'xcss'
-$Site.Description = 'So much CSS we had to share'
+$Site.Description = 'So much style we had to share'
 #endregion Site Metadata
 
 #region Site Icons
@@ -133,8 +133,8 @@ $Site.Logo = . ($site.Logo | Get-Random)
 } #>
 
 $site.Taskbar = [Ordered]@{
-    'BlueSky' = 'https://bsky.app/profile/mrpowershell.com'
-    # 'GitHub' = 'https://github.com/PowerShellWeb/Turtle'
+    # 'BlueSky' = 'https://bsky.app/profile/mrpowershell.com'
+    'GitHub' = 'https://github.com/PoshWeb/xcss'
     # 'RSS' = 'https://psturtle.com/RSS/index.rss'
     # 'Help' = '/Commands/Get-Turtle'
 }
@@ -152,7 +152,13 @@ filter paletteToOption {
 
 $site.Palettes = $palettes = Get-Content ./palettes/all.json -raw | ConvertFrom-Json -AsHashtable
 
-$Site.Palette = $paletteName = "Andromeda"
+$Site.Palette = $paletteName = @(
+    "Andromeda"
+    "AdventureTime"
+    "Konsolas"
+    "Cyberpunk"
+    "Neon"
+) | Get-Random
 
 $site.Footer = @(
 
