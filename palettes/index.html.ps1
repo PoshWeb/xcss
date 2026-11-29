@@ -60,7 +60,7 @@ filter viewPalette {
 
     h1, h2 { text-align: center }
 
-    .palette-links {
+    .palette-links, .palette-info {
         display: grid; place-items: center;
     }
         
@@ -72,9 +72,19 @@ filter viewPalette {
     "</a>"
     "</h1>"
     
-    "<h2><a href='/palettes'>$($palettes.Count) palettes</a></h2>"    
+    "<h2><a href='/palettes'>$($palettes.Count) palettes</a></h2>"
+    "<section class='palette-info'>"
+        if ($palette.By) {
+            "By <a href='https://github.com/$($palette.By.UserName)/'>$(
+                $palette.By.UserName   
+            )</a>"
+        }
+    "</section>"
+
     "<section class='palette-links'>"
-    "<a class='palette-css-link' href='/palettes/$($palette.FileName).css'>css</a>"
+        "<a class='palette-css-link' href='/palettes/$($palette.FileName)/$($palette.FileName).css'>$(
+            $palette.FileName
+        ).css</a>"
     "</section>"
 
     @(
