@@ -148,7 +148,7 @@ function updatePaletteLinks() {
     var paletteBy = getComputedStyle(paletteLink).getPropertyValue('--by');
     console.log(paletteName)
 
-    if (! paletteBy) {
+    if (paletteBy == '') {
         for (const byline of [...document.querySelectorAll('.palette-by-line')]) {
             byline.style.visibility = 'collapsed'
         }
@@ -174,7 +174,9 @@ function updatePaletteLinks() {
     for (const linkElement of [...document.querySelectorAll('.palette-css-cdn-link')]) {
         linkElement.href = 
             ``https://cdn.jsdelivr.net/gh/PoshWeb/xcss@latest/palettes/`${paletteFileName}/`${paletteFileName}.css``
-    }            
+    }
+    
+    window.history.replaceState({}, "", ``/palettes/`${paletteFileName}``);
 }
 
 paletteLink.addEventListener('load', updatePaletteLinks)
