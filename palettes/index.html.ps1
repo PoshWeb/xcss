@@ -27,7 +27,7 @@ function colorSquare() {
     $rowHeight = 25
     $columnWidth = 25
     
-    "<svg xmlns='http://www.w3.org/2000/svg'>"
+    "<svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%'>"
     foreach ($row in 0..3) {
         foreach ($column in 0..3) {
             $color = $colorOrder[$index % $colorOrder.Count]
@@ -55,7 +55,10 @@ filter viewPalette {
     "<style>
     
     .demoContainer {
-        display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2.5em; margin: 2.5em;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2em;
+        margin: 2em;
     }
 
     h1, h2 { text-align: center }
@@ -67,38 +70,7 @@ filter viewPalette {
         display: grid;
         place-content: center;
         justify-content: space-evenly;
-    }
-    .palette-tabs > details { 
-        display: grid;
-        grid-template-columns: subgrid;
-        grid-template-rows: subgrid;
-        grid-column: 1 / -1;
-        grid-row: 1 / span 3;
-    }
-
-    .palette-tabs > details::details-content {
-        grid-row: 2; /* position in the second row */
-        grid-column: 1 / -1; /* cover all three columns */
-        padding: 1rem;        
-    }
-
-    .palette-tabs > details:not([open])::details-content {
-        display: none;
-    }
-
-    .palette-tabs {
-        summary {
-            grid-row: 1; /* First subgrid row */
-            display: grid;
-            padding: 1rem; /* Some breathing room */            
-            cursor: pointer; /* Update the cursor when hovered */
-        }
-
-        /* Style the <summary> element when <details> is [open] */
-        details[open] summary {
-            font-weight: bold;
-        }
-    }
+    }    
     </style>"    
     "<h1>"
     "<a class='palette-link' href='/palettes/$($palette.FileName)'>"
