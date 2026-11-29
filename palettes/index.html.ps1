@@ -40,6 +40,13 @@ function colorSquare() {
 }
 
 
+function paletteInstructions([string]$Summary, [switch]$Open) {
+    "<details name='palette-instructions' $(if ($open) {"open=''"})>"
+    "<summary>$Summary<summary>"
+    $input -join [Environment]::NewLine
+    "</details>"
+}
+
 filter viewPalette {
     $palette = $palettes[$_]
     if (-not $palette) { return }
@@ -64,11 +71,25 @@ filter viewPalette {
     "<h2><a href='/palettes'>$($palettes.Count) palettes</a></h2>"    
     
     "<a class='palette-css-link' href='/palettes/$($palette.FileName).css'>css</a>"
-    "<div class='demoContainer'>"        
-        "<div>"
-        $palettePreviewEllipse
+
+    @(
+        "<div class='demoContainer'>"        
+            "<div>"
+            $palettePreviewEllipse
+            "</div>"
         "</div>"
-    "</div>"
+    ) |
+        paletteInstructions -Summary "Animation" -Open
+
+    @(
+        "<div class='demoContainer'>"        
+            "<div>"
+            colorSquare
+            "</div>"
+        "</div>"
+    ) |
+        paletteInstructions -Summary "Square"        
+        
     "<script type='module'>"
 @"
 
