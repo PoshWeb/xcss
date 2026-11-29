@@ -42,7 +42,7 @@ function colorSquare() {
 
 function paletteInstructions([string]$Summary, [switch]$Open) {
     "<details name='palette-instructions' $(if ($open) {"open=''"})>"
-    "<summary>$Summary<summary>"
+    "<summary>$Summary</summary>"
     $input -join [Environment]::NewLine
     "</details>"
 }
@@ -58,7 +58,9 @@ filter viewPalette {
 
     h1, h2 { text-align: center }
 
-
+    .palette-links {
+        display: grid; place-items: center;
+    }
         
     
     </style>"    
@@ -69,8 +71,9 @@ filter viewPalette {
     "</h1>"
     
     "<h2><a href='/palettes'>$($palettes.Count) palettes</a></h2>"    
-    
+    "<section class='palette-links'>"
     "<a class='palette-css-link' href='/palettes/$($palette.FileName).css'>css</a>"
+    "</section>"
 
     @(
         "<div class='demoContainer'>"        
@@ -88,7 +91,43 @@ filter viewPalette {
             "</div>"
         "</div>"
     ) |
-        paletteInstructions -Summary "Square"        
+        paletteInstructions -Summary "Square"    
+
+    @(
+        "<div class='demoContainer'>"        
+            "<div>"
+            colorSquare
+            "</div>"
+        "</div>"
+    ) |
+        paletteInstructions -Summary "Square"    
+
+    @(
+@"
+|ANSI  |Color       |Sample                       |
+|------|------------|-----------------------------|
+|ANSI0 |Black       |<span class='ANSI0'>█</span> |
+|ANSI1 |Red         |<span class='ANSI1'>█</span> |
+|ANSI2 |Green       |<span class='ANSI2'>█</span> |
+|ANSI3 |Yellow      |<span class='ANSI3'>█</span> |
+|ANSI4 |Blue        |<span class='ANSI4'>█</span> |
+|ANSI5 |Purple      |<span class='ANSI5'>█</span> |
+|ANSI6 |Cyan        |<span class='ANSI6'>█</span> |
+|ANSI7 |White       |<span class='ANSI7'>█</span> |
+|ANSI8 |BrightBlack |<span class='ANSI8'>█</span> |
+|ANSI9 |BrightRed   |<span class='ANSI9'>█</span> |
+|ANSI10|BrightGreen |<span class='ANSI10'>█</span>|
+|ANSI11|BrightYellow|<span class='ANSI11'>█</span>|
+|ANSI12|BrightBlue  |<span class='ANSI12'>█</span>|
+|ANSI13|BrightPurple|<span class='ANSI13'>█</span>|
+|ANSI14|BrightCyan  |<span class='ANSI14'>█</span>|
+|ANSI15|BrightWhite |<span class='ANSI15'>█</span>|
+"@ | 
+    ConvertFrom-Markdown |
+    Select-Object -ExpandProperty html
+    
+    ) |
+        paletteInstructions -Summary "Color Table"    
         
     "<script type='module'>"
 @"
