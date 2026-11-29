@@ -1,0 +1,11 @@
+@keyframes wiggle3d {
+  0%, 100% {
+    transform: rotateX(-20deg) rotateY(-10deg) rotateZ(-10deg);
+  }
+  50% {
+    transform: rotateX(20deg) rotateY(10deg) rotateZ(10deg);
+  }
+}
+
+.wiggle3d { animation-name: wiggle3d; }
+

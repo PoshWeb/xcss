@@ -1,0 +1,11 @@
+@keyframes wigglez {
+  0%, 100% {
+    transform: rotateZ(-5deg);
+  }
+  50% {
+    transform: rotateZ(5deg);
+  }
+}
+
+.wigglez { animation-name: wigglez; }
+

@@ -1,0 +1,10 @@
+{
+  "wiggley-reverse": {
+    "0%, 100%": {
+      "transform": "rotateY(10deg)"
+    },
+    "50%": {
+      "transform": "rotateY(-10deg)"
+    }
+  }
+}

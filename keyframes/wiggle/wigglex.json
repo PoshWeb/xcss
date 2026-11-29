@@ -1,0 +1,10 @@
+{
+  "wigglex": {
+    "0%, 100%": {
+      "transform": "rotateX(-20deg)"
+    },
+    "50%": {
+      "transform": "rotateX(20deg)"
+    }
+  }
+}
