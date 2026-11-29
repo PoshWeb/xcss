@@ -10,6 +10,8 @@
 
 "@
 
+$total = 0
+
 #endregion Intro
 
 #region Palettes
@@ -23,13 +25,16 @@ Finding a color palette can be hard.
 
 With [$($palettes.Count) palettes to pick from](palettes), the hardest part might be choosing.
 "@
+
+$total += $palettes.Count
 #endregion Palettes
 
 
-<#
+
 #region Keyframes
 $keyframes = Get-Content ./keyframes/all.json -Raw | ConvertFrom-Json -AsHashtable
 
+$total += $keyframes.Count
 @"
 
 ## xcss keyframes
@@ -43,7 +48,7 @@ xcss has [$($keyframes.Count) keyframes](keyframes) to help you animate anything
 
 "@
 #endregion Keyframes
-#>
+
 
 #region Shapes
 
@@ -58,6 +63,8 @@ Sometimes we just want a shape or two to use.
 xcss has [$($shapeFiles.Count) shapes](shapes) you can use to spruce up a site.
 
 "@
+
+$total += $shapeFiles.Count
 #endregion Shapes
 
 #region Glyphs
@@ -76,7 +83,20 @@ Most modern fonts contain tens of thousands of glyphs,
 
 xcss includes [$($glyphCount) glyphs](glyphs) you can easily use.
 "@
+
+$total += $glyphCount
+
 #endregion Glyphs
+
+#region Totals
+@"
+
+### So Much Style to Share
+
+xcss contains $($total) examples you can feel free to drop into your site.
+
+"@
+#endregion Totals
 
 #region xcss info
 
