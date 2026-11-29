@@ -63,8 +63,10 @@ filter viewPalette {
     .palette-links, .palette-info {
         display: grid; place-items: center;
     }
-        
-    
+    .palette-tabs {
+        display: flex;
+        flex-direction: row;        
+    }
     </style>"    
     "<h1>"
     "<a class='palette-link' href='/palettes/$($palette.FileName)'>"
@@ -83,13 +85,13 @@ filter viewPalette {
         "</section>"
     "</section>"
 
-    "<section class='palette-links'>"
-        
+    "<section class='palette-links'>"        
         "<a class='palette-css-link' href='/palettes/$($palette.FileName)/$($palette.FileName).css'>$(
             $palette.FileName
         ).css</a>"
     "</section>"
 
+    "<section class='palette-tabs'>"
     @(
         "<div class='demoContainer'>"        
             "<div>"
@@ -134,7 +136,7 @@ filter viewPalette {
     
     ) |
         paletteInstructions -Summary "Color Table"    
-        
+    "</section>"
     "<script type='module'>"
 @"
 
