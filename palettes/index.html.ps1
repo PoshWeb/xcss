@@ -74,14 +74,17 @@ filter viewPalette {
     
     "<h2><a href='/palettes'>$($palettes.Count) palettes</a></h2>"
     "<section class='palette-info'>"
+        "<section class='palette-by-line'>"
         if ($palette.By) {
-            "By <a href='https://github.com/$($palette.By.UserName)/'>$(
+            "By <a class='palette-by-link' href='https://github.com/$($palette.By.UserName)/'>$(
                 $palette.By.UserName   
             )</a>"
         }
+        "</section>"
     "</section>"
 
     "<section class='palette-links'>"
+        
         "<a class='palette-css-link' href='/palettes/$($palette.FileName)/$($palette.FileName).css'>$(
             $palette.FileName
         ).css</a>"
@@ -142,7 +145,22 @@ const paletteLink = document.getElementById("palette");
 function updatePaletteLinks() {
     var paletteName = getComputedStyle(paletteLink).getPropertyValue('--name');
     var paletteFileName = getComputedStyle(paletteLink).getPropertyValue('--paletteFileName');
+    var paletteBy = getComputedStyle(paletteLink).getPropertyValue('--by');
     console.log(paletteName)
+
+    if (! paletteBy) {
+        for (const byline of [...document.querySelectorAll('.palette-by-line')]) {
+            byline.style.visibility = 'collapsed'
+        }
+    } else {
+        for (const byline of [...document.querySelectorAll('.palette-by-line')]) {
+            byline.style.visibility = 'visible'
+        }
+        for (const byLink of [...document.querySelectorAll('.palette-by-link')]) {
+            byLink.innerText = paletteBy
+            byLink.href = ``https://github.com/`${paletteBy}``
+        }
+    }
     for (const nameElement of [...document.querySelectorAll('.palette-name')]) {
         nameElement.innerText = paletteName
     }
@@ -152,10 +170,10 @@ function updatePaletteLinks() {
     for (const linkElement of [...document.querySelectorAll('.palette-css-cdn-link')]) {
         linkElement.href = 
             ``https://cdn.jsdelivr.net/gh/PoshWeb/xcss@latest/palettes/`${paletteFileName}/`${paletteFileName}.css``
-    }
-    for (const linkElement of [...document.querySelectorAll('.palette-link')]) {
+    }    
+    for (const linkElement of [...document.querySelectorAll('.palette-by-link')]) {
         linkElement.href = ``/palettes/`${paletteFileName}/``
-    }
+    }        
 }
 
 paletteLink.addEventListener('load', updatePaletteLinks)
