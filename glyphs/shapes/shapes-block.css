@@ -1,0 +1,260 @@
+@layer block-elements {
+:root {
+--dark-shade:'\2593';
+--full-block:'\2588';
+--left-five-eighths-block:'\258B';
+--left-half-block:'\258C';
+--left-one-eighth-block:'\258F';
+--left-one-quarter-block:'\258E';
+--left-seven-eighths-block:'\2589';
+--left-three-eighths-block:'\258D';
+--left-three-quarters-block:'\258A';
+--light-shade:'\2591';
+--lower-five-eighths-block:'\2585';
+--lower-half-block:'\2584';
+--lower-one-eighth-block:'\2581';
+--lower-one-quarter-block:'\2582';
+--lower-seven-eighths-block:'\2587';
+--lower-three-eighths-block:'\2583';
+--lower-three-quarters-block:'\2586';
+--medium-shade:'\2592';
+--quadrant-lower-left:'\2596';
+--quadrant-lower-right:'\2597';
+--quadrant-upper-left:'\2598';
+--quadrant-upper-left-and-lower-left-and-lower-right:'\2599';
+--quadrant-upper-left-and-lower-right:'\259A';
+--quadrant-upper-left-and-upper-right-and-lower-left:'\259B';
+--quadrant-upper-left-and-upper-right-and-lower-right:'\259C';
+--quadrant-upper-right:'\259D';
+--quadrant-upper-right-and-lower-left:'\259E';
+--quadrant-upper-right-and-lower-left-and-lower-right:'\259F';
+--right-half-block:'\2590';
+--right-one-eighth-block:'\2595';
+--upper-half-block:'\2580';
+--upper-one-eighth-block:'\2594';
+}
+
+
+
+.dark-shade::before, .dark-shade-before::before{ content:var(--dark-shade)}
+.dark-shade-after::after{content:var(--dark-shade)}
+.dark-shade-both::after, .dark-shade-both::before {content:var(--dark-shade)}
+.dark-shade-list { list-style: var(--dark-shade)}
+
+
+
+.full-block::before, .full-block-before::before{ content:var(--full-block)}
+.full-block-after::after{content:var(--full-block)}
+.full-block-both::after, .full-block-both::before {content:var(--full-block)}
+.full-block-list { list-style: var(--full-block)}
+
+
+
+.left-five-eighths-block::before, .left-five-eighths-block-before::before{ content:var(--left-five-eighths-block)}
+.left-five-eighths-block-after::after{content:var(--left-five-eighths-block)}
+.left-five-eighths-block-both::after, .left-five-eighths-block-both::before {content:var(--left-five-eighths-block)}
+.left-five-eighths-block-list { list-style: var(--left-five-eighths-block)}
+
+
+
+.left-half-block::before, .left-half-block-before::before{ content:var(--left-half-block)}
+.left-half-block-after::after{content:var(--left-half-block)}
+.left-half-block-both::after, .left-half-block-both::before {content:var(--left-half-block)}
+.left-half-block-list { list-style: var(--left-half-block)}
+
+
+
+.left-one-eighth-block::before, .left-one-eighth-block-before::before{ content:var(--left-one-eighth-block)}
+.left-one-eighth-block-after::after{content:var(--left-one-eighth-block)}
+.left-one-eighth-block-both::after, .left-one-eighth-block-both::before {content:var(--left-one-eighth-block)}
+.left-one-eighth-block-list { list-style: var(--left-one-eighth-block)}
+
+
+
+.left-one-quarter-block::before, .left-one-quarter-block-before::before{ content:var(--left-one-quarter-block)}
+.left-one-quarter-block-after::after{content:var(--left-one-quarter-block)}
+.left-one-quarter-block-both::after, .left-one-quarter-block-both::before {content:var(--left-one-quarter-block)}
+.left-one-quarter-block-list { list-style: var(--left-one-quarter-block)}
+
+
+
+.left-seven-eighths-block::before, .left-seven-eighths-block-before::before{ content:var(--left-seven-eighths-block)}
+.left-seven-eighths-block-after::after{content:var(--left-seven-eighths-block)}
+.left-seven-eighths-block-both::after, .left-seven-eighths-block-both::before {content:var(--left-seven-eighths-block)}
+.left-seven-eighths-block-list { list-style: var(--left-seven-eighths-block)}
+
+
+
+.left-three-eighths-block::before, .left-three-eighths-block-before::before{ content:var(--left-three-eighths-block)}
+.left-three-eighths-block-after::after{content:var(--left-three-eighths-block)}
+.left-three-eighths-block-both::after, .left-three-eighths-block-both::before {content:var(--left-three-eighths-block)}
+.left-three-eighths-block-list { list-style: var(--left-three-eighths-block)}
+
+
+
+.left-three-quarters-block::before, .left-three-quarters-block-before::before{ content:var(--left-three-quarters-block)}
+.left-three-quarters-block-after::after{content:var(--left-three-quarters-block)}
+.left-three-quarters-block-both::after, .left-three-quarters-block-both::before {content:var(--left-three-quarters-block)}
+.left-three-quarters-block-list { list-style: var(--left-three-quarters-block)}
+
+
+
+.light-shade::before, .light-shade-before::before{ content:var(--light-shade)}
+.light-shade-after::after{content:var(--light-shade)}
+.light-shade-both::after, .light-shade-both::before {content:var(--light-shade)}
+.light-shade-list { list-style: var(--light-shade)}
+
+
+
+.lower-five-eighths-block::before, .lower-five-eighths-block-before::before{ content:var(--lower-five-eighths-block)}
+.lower-five-eighths-block-after::after{content:var(--lower-five-eighths-block)}
+.lower-five-eighths-block-both::after, .lower-five-eighths-block-both::before {content:var(--lower-five-eighths-block)}
+.lower-five-eighths-block-list { list-style: var(--lower-five-eighths-block)}
+
+
+
+.lower-half-block::before, .lower-half-block-before::before{ content:var(--lower-half-block)}
+.lower-half-block-after::after{content:var(--lower-half-block)}
+.lower-half-block-both::after, .lower-half-block-both::before {content:var(--lower-half-block)}
+.lower-half-block-list { list-style: var(--lower-half-block)}
+
+
+
+.lower-one-eighth-block::before, .lower-one-eighth-block-before::before{ content:var(--lower-one-eighth-block)}
+.lower-one-eighth-block-after::after{content:var(--lower-one-eighth-block)}
+.lower-one-eighth-block-both::after, .lower-one-eighth-block-both::before {content:var(--lower-one-eighth-block)}
+.lower-one-eighth-block-list { list-style: var(--lower-one-eighth-block)}
+
+
+
+.lower-one-quarter-block::before, .lower-one-quarter-block-before::before{ content:var(--lower-one-quarter-block)}
+.lower-one-quarter-block-after::after{content:var(--lower-one-quarter-block)}
+.lower-one-quarter-block-both::after, .lower-one-quarter-block-both::before {content:var(--lower-one-quarter-block)}
+.lower-one-quarter-block-list { list-style: var(--lower-one-quarter-block)}
+
+
+
+.lower-seven-eighths-block::before, .lower-seven-eighths-block-before::before{ content:var(--lower-seven-eighths-block)}
+.lower-seven-eighths-block-after::after{content:var(--lower-seven-eighths-block)}
+.lower-seven-eighths-block-both::after, .lower-seven-eighths-block-both::before {content:var(--lower-seven-eighths-block)}
+.lower-seven-eighths-block-list { list-style: var(--lower-seven-eighths-block)}
+
+
+
+.lower-three-eighths-block::before, .lower-three-eighths-block-before::before{ content:var(--lower-three-eighths-block)}
+.lower-three-eighths-block-after::after{content:var(--lower-three-eighths-block)}
+.lower-three-eighths-block-both::after, .lower-three-eighths-block-both::before {content:var(--lower-three-eighths-block)}
+.lower-three-eighths-block-list { list-style: var(--lower-three-eighths-block)}
+
+
+
+.lower-three-quarters-block::before, .lower-three-quarters-block-before::before{ content:var(--lower-three-quarters-block)}
+.lower-three-quarters-block-after::after{content:var(--lower-three-quarters-block)}
+.lower-three-quarters-block-both::after, .lower-three-quarters-block-both::before {content:var(--lower-three-quarters-block)}
+.lower-three-quarters-block-list { list-style: var(--lower-three-quarters-block)}
+
+
+
+.medium-shade::before, .medium-shade-before::before{ content:var(--medium-shade)}
+.medium-shade-after::after{content:var(--medium-shade)}
+.medium-shade-both::after, .medium-shade-both::before {content:var(--medium-shade)}
+.medium-shade-list { list-style: var(--medium-shade)}
+
+
+
+.quadrant-lower-left::before, .quadrant-lower-left-before::before{ content:var(--quadrant-lower-left)}
+.quadrant-lower-left-after::after{content:var(--quadrant-lower-left)}
+.quadrant-lower-left-both::after, .quadrant-lower-left-both::before {content:var(--quadrant-lower-left)}
+.quadrant-lower-left-list { list-style: var(--quadrant-lower-left)}
+
+
+
+.quadrant-lower-right::before, .quadrant-lower-right-before::before{ content:var(--quadrant-lower-right)}
+.quadrant-lower-right-after::after{content:var(--quadrant-lower-right)}
+.quadrant-lower-right-both::after, .quadrant-lower-right-both::before {content:var(--quadrant-lower-right)}
+.quadrant-lower-right-list { list-style: var(--quadrant-lower-right)}
+
+
+
+.quadrant-upper-left::before, .quadrant-upper-left-before::before{ content:var(--quadrant-upper-left)}
+.quadrant-upper-left-after::after{content:var(--quadrant-upper-left)}
+.quadrant-upper-left-both::after, .quadrant-upper-left-both::before {content:var(--quadrant-upper-left)}
+.quadrant-upper-left-list { list-style: var(--quadrant-upper-left)}
+
+
+
+.quadrant-upper-left-and-lower-left-and-lower-right::before, .quadrant-upper-left-and-lower-left-and-lower-right-before::before{ content:var(--quadrant-upper-left-and-lower-left-and-lower-right)}
+.quadrant-upper-left-and-lower-left-and-lower-right-after::after{content:var(--quadrant-upper-left-and-lower-left-and-lower-right)}
+.quadrant-upper-left-and-lower-left-and-lower-right-both::after, .quadrant-upper-left-and-lower-left-and-lower-right-both::before {content:var(--quadrant-upper-left-and-lower-left-and-lower-right)}
+.quadrant-upper-left-and-lower-left-and-lower-right-list { list-style: var(--quadrant-upper-left-and-lower-left-and-lower-right)}
+
+
+
+.quadrant-upper-left-and-lower-right::before, .quadrant-upper-left-and-lower-right-before::before{ content:var(--quadrant-upper-left-and-lower-right)}
+.quadrant-upper-left-and-lower-right-after::after{content:var(--quadrant-upper-left-and-lower-right)}
+.quadrant-upper-left-and-lower-right-both::after, .quadrant-upper-left-and-lower-right-both::before {content:var(--quadrant-upper-left-and-lower-right)}
+.quadrant-upper-left-and-lower-right-list { list-style: var(--quadrant-upper-left-and-lower-right)}
+
+
+
+.quadrant-upper-left-and-upper-right-and-lower-left::before, .quadrant-upper-left-and-upper-right-and-lower-left-before::before{ content:var(--quadrant-upper-left-and-upper-right-and-lower-left)}
+.quadrant-upper-left-and-upper-right-and-lower-left-after::after{content:var(--quadrant-upper-left-and-upper-right-and-lower-left)}
+.quadrant-upper-left-and-upper-right-and-lower-left-both::after, .quadrant-upper-left-and-upper-right-and-lower-left-both::before {content:var(--quadrant-upper-left-and-upper-right-and-lower-left)}
+.quadrant-upper-left-and-upper-right-and-lower-left-list { list-style: var(--quadrant-upper-left-and-upper-right-and-lower-left)}
+
+
+
+.quadrant-upper-left-and-upper-right-and-lower-right::before, .quadrant-upper-left-and-upper-right-and-lower-right-before::before{ content:var(--quadrant-upper-left-and-upper-right-and-lower-right)}
+.quadrant-upper-left-and-upper-right-and-lower-right-after::after{content:var(--quadrant-upper-left-and-upper-right-and-lower-right)}
+.quadrant-upper-left-and-upper-right-and-lower-right-both::after, .quadrant-upper-left-and-upper-right-and-lower-right-both::before {content:var(--quadrant-upper-left-and-upper-right-and-lower-right)}
+.quadrant-upper-left-and-upper-right-and-lower-right-list { list-style: var(--quadrant-upper-left-and-upper-right-and-lower-right)}
+
+
+
+.quadrant-upper-right::before, .quadrant-upper-right-before::before{ content:var(--quadrant-upper-right)}
+.quadrant-upper-right-after::after{content:var(--quadrant-upper-right)}
+.quadrant-upper-right-both::after, .quadrant-upper-right-both::before {content:var(--quadrant-upper-right)}
+.quadrant-upper-right-list { list-style: var(--quadrant-upper-right)}
+
+
+
+.quadrant-upper-right-and-lower-left::before, .quadrant-upper-right-and-lower-left-before::before{ content:var(--quadrant-upper-right-and-lower-left)}
+.quadrant-upper-right-and-lower-left-after::after{content:var(--quadrant-upper-right-and-lower-left)}
+.quadrant-upper-right-and-lower-left-both::after, .quadrant-upper-right-and-lower-left-both::before {content:var(--quadrant-upper-right-and-lower-left)}
+.quadrant-upper-right-and-lower-left-list { list-style: var(--quadrant-upper-right-and-lower-left)}
+
+
+
+.quadrant-upper-right-and-lower-left-and-lower-right::before, .quadrant-upper-right-and-lower-left-and-lower-right-before::before{ content:var(--quadrant-upper-right-and-lower-left-and-lower-right)}
+.quadrant-upper-right-and-lower-left-and-lower-right-after::after{content:var(--quadrant-upper-right-and-lower-left-and-lower-right)}
+.quadrant-upper-right-and-lower-left-and-lower-right-both::after, .quadrant-upper-right-and-lower-left-and-lower-right-both::before {content:var(--quadrant-upper-right-and-lower-left-and-lower-right)}
+.quadrant-upper-right-and-lower-left-and-lower-right-list { list-style: var(--quadrant-upper-right-and-lower-left-and-lower-right)}
+
+
+
+.right-half-block::before, .right-half-block-before::before{ content:var(--right-half-block)}
+.right-half-block-after::after{content:var(--right-half-block)}
+.right-half-block-both::after, .right-half-block-both::before {content:var(--right-half-block)}
+.right-half-block-list { list-style: var(--right-half-block)}
+
+
+
+.right-one-eighth-block::before, .right-one-eighth-block-before::before{ content:var(--right-one-eighth-block)}
+.right-one-eighth-block-after::after{content:var(--right-one-eighth-block)}
+.right-one-eighth-block-both::after, .right-one-eighth-block-both::before {content:var(--right-one-eighth-block)}
+.right-one-eighth-block-list { list-style: var(--right-one-eighth-block)}
+
+
+
+.upper-half-block::before, .upper-half-block-before::before{ content:var(--upper-half-block)}
+.upper-half-block-after::after{content:var(--upper-half-block)}
+.upper-half-block-both::after, .upper-half-block-both::before {content:var(--upper-half-block)}
+.upper-half-block-list { list-style: var(--upper-half-block)}
+
+
+
+.upper-one-eighth-block::before, .upper-one-eighth-block-before::before{ content:var(--upper-one-eighth-block)}
+.upper-one-eighth-block-after::after{content:var(--upper-one-eighth-block)}
+.upper-one-eighth-block-both::after, .upper-one-eighth-block-both::before {content:var(--upper-one-eighth-block)}
+.upper-one-eighth-block-list { list-style: var(--upper-one-eighth-block)}
+}

@@ -1,0 +1,13 @@
+@keyframes blink-white-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--white);
+    background-color: var(--white);
+  }
+}
+
+.blink-white-box { animation-name: blink-white-box; }
+

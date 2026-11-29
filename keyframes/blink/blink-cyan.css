@@ -1,0 +1,11 @@
+@keyframes blink-cyan {
+  0%, 100% {
+    color: var(--foreground);
+  }
+  50% {
+    color: var(--cyan);
+  }
+}
+
+.blink-cyan { animation-name: blink-cyan; }
+

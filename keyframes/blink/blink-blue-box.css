@@ -1,0 +1,13 @@
+@keyframes blink-blue-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--blue);
+    background-color: var(--blue);
+  }
+}
+
+.blink-blue-box { animation-name: blink-blue-box; }
+

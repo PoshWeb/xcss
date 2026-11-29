@@ -1,0 +1,11 @@
+@keyframes blink-opacity {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+.blink-opacity { animation-name: blink-opacity; }
+

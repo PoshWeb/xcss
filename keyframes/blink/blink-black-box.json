@@ -1,0 +1,12 @@
+{
+  "blink-black-box": {
+    "0%, 100%": {
+      "color": "var(--foreground)",
+      "background-color": "var(--background)"
+    },
+    "50%": {
+      "color": "var(--black)",
+      "background-color": "var(--black)"
+    }
+  }
+}

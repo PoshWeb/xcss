@@ -1,0 +1,419 @@
+@keyframes blink-opacity {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+.blink-opacity { animation-name: blink-opacity; }
+
+@keyframes blink-background {
+  0%, 100% {
+    color: var(--foreground);
+  }
+  50% {
+    color: var(--background);
+  }
+}
+
+.blink-background { animation-name: blink-background; }
+
+@keyframes blink-black {
+  0%, 100% {
+    color: var(--foreground);
+  }
+  50% {
+    color: var(--black);
+  }
+}
+
+.blink-black { animation-name: blink-black; }
+
+@keyframes blink-red {
+  0%, 100% {
+    color: var(--foreground);
+  }
+  50% {
+    color: var(--red);
+  }
+}
+
+.blink-red { animation-name: blink-red; }
+
+@keyframes blink-green {
+  0%, 100% {
+    color: var(--foreground);
+  }
+  50% {
+    color: var(--green);
+  }
+}
+
+.blink-green { animation-name: blink-green; }
+
+@keyframes blink-yellow {
+  0%, 100% {
+    color: var(--foreground);
+  }
+  50% {
+    color: var(--yellow);
+  }
+}
+
+.blink-yellow { animation-name: blink-yellow; }
+
+@keyframes blink-blue {
+  0%, 100% {
+    color: var(--foreground);
+  }
+  50% {
+    color: var(--blue);
+  }
+}
+
+.blink-blue { animation-name: blink-blue; }
+
+@keyframes blink-purple {
+  0%, 100% {
+    color: var(--foreground);
+  }
+  50% {
+    color: var(--purple);
+  }
+}
+
+.blink-purple { animation-name: blink-purple; }
+
+@keyframes blink-cyan {
+  0%, 100% {
+    color: var(--foreground);
+  }
+  50% {
+    color: var(--cyan);
+  }
+}
+
+.blink-cyan { animation-name: blink-cyan; }
+
+@keyframes blink-white {
+  0%, 100% {
+    color: var(--foreground);
+  }
+  50% {
+    color: var(--white);
+  }
+}
+
+.blink-white { animation-name: blink-white; }
+
+@keyframes blink-brightBlack {
+  0%, 100% {
+    color: var(--foreground);
+  }
+  50% {
+    color: var(--brightBlack);
+  }
+}
+
+.blink-brightBlack { animation-name: blink-brightBlack; }
+
+@keyframes blink-brightRed {
+  0%, 100% {
+    color: var(--foreground);
+  }
+  50% {
+    color: var(--brightRed);
+  }
+}
+
+.blink-brightRed { animation-name: blink-brightRed; }
+
+@keyframes blink-brightGreen {
+  0%, 100% {
+    color: var(--foreground);
+  }
+  50% {
+    color: var(--brightGreen);
+  }
+}
+
+.blink-brightGreen { animation-name: blink-brightGreen; }
+
+@keyframes blink-brightYellow {
+  0%, 100% {
+    color: var(--foreground);
+  }
+  50% {
+    color: var(--brightYellow);
+  }
+}
+
+.blink-brightYellow { animation-name: blink-brightYellow; }
+
+@keyframes blink-brightBlue {
+  0%, 100% {
+    color: var(--foreground);
+  }
+  50% {
+    color: var(--brightBlue);
+  }
+}
+
+.blink-brightBlue { animation-name: blink-brightBlue; }
+
+@keyframes blink-brightPurple {
+  0%, 100% {
+    color: var(--foreground);
+  }
+  50% {
+    color: var(--brightPurple);
+  }
+}
+
+.blink-brightPurple { animation-name: blink-brightPurple; }
+
+@keyframes blink-brightCyan {
+  0%, 100% {
+    color: var(--foreground);
+  }
+  50% {
+    color: var(--brightCyan);
+  }
+}
+
+.blink-brightCyan { animation-name: blink-brightCyan; }
+
+@keyframes blink-brightWhite {
+  0%, 100% {
+    color: var(--foreground);
+  }
+  50% {
+    color: var(--brightWhite);
+  }
+}
+
+.blink-brightWhite { animation-name: blink-brightWhite; }
+
+@keyframes blink-background-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--background);
+    background-color: var(--background);
+  }
+}
+
+.blink-background-box { animation-name: blink-background-box; }
+
+@keyframes blink-black-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--black);
+    background-color: var(--black);
+  }
+}
+
+.blink-black-box { animation-name: blink-black-box; }
+
+@keyframes blink-red-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--red);
+    background-color: var(--red);
+  }
+}
+
+.blink-red-box { animation-name: blink-red-box; }
+
+@keyframes blink-green-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--green);
+    background-color: var(--green);
+  }
+}
+
+.blink-green-box { animation-name: blink-green-box; }
+
+@keyframes blink-yellow-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--yellow);
+    background-color: var(--yellow);
+  }
+}
+
+.blink-yellow-box { animation-name: blink-yellow-box; }
+
+@keyframes blink-blue-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--blue);
+    background-color: var(--blue);
+  }
+}
+
+.blink-blue-box { animation-name: blink-blue-box; }
+
+@keyframes blink-purple-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--purple);
+    background-color: var(--purple);
+  }
+}
+
+.blink-purple-box { animation-name: blink-purple-box; }
+
+@keyframes blink-cyan-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--cyan);
+    background-color: var(--cyan);
+  }
+}
+
+.blink-cyan-box { animation-name: blink-cyan-box; }
+
+@keyframes blink-white-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--white);
+    background-color: var(--white);
+  }
+}
+
+.blink-white-box { animation-name: blink-white-box; }
+
+@keyframes blink-brightBlack-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--brightBlack);
+    background-color: var(--brightBlack);
+  }
+}
+
+.blink-brightBlack-box { animation-name: blink-brightBlack-box; }
+
+@keyframes blink-brightRed-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--brightRed);
+    background-color: var(--brightRed);
+  }
+}
+
+.blink-brightRed-box { animation-name: blink-brightRed-box; }
+
+@keyframes blink-brightGreen-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--brightGreen);
+    background-color: var(--brightGreen);
+  }
+}
+
+.blink-brightGreen-box { animation-name: blink-brightGreen-box; }
+
+@keyframes blink-brightYellow-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--brightYellow);
+    background-color: var(--brightYellow);
+  }
+}
+
+.blink-brightYellow-box { animation-name: blink-brightYellow-box; }
+
+@keyframes blink-brightBlue-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--brightBlue);
+    background-color: var(--brightBlue);
+  }
+}
+
+.blink-brightBlue-box { animation-name: blink-brightBlue-box; }
+
+@keyframes blink-brightPurple-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--brightPurple);
+    background-color: var(--brightPurple);
+  }
+}
+
+.blink-brightPurple-box { animation-name: blink-brightPurple-box; }
+
+@keyframes blink-brightCyan-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--brightCyan);
+    background-color: var(--brightCyan);
+  }
+}
+
+.blink-brightCyan-box { animation-name: blink-brightCyan-box; }
+
+@keyframes blink-brightWhite-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--brightWhite);
+    background-color: var(--brightWhite);
+  }
+}
+
+.blink-brightWhite-box { animation-name: blink-brightWhite-box; }
+

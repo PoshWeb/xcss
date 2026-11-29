@@ -1,0 +1,13 @@
+@keyframes blink-background-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--background);
+    background-color: var(--background);
+  }
+}
+
+.blink-background-box { animation-name: blink-background-box; }
+

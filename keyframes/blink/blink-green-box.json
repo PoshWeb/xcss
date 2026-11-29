@@ -1,0 +1,12 @@
+{
+  "blink-green-box": {
+    "0%, 100%": {
+      "color": "var(--foreground)",
+      "background-color": "var(--background)"
+    },
+    "50%": {
+      "color": "var(--green)",
+      "background-color": "var(--green)"
+    }
+  }
+}

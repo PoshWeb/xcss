@@ -1,0 +1,13 @@
+@keyframes blink-brightBlack-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--brightBlack);
+    background-color: var(--brightBlack);
+  }
+}
+
+.blink-brightBlack-box { animation-name: blink-brightBlack-box; }
+

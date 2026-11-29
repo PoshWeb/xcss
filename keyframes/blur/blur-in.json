@@ -1,0 +1,10 @@
+{
+  "blur-in": {
+    "from": {
+      "filter": "blur(.5rem)"
+    },
+    "to": {
+      "filter": "blur(0rem)"
+    }
+  }
+}

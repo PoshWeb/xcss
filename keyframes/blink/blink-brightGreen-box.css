@@ -1,0 +1,13 @@
+@keyframes blink-brightGreen-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--brightGreen);
+    background-color: var(--brightGreen);
+  }
+}
+
+.blink-brightGreen-box { animation-name: blink-brightGreen-box; }
+

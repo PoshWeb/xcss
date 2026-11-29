@@ -1,0 +1,13 @@
+@keyframes blink-brightCyan-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--brightCyan);
+    background-color: var(--brightCyan);
+  }
+}
+
+.blink-brightCyan-box { animation-name: blink-brightCyan-box; }
+

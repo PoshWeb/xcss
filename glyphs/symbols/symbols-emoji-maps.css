@@ -1,0 +1,948 @@
+@layer transport-and-map-symbols {
+:root {
+--aerial-tramway:'\1F6A1';
+--airplane-arriving:'\1F6EC';
+--airplane-departure:'\1F6EB';
+--ambulance:'\1F691';
+--articulated-lorry:'\1F69B';
+--auto-rickshaw:'\1F6FA';
+--automobile:'\1F697';
+--baby-symbol:'\1F6BC';
+--baggage-claim:'\1F6C4';
+--bath:'\1F6C0';
+--bathtub:'\1F6C1';
+--bed:'\1F6CF';
+--bellhop-bell:'\1F6CE';
+--bicycle:'\1F6B2';
+--bicyclist:'\1F6B4';
+--boys-symbol:'\1F6C9';
+--bus:'\1F68C';
+--bus-stop:'\1F68F';
+--canoe:'\1F6F6';
+--children-crossing:'\1F6B8';
+--circled-information-source:'\1F6C8';
+--construction-sign:'\1F6A7';
+--couch-and-lamp:'\1F6CB';
+--customs:'\1F6C3';
+--delivery-truck:'\1F69A';
+--diesel-locomotive:'\1F6F2';
+--do-not-litter-symbol:'\1F6AF';
+--door:'\1F6AA';
+--elevator:'\1F6D7';
+--fire-engine:'\1F692';
+--flying-saucer:'\1F6F8';
+--girls-symbol:'\1F6CA';
+--hammer-and-wrench:'\1F6E0';
+--helicopter:'\1F681';
+--high-speed-train:'\1F684';
+--high-speed-train-with-bullet-nose:'\1F685';
+--hindu-temple:'\1F6D5';
+--horizontal-traffic-light:'\1F6A5';
+--hut:'\1F6D6';
+--left-luggage:'\1F6C5';
+--light-rail:'\1F688';
+--mens-symbol:'\1F6B9';
+--metro:'\1F687';
+--minibus:'\1F690';
+--monorail:'\1F69D';
+--motor-boat:'\1F6E5';
+--motor-scooter:'\1F6F5';
+--motorway:'\1F6E3';
+--mountain-bicyclist:'\1F6B5';
+--mountain-cableway:'\1F6A0';
+--mountain-railway:'\1F69E';
+--no-bicycles:'\1F6B3';
+--no-entry-sign:'\1F6AB';
+--no-pedestrians:'\1F6B7';
+--no-smoking-symbol:'\1F6AD';
+--non-potable-water-symbol:'\1F6B1';
+--northeast-pointing-airplane:'\1F6EA';
+--octagonal-sign:'\1F6D1';
+--oil-drum:'\1F6E2';
+--oncoming-automobile:'\1F698';
+--oncoming-bus:'\1F68D';
+--oncoming-fire-engine:'\1F6F1';
+--oncoming-police-car:'\1F694';
+--oncoming-taxi:'\1F696';
+--pagoda:'\1F6D4';
+--passenger-ship:'\1F6F3';
+--passport-control:'\1F6C2';
+--pedestrian:'\1F6B6';
+--pickup-truck:'\1F6FB';
+--place-of-worship:'\1F6D0';
+--playground-slide:'\1F6DD';
+--police-car:'\1F693';
+--police-cars-revolving-light:'\1F6A8';
+--potable-water-symbol:'\1F6B0';
+--prohibited-sign:'\1F6C7';
+--put-litter-in-its-place-symbol:'\1F6AE';
+--railway-car:'\1F683';
+--railway-track:'\1F6E4';
+--recreational-vehicle:'\1F699';
+--restroom:'\1F6BB';
+--ring-buoy:'\1F6DF';
+--rocket:'\1F680';
+--roller-skate:'\1F6FC';
+--rowboat:'\1F6A3';
+--satellite:'\1F6F0';
+--scooter:'\1F6F4';
+--shield:'\1F6E1';
+--ship:'\1F6A2';
+--shopping-bags:'\1F6CD';
+--shopping-trolley:'\1F6D2';
+--shower:'\1F6BF';
+--skateboard:'\1F6F9';
+--sled:'\1F6F7';
+--sleeping-accommodation:'\1F6CC';
+--small-airplane:'\1F6E9';
+--smoking-symbol:'\1F6AC';
+--speedboat:'\1F6A4';
+--station:'\1F689';
+--steam-locomotive:'\1F682';
+--stupa:'\1F6D3';
+--suspension-railway:'\1F69F';
+--taxi:'\1F695';
+--toilet:'\1F6BD';
+--tractor:'\1F69C';
+--train:'\1F686';
+--tram:'\1F68A';
+--tram-car:'\1F68B';
+--triangle-with-rounded-corners:'\1F6C6';
+--triangular-flag-on-post:'\1F6A9';
+--trolleybus:'\1F68E';
+--up-pointing-airplane:'\1F6E7';
+--up-pointing-military-airplane:'\1F6E6';
+--up-pointing-small-airplane:'\1F6E8';
+--vertical-traffic-light:'\1F6A6';
+--water-closet:'\1F6BE';
+--wheel:'\1F6DE';
+--wireless:'\1F6DC';
+--womens-symbol:'\1F6BA';
+}
+
+
+
+.aerial-tramway::before, .aerial-tramway-before::before{ content:var(--aerial-tramway)}
+.aerial-tramway-after::after{content:var(--aerial-tramway)}
+.aerial-tramway-both::after, .aerial-tramway-both::before {content:var(--aerial-tramway)}
+.aerial-tramway-list { list-style: var(--aerial-tramway)}
+
+
+
+.airplane-arriving::before, .airplane-arriving-before::before{ content:var(--airplane-arriving)}
+.airplane-arriving-after::after{content:var(--airplane-arriving)}
+.airplane-arriving-both::after, .airplane-arriving-both::before {content:var(--airplane-arriving)}
+.airplane-arriving-list { list-style: var(--airplane-arriving)}
+
+
+
+.airplane-departure::before, .airplane-departure-before::before{ content:var(--airplane-departure)}
+.airplane-departure-after::after{content:var(--airplane-departure)}
+.airplane-departure-both::after, .airplane-departure-both::before {content:var(--airplane-departure)}
+.airplane-departure-list { list-style: var(--airplane-departure)}
+
+
+
+.ambulance::before, .ambulance-before::before{ content:var(--ambulance)}
+.ambulance-after::after{content:var(--ambulance)}
+.ambulance-both::after, .ambulance-both::before {content:var(--ambulance)}
+.ambulance-list { list-style: var(--ambulance)}
+
+
+
+.articulated-lorry::before, .articulated-lorry-before::before{ content:var(--articulated-lorry)}
+.articulated-lorry-after::after{content:var(--articulated-lorry)}
+.articulated-lorry-both::after, .articulated-lorry-both::before {content:var(--articulated-lorry)}
+.articulated-lorry-list { list-style: var(--articulated-lorry)}
+
+
+
+.auto-rickshaw::before, .auto-rickshaw-before::before{ content:var(--auto-rickshaw)}
+.auto-rickshaw-after::after{content:var(--auto-rickshaw)}
+.auto-rickshaw-both::after, .auto-rickshaw-both::before {content:var(--auto-rickshaw)}
+.auto-rickshaw-list { list-style: var(--auto-rickshaw)}
+
+
+
+.automobile::before, .automobile-before::before{ content:var(--automobile)}
+.automobile-after::after{content:var(--automobile)}
+.automobile-both::after, .automobile-both::before {content:var(--automobile)}
+.automobile-list { list-style: var(--automobile)}
+
+
+
+.baby-symbol::before, .baby-symbol-before::before{ content:var(--baby-symbol)}
+.baby-symbol-after::after{content:var(--baby-symbol)}
+.baby-symbol-both::after, .baby-symbol-both::before {content:var(--baby-symbol)}
+.baby-symbol-list { list-style: var(--baby-symbol)}
+
+
+
+.baggage-claim::before, .baggage-claim-before::before{ content:var(--baggage-claim)}
+.baggage-claim-after::after{content:var(--baggage-claim)}
+.baggage-claim-both::after, .baggage-claim-both::before {content:var(--baggage-claim)}
+.baggage-claim-list { list-style: var(--baggage-claim)}
+
+
+
+.bath::before, .bath-before::before{ content:var(--bath)}
+.bath-after::after{content:var(--bath)}
+.bath-both::after, .bath-both::before {content:var(--bath)}
+.bath-list { list-style: var(--bath)}
+
+
+
+.bathtub::before, .bathtub-before::before{ content:var(--bathtub)}
+.bathtub-after::after{content:var(--bathtub)}
+.bathtub-both::after, .bathtub-both::before {content:var(--bathtub)}
+.bathtub-list { list-style: var(--bathtub)}
+
+
+
+.bed::before, .bed-before::before{ content:var(--bed)}
+.bed-after::after{content:var(--bed)}
+.bed-both::after, .bed-both::before {content:var(--bed)}
+.bed-list { list-style: var(--bed)}
+
+
+
+.bellhop-bell::before, .bellhop-bell-before::before{ content:var(--bellhop-bell)}
+.bellhop-bell-after::after{content:var(--bellhop-bell)}
+.bellhop-bell-both::after, .bellhop-bell-both::before {content:var(--bellhop-bell)}
+.bellhop-bell-list { list-style: var(--bellhop-bell)}
+
+
+
+.bicycle::before, .bicycle-before::before{ content:var(--bicycle)}
+.bicycle-after::after{content:var(--bicycle)}
+.bicycle-both::after, .bicycle-both::before {content:var(--bicycle)}
+.bicycle-list { list-style: var(--bicycle)}
+
+
+
+.bicyclist::before, .bicyclist-before::before{ content:var(--bicyclist)}
+.bicyclist-after::after{content:var(--bicyclist)}
+.bicyclist-both::after, .bicyclist-both::before {content:var(--bicyclist)}
+.bicyclist-list { list-style: var(--bicyclist)}
+
+
+
+.boys-symbol::before, .boys-symbol-before::before{ content:var(--boys-symbol)}
+.boys-symbol-after::after{content:var(--boys-symbol)}
+.boys-symbol-both::after, .boys-symbol-both::before {content:var(--boys-symbol)}
+.boys-symbol-list { list-style: var(--boys-symbol)}
+
+
+
+.bus::before, .bus-before::before{ content:var(--bus)}
+.bus-after::after{content:var(--bus)}
+.bus-both::after, .bus-both::before {content:var(--bus)}
+.bus-list { list-style: var(--bus)}
+
+
+
+.bus-stop::before, .bus-stop-before::before{ content:var(--bus-stop)}
+.bus-stop-after::after{content:var(--bus-stop)}
+.bus-stop-both::after, .bus-stop-both::before {content:var(--bus-stop)}
+.bus-stop-list { list-style: var(--bus-stop)}
+
+
+
+.canoe::before, .canoe-before::before{ content:var(--canoe)}
+.canoe-after::after{content:var(--canoe)}
+.canoe-both::after, .canoe-both::before {content:var(--canoe)}
+.canoe-list { list-style: var(--canoe)}
+
+
+
+.children-crossing::before, .children-crossing-before::before{ content:var(--children-crossing)}
+.children-crossing-after::after{content:var(--children-crossing)}
+.children-crossing-both::after, .children-crossing-both::before {content:var(--children-crossing)}
+.children-crossing-list { list-style: var(--children-crossing)}
+
+
+
+.circled-information-source::before, .circled-information-source-before::before{ content:var(--circled-information-source)}
+.circled-information-source-after::after{content:var(--circled-information-source)}
+.circled-information-source-both::after, .circled-information-source-both::before {content:var(--circled-information-source)}
+.circled-information-source-list { list-style: var(--circled-information-source)}
+
+
+
+.construction-sign::before, .construction-sign-before::before{ content:var(--construction-sign)}
+.construction-sign-after::after{content:var(--construction-sign)}
+.construction-sign-both::after, .construction-sign-both::before {content:var(--construction-sign)}
+.construction-sign-list { list-style: var(--construction-sign)}
+
+
+
+.couch-and-lamp::before, .couch-and-lamp-before::before{ content:var(--couch-and-lamp)}
+.couch-and-lamp-after::after{content:var(--couch-and-lamp)}
+.couch-and-lamp-both::after, .couch-and-lamp-both::before {content:var(--couch-and-lamp)}
+.couch-and-lamp-list { list-style: var(--couch-and-lamp)}
+
+
+
+.customs::before, .customs-before::before{ content:var(--customs)}
+.customs-after::after{content:var(--customs)}
+.customs-both::after, .customs-both::before {content:var(--customs)}
+.customs-list { list-style: var(--customs)}
+
+
+
+.delivery-truck::before, .delivery-truck-before::before{ content:var(--delivery-truck)}
+.delivery-truck-after::after{content:var(--delivery-truck)}
+.delivery-truck-both::after, .delivery-truck-both::before {content:var(--delivery-truck)}
+.delivery-truck-list { list-style: var(--delivery-truck)}
+
+
+
+.diesel-locomotive::before, .diesel-locomotive-before::before{ content:var(--diesel-locomotive)}
+.diesel-locomotive-after::after{content:var(--diesel-locomotive)}
+.diesel-locomotive-both::after, .diesel-locomotive-both::before {content:var(--diesel-locomotive)}
+.diesel-locomotive-list { list-style: var(--diesel-locomotive)}
+
+
+
+.do-not-litter-symbol::before, .do-not-litter-symbol-before::before{ content:var(--do-not-litter-symbol)}
+.do-not-litter-symbol-after::after{content:var(--do-not-litter-symbol)}
+.do-not-litter-symbol-both::after, .do-not-litter-symbol-both::before {content:var(--do-not-litter-symbol)}
+.do-not-litter-symbol-list { list-style: var(--do-not-litter-symbol)}
+
+
+
+.door::before, .door-before::before{ content:var(--door)}
+.door-after::after{content:var(--door)}
+.door-both::after, .door-both::before {content:var(--door)}
+.door-list { list-style: var(--door)}
+
+
+
+.elevator::before, .elevator-before::before{ content:var(--elevator)}
+.elevator-after::after{content:var(--elevator)}
+.elevator-both::after, .elevator-both::before {content:var(--elevator)}
+.elevator-list { list-style: var(--elevator)}
+
+
+
+.fire-engine::before, .fire-engine-before::before{ content:var(--fire-engine)}
+.fire-engine-after::after{content:var(--fire-engine)}
+.fire-engine-both::after, .fire-engine-both::before {content:var(--fire-engine)}
+.fire-engine-list { list-style: var(--fire-engine)}
+
+
+
+.flying-saucer::before, .flying-saucer-before::before{ content:var(--flying-saucer)}
+.flying-saucer-after::after{content:var(--flying-saucer)}
+.flying-saucer-both::after, .flying-saucer-both::before {content:var(--flying-saucer)}
+.flying-saucer-list { list-style: var(--flying-saucer)}
+
+
+
+.girls-symbol::before, .girls-symbol-before::before{ content:var(--girls-symbol)}
+.girls-symbol-after::after{content:var(--girls-symbol)}
+.girls-symbol-both::after, .girls-symbol-both::before {content:var(--girls-symbol)}
+.girls-symbol-list { list-style: var(--girls-symbol)}
+
+
+
+.hammer-and-wrench::before, .hammer-and-wrench-before::before{ content:var(--hammer-and-wrench)}
+.hammer-and-wrench-after::after{content:var(--hammer-and-wrench)}
+.hammer-and-wrench-both::after, .hammer-and-wrench-both::before {content:var(--hammer-and-wrench)}
+.hammer-and-wrench-list { list-style: var(--hammer-and-wrench)}
+
+
+
+.helicopter::before, .helicopter-before::before{ content:var(--helicopter)}
+.helicopter-after::after{content:var(--helicopter)}
+.helicopter-both::after, .helicopter-both::before {content:var(--helicopter)}
+.helicopter-list { list-style: var(--helicopter)}
+
+
+
+.high-speed-train::before, .high-speed-train-before::before{ content:var(--high-speed-train)}
+.high-speed-train-after::after{content:var(--high-speed-train)}
+.high-speed-train-both::after, .high-speed-train-both::before {content:var(--high-speed-train)}
+.high-speed-train-list { list-style: var(--high-speed-train)}
+
+
+
+.high-speed-train-with-bullet-nose::before, .high-speed-train-with-bullet-nose-before::before{ content:var(--high-speed-train-with-bullet-nose)}
+.high-speed-train-with-bullet-nose-after::after{content:var(--high-speed-train-with-bullet-nose)}
+.high-speed-train-with-bullet-nose-both::after, .high-speed-train-with-bullet-nose-both::before {content:var(--high-speed-train-with-bullet-nose)}
+.high-speed-train-with-bullet-nose-list { list-style: var(--high-speed-train-with-bullet-nose)}
+
+
+
+.hindu-temple::before, .hindu-temple-before::before{ content:var(--hindu-temple)}
+.hindu-temple-after::after{content:var(--hindu-temple)}
+.hindu-temple-both::after, .hindu-temple-both::before {content:var(--hindu-temple)}
+.hindu-temple-list { list-style: var(--hindu-temple)}
+
+
+
+.horizontal-traffic-light::before, .horizontal-traffic-light-before::before{ content:var(--horizontal-traffic-light)}
+.horizontal-traffic-light-after::after{content:var(--horizontal-traffic-light)}
+.horizontal-traffic-light-both::after, .horizontal-traffic-light-both::before {content:var(--horizontal-traffic-light)}
+.horizontal-traffic-light-list { list-style: var(--horizontal-traffic-light)}
+
+
+
+.hut::before, .hut-before::before{ content:var(--hut)}
+.hut-after::after{content:var(--hut)}
+.hut-both::after, .hut-both::before {content:var(--hut)}
+.hut-list { list-style: var(--hut)}
+
+
+
+.left-luggage::before, .left-luggage-before::before{ content:var(--left-luggage)}
+.left-luggage-after::after{content:var(--left-luggage)}
+.left-luggage-both::after, .left-luggage-both::before {content:var(--left-luggage)}
+.left-luggage-list { list-style: var(--left-luggage)}
+
+
+
+.light-rail::before, .light-rail-before::before{ content:var(--light-rail)}
+.light-rail-after::after{content:var(--light-rail)}
+.light-rail-both::after, .light-rail-both::before {content:var(--light-rail)}
+.light-rail-list { list-style: var(--light-rail)}
+
+
+
+.mens-symbol::before, .mens-symbol-before::before{ content:var(--mens-symbol)}
+.mens-symbol-after::after{content:var(--mens-symbol)}
+.mens-symbol-both::after, .mens-symbol-both::before {content:var(--mens-symbol)}
+.mens-symbol-list { list-style: var(--mens-symbol)}
+
+
+
+.metro::before, .metro-before::before{ content:var(--metro)}
+.metro-after::after{content:var(--metro)}
+.metro-both::after, .metro-both::before {content:var(--metro)}
+.metro-list { list-style: var(--metro)}
+
+
+
+.minibus::before, .minibus-before::before{ content:var(--minibus)}
+.minibus-after::after{content:var(--minibus)}
+.minibus-both::after, .minibus-both::before {content:var(--minibus)}
+.minibus-list { list-style: var(--minibus)}
+
+
+
+.monorail::before, .monorail-before::before{ content:var(--monorail)}
+.monorail-after::after{content:var(--monorail)}
+.monorail-both::after, .monorail-both::before {content:var(--monorail)}
+.monorail-list { list-style: var(--monorail)}
+
+
+
+.motor-boat::before, .motor-boat-before::before{ content:var(--motor-boat)}
+.motor-boat-after::after{content:var(--motor-boat)}
+.motor-boat-both::after, .motor-boat-both::before {content:var(--motor-boat)}
+.motor-boat-list { list-style: var(--motor-boat)}
+
+
+
+.motor-scooter::before, .motor-scooter-before::before{ content:var(--motor-scooter)}
+.motor-scooter-after::after{content:var(--motor-scooter)}
+.motor-scooter-both::after, .motor-scooter-both::before {content:var(--motor-scooter)}
+.motor-scooter-list { list-style: var(--motor-scooter)}
+
+
+
+.motorway::before, .motorway-before::before{ content:var(--motorway)}
+.motorway-after::after{content:var(--motorway)}
+.motorway-both::after, .motorway-both::before {content:var(--motorway)}
+.motorway-list { list-style: var(--motorway)}
+
+
+
+.mountain-bicyclist::before, .mountain-bicyclist-before::before{ content:var(--mountain-bicyclist)}
+.mountain-bicyclist-after::after{content:var(--mountain-bicyclist)}
+.mountain-bicyclist-both::after, .mountain-bicyclist-both::before {content:var(--mountain-bicyclist)}
+.mountain-bicyclist-list { list-style: var(--mountain-bicyclist)}
+
+
+
+.mountain-cableway::before, .mountain-cableway-before::before{ content:var(--mountain-cableway)}
+.mountain-cableway-after::after{content:var(--mountain-cableway)}
+.mountain-cableway-both::after, .mountain-cableway-both::before {content:var(--mountain-cableway)}
+.mountain-cableway-list { list-style: var(--mountain-cableway)}
+
+
+
+.mountain-railway::before, .mountain-railway-before::before{ content:var(--mountain-railway)}
+.mountain-railway-after::after{content:var(--mountain-railway)}
+.mountain-railway-both::after, .mountain-railway-both::before {content:var(--mountain-railway)}
+.mountain-railway-list { list-style: var(--mountain-railway)}
+
+
+
+.no-bicycles::before, .no-bicycles-before::before{ content:var(--no-bicycles)}
+.no-bicycles-after::after{content:var(--no-bicycles)}
+.no-bicycles-both::after, .no-bicycles-both::before {content:var(--no-bicycles)}
+.no-bicycles-list { list-style: var(--no-bicycles)}
+
+
+
+.no-entry-sign::before, .no-entry-sign-before::before{ content:var(--no-entry-sign)}
+.no-entry-sign-after::after{content:var(--no-entry-sign)}
+.no-entry-sign-both::after, .no-entry-sign-both::before {content:var(--no-entry-sign)}
+.no-entry-sign-list { list-style: var(--no-entry-sign)}
+
+
+
+.no-pedestrians::before, .no-pedestrians-before::before{ content:var(--no-pedestrians)}
+.no-pedestrians-after::after{content:var(--no-pedestrians)}
+.no-pedestrians-both::after, .no-pedestrians-both::before {content:var(--no-pedestrians)}
+.no-pedestrians-list { list-style: var(--no-pedestrians)}
+
+
+
+.no-smoking-symbol::before, .no-smoking-symbol-before::before{ content:var(--no-smoking-symbol)}
+.no-smoking-symbol-after::after{content:var(--no-smoking-symbol)}
+.no-smoking-symbol-both::after, .no-smoking-symbol-both::before {content:var(--no-smoking-symbol)}
+.no-smoking-symbol-list { list-style: var(--no-smoking-symbol)}
+
+
+
+.non-potable-water-symbol::before, .non-potable-water-symbol-before::before{ content:var(--non-potable-water-symbol)}
+.non-potable-water-symbol-after::after{content:var(--non-potable-water-symbol)}
+.non-potable-water-symbol-both::after, .non-potable-water-symbol-both::before {content:var(--non-potable-water-symbol)}
+.non-potable-water-symbol-list { list-style: var(--non-potable-water-symbol)}
+
+
+
+.northeast-pointing-airplane::before, .northeast-pointing-airplane-before::before{ content:var(--northeast-pointing-airplane)}
+.northeast-pointing-airplane-after::after{content:var(--northeast-pointing-airplane)}
+.northeast-pointing-airplane-both::after, .northeast-pointing-airplane-both::before {content:var(--northeast-pointing-airplane)}
+.northeast-pointing-airplane-list { list-style: var(--northeast-pointing-airplane)}
+
+
+
+.octagonal-sign::before, .octagonal-sign-before::before{ content:var(--octagonal-sign)}
+.octagonal-sign-after::after{content:var(--octagonal-sign)}
+.octagonal-sign-both::after, .octagonal-sign-both::before {content:var(--octagonal-sign)}
+.octagonal-sign-list { list-style: var(--octagonal-sign)}
+
+
+
+.oil-drum::before, .oil-drum-before::before{ content:var(--oil-drum)}
+.oil-drum-after::after{content:var(--oil-drum)}
+.oil-drum-both::after, .oil-drum-both::before {content:var(--oil-drum)}
+.oil-drum-list { list-style: var(--oil-drum)}
+
+
+
+.oncoming-automobile::before, .oncoming-automobile-before::before{ content:var(--oncoming-automobile)}
+.oncoming-automobile-after::after{content:var(--oncoming-automobile)}
+.oncoming-automobile-both::after, .oncoming-automobile-both::before {content:var(--oncoming-automobile)}
+.oncoming-automobile-list { list-style: var(--oncoming-automobile)}
+
+
+
+.oncoming-bus::before, .oncoming-bus-before::before{ content:var(--oncoming-bus)}
+.oncoming-bus-after::after{content:var(--oncoming-bus)}
+.oncoming-bus-both::after, .oncoming-bus-both::before {content:var(--oncoming-bus)}
+.oncoming-bus-list { list-style: var(--oncoming-bus)}
+
+
+
+.oncoming-fire-engine::before, .oncoming-fire-engine-before::before{ content:var(--oncoming-fire-engine)}
+.oncoming-fire-engine-after::after{content:var(--oncoming-fire-engine)}
+.oncoming-fire-engine-both::after, .oncoming-fire-engine-both::before {content:var(--oncoming-fire-engine)}
+.oncoming-fire-engine-list { list-style: var(--oncoming-fire-engine)}
+
+
+
+.oncoming-police-car::before, .oncoming-police-car-before::before{ content:var(--oncoming-police-car)}
+.oncoming-police-car-after::after{content:var(--oncoming-police-car)}
+.oncoming-police-car-both::after, .oncoming-police-car-both::before {content:var(--oncoming-police-car)}
+.oncoming-police-car-list { list-style: var(--oncoming-police-car)}
+
+
+
+.oncoming-taxi::before, .oncoming-taxi-before::before{ content:var(--oncoming-taxi)}
+.oncoming-taxi-after::after{content:var(--oncoming-taxi)}
+.oncoming-taxi-both::after, .oncoming-taxi-both::before {content:var(--oncoming-taxi)}
+.oncoming-taxi-list { list-style: var(--oncoming-taxi)}
+
+
+
+.pagoda::before, .pagoda-before::before{ content:var(--pagoda)}
+.pagoda-after::after{content:var(--pagoda)}
+.pagoda-both::after, .pagoda-both::before {content:var(--pagoda)}
+.pagoda-list { list-style: var(--pagoda)}
+
+
+
+.passenger-ship::before, .passenger-ship-before::before{ content:var(--passenger-ship)}
+.passenger-ship-after::after{content:var(--passenger-ship)}
+.passenger-ship-both::after, .passenger-ship-both::before {content:var(--passenger-ship)}
+.passenger-ship-list { list-style: var(--passenger-ship)}
+
+
+
+.passport-control::before, .passport-control-before::before{ content:var(--passport-control)}
+.passport-control-after::after{content:var(--passport-control)}
+.passport-control-both::after, .passport-control-both::before {content:var(--passport-control)}
+.passport-control-list { list-style: var(--passport-control)}
+
+
+
+.pedestrian::before, .pedestrian-before::before{ content:var(--pedestrian)}
+.pedestrian-after::after{content:var(--pedestrian)}
+.pedestrian-both::after, .pedestrian-both::before {content:var(--pedestrian)}
+.pedestrian-list { list-style: var(--pedestrian)}
+
+
+
+.pickup-truck::before, .pickup-truck-before::before{ content:var(--pickup-truck)}
+.pickup-truck-after::after{content:var(--pickup-truck)}
+.pickup-truck-both::after, .pickup-truck-both::before {content:var(--pickup-truck)}
+.pickup-truck-list { list-style: var(--pickup-truck)}
+
+
+
+.place-of-worship::before, .place-of-worship-before::before{ content:var(--place-of-worship)}
+.place-of-worship-after::after{content:var(--place-of-worship)}
+.place-of-worship-both::after, .place-of-worship-both::before {content:var(--place-of-worship)}
+.place-of-worship-list { list-style: var(--place-of-worship)}
+
+
+
+.playground-slide::before, .playground-slide-before::before{ content:var(--playground-slide)}
+.playground-slide-after::after{content:var(--playground-slide)}
+.playground-slide-both::after, .playground-slide-both::before {content:var(--playground-slide)}
+.playground-slide-list { list-style: var(--playground-slide)}
+
+
+
+.police-car::before, .police-car-before::before{ content:var(--police-car)}
+.police-car-after::after{content:var(--police-car)}
+.police-car-both::after, .police-car-both::before {content:var(--police-car)}
+.police-car-list { list-style: var(--police-car)}
+
+
+
+.police-cars-revolving-light::before, .police-cars-revolving-light-before::before{ content:var(--police-cars-revolving-light)}
+.police-cars-revolving-light-after::after{content:var(--police-cars-revolving-light)}
+.police-cars-revolving-light-both::after, .police-cars-revolving-light-both::before {content:var(--police-cars-revolving-light)}
+.police-cars-revolving-light-list { list-style: var(--police-cars-revolving-light)}
+
+
+
+.potable-water-symbol::before, .potable-water-symbol-before::before{ content:var(--potable-water-symbol)}
+.potable-water-symbol-after::after{content:var(--potable-water-symbol)}
+.potable-water-symbol-both::after, .potable-water-symbol-both::before {content:var(--potable-water-symbol)}
+.potable-water-symbol-list { list-style: var(--potable-water-symbol)}
+
+
+
+.prohibited-sign::before, .prohibited-sign-before::before{ content:var(--prohibited-sign)}
+.prohibited-sign-after::after{content:var(--prohibited-sign)}
+.prohibited-sign-both::after, .prohibited-sign-both::before {content:var(--prohibited-sign)}
+.prohibited-sign-list { list-style: var(--prohibited-sign)}
+
+
+
+.put-litter-in-its-place-symbol::before, .put-litter-in-its-place-symbol-before::before{ content:var(--put-litter-in-its-place-symbol)}
+.put-litter-in-its-place-symbol-after::after{content:var(--put-litter-in-its-place-symbol)}
+.put-litter-in-its-place-symbol-both::after, .put-litter-in-its-place-symbol-both::before {content:var(--put-litter-in-its-place-symbol)}
+.put-litter-in-its-place-symbol-list { list-style: var(--put-litter-in-its-place-symbol)}
+
+
+
+.railway-car::before, .railway-car-before::before{ content:var(--railway-car)}
+.railway-car-after::after{content:var(--railway-car)}
+.railway-car-both::after, .railway-car-both::before {content:var(--railway-car)}
+.railway-car-list { list-style: var(--railway-car)}
+
+
+
+.railway-track::before, .railway-track-before::before{ content:var(--railway-track)}
+.railway-track-after::after{content:var(--railway-track)}
+.railway-track-both::after, .railway-track-both::before {content:var(--railway-track)}
+.railway-track-list { list-style: var(--railway-track)}
+
+
+
+.recreational-vehicle::before, .recreational-vehicle-before::before{ content:var(--recreational-vehicle)}
+.recreational-vehicle-after::after{content:var(--recreational-vehicle)}
+.recreational-vehicle-both::after, .recreational-vehicle-both::before {content:var(--recreational-vehicle)}
+.recreational-vehicle-list { list-style: var(--recreational-vehicle)}
+
+
+
+.restroom::before, .restroom-before::before{ content:var(--restroom)}
+.restroom-after::after{content:var(--restroom)}
+.restroom-both::after, .restroom-both::before {content:var(--restroom)}
+.restroom-list { list-style: var(--restroom)}
+
+
+
+.ring-buoy::before, .ring-buoy-before::before{ content:var(--ring-buoy)}
+.ring-buoy-after::after{content:var(--ring-buoy)}
+.ring-buoy-both::after, .ring-buoy-both::before {content:var(--ring-buoy)}
+.ring-buoy-list { list-style: var(--ring-buoy)}
+
+
+
+.rocket::before, .rocket-before::before{ content:var(--rocket)}
+.rocket-after::after{content:var(--rocket)}
+.rocket-both::after, .rocket-both::before {content:var(--rocket)}
+.rocket-list { list-style: var(--rocket)}
+
+
+
+.roller-skate::before, .roller-skate-before::before{ content:var(--roller-skate)}
+.roller-skate-after::after{content:var(--roller-skate)}
+.roller-skate-both::after, .roller-skate-both::before {content:var(--roller-skate)}
+.roller-skate-list { list-style: var(--roller-skate)}
+
+
+
+.rowboat::before, .rowboat-before::before{ content:var(--rowboat)}
+.rowboat-after::after{content:var(--rowboat)}
+.rowboat-both::after, .rowboat-both::before {content:var(--rowboat)}
+.rowboat-list { list-style: var(--rowboat)}
+
+
+
+.satellite::before, .satellite-before::before{ content:var(--satellite)}
+.satellite-after::after{content:var(--satellite)}
+.satellite-both::after, .satellite-both::before {content:var(--satellite)}
+.satellite-list { list-style: var(--satellite)}
+
+
+
+.scooter::before, .scooter-before::before{ content:var(--scooter)}
+.scooter-after::after{content:var(--scooter)}
+.scooter-both::after, .scooter-both::before {content:var(--scooter)}
+.scooter-list { list-style: var(--scooter)}
+
+
+
+.shield::before, .shield-before::before{ content:var(--shield)}
+.shield-after::after{content:var(--shield)}
+.shield-both::after, .shield-both::before {content:var(--shield)}
+.shield-list { list-style: var(--shield)}
+
+
+
+.ship::before, .ship-before::before{ content:var(--ship)}
+.ship-after::after{content:var(--ship)}
+.ship-both::after, .ship-both::before {content:var(--ship)}
+.ship-list { list-style: var(--ship)}
+
+
+
+.shopping-bags::before, .shopping-bags-before::before{ content:var(--shopping-bags)}
+.shopping-bags-after::after{content:var(--shopping-bags)}
+.shopping-bags-both::after, .shopping-bags-both::before {content:var(--shopping-bags)}
+.shopping-bags-list { list-style: var(--shopping-bags)}
+
+
+
+.shopping-trolley::before, .shopping-trolley-before::before{ content:var(--shopping-trolley)}
+.shopping-trolley-after::after{content:var(--shopping-trolley)}
+.shopping-trolley-both::after, .shopping-trolley-both::before {content:var(--shopping-trolley)}
+.shopping-trolley-list { list-style: var(--shopping-trolley)}
+
+
+
+.shower::before, .shower-before::before{ content:var(--shower)}
+.shower-after::after{content:var(--shower)}
+.shower-both::after, .shower-both::before {content:var(--shower)}
+.shower-list { list-style: var(--shower)}
+
+
+
+.skateboard::before, .skateboard-before::before{ content:var(--skateboard)}
+.skateboard-after::after{content:var(--skateboard)}
+.skateboard-both::after, .skateboard-both::before {content:var(--skateboard)}
+.skateboard-list { list-style: var(--skateboard)}
+
+
+
+.sled::before, .sled-before::before{ content:var(--sled)}
+.sled-after::after{content:var(--sled)}
+.sled-both::after, .sled-both::before {content:var(--sled)}
+.sled-list { list-style: var(--sled)}
+
+
+
+.sleeping-accommodation::before, .sleeping-accommodation-before::before{ content:var(--sleeping-accommodation)}
+.sleeping-accommodation-after::after{content:var(--sleeping-accommodation)}
+.sleeping-accommodation-both::after, .sleeping-accommodation-both::before {content:var(--sleeping-accommodation)}
+.sleeping-accommodation-list { list-style: var(--sleeping-accommodation)}
+
+
+
+.small-airplane::before, .small-airplane-before::before{ content:var(--small-airplane)}
+.small-airplane-after::after{content:var(--small-airplane)}
+.small-airplane-both::after, .small-airplane-both::before {content:var(--small-airplane)}
+.small-airplane-list { list-style: var(--small-airplane)}
+
+
+
+.smoking-symbol::before, .smoking-symbol-before::before{ content:var(--smoking-symbol)}
+.smoking-symbol-after::after{content:var(--smoking-symbol)}
+.smoking-symbol-both::after, .smoking-symbol-both::before {content:var(--smoking-symbol)}
+.smoking-symbol-list { list-style: var(--smoking-symbol)}
+
+
+
+.speedboat::before, .speedboat-before::before{ content:var(--speedboat)}
+.speedboat-after::after{content:var(--speedboat)}
+.speedboat-both::after, .speedboat-both::before {content:var(--speedboat)}
+.speedboat-list { list-style: var(--speedboat)}
+
+
+
+.station::before, .station-before::before{ content:var(--station)}
+.station-after::after{content:var(--station)}
+.station-both::after, .station-both::before {content:var(--station)}
+.station-list { list-style: var(--station)}
+
+
+
+.steam-locomotive::before, .steam-locomotive-before::before{ content:var(--steam-locomotive)}
+.steam-locomotive-after::after{content:var(--steam-locomotive)}
+.steam-locomotive-both::after, .steam-locomotive-both::before {content:var(--steam-locomotive)}
+.steam-locomotive-list { list-style: var(--steam-locomotive)}
+
+
+
+.stupa::before, .stupa-before::before{ content:var(--stupa)}
+.stupa-after::after{content:var(--stupa)}
+.stupa-both::after, .stupa-both::before {content:var(--stupa)}
+.stupa-list { list-style: var(--stupa)}
+
+
+
+.suspension-railway::before, .suspension-railway-before::before{ content:var(--suspension-railway)}
+.suspension-railway-after::after{content:var(--suspension-railway)}
+.suspension-railway-both::after, .suspension-railway-both::before {content:var(--suspension-railway)}
+.suspension-railway-list { list-style: var(--suspension-railway)}
+
+
+
+.taxi::before, .taxi-before::before{ content:var(--taxi)}
+.taxi-after::after{content:var(--taxi)}
+.taxi-both::after, .taxi-both::before {content:var(--taxi)}
+.taxi-list { list-style: var(--taxi)}
+
+
+
+.toilet::before, .toilet-before::before{ content:var(--toilet)}
+.toilet-after::after{content:var(--toilet)}
+.toilet-both::after, .toilet-both::before {content:var(--toilet)}
+.toilet-list { list-style: var(--toilet)}
+
+
+
+.tractor::before, .tractor-before::before{ content:var(--tractor)}
+.tractor-after::after{content:var(--tractor)}
+.tractor-both::after, .tractor-both::before {content:var(--tractor)}
+.tractor-list { list-style: var(--tractor)}
+
+
+
+.train::before, .train-before::before{ content:var(--train)}
+.train-after::after{content:var(--train)}
+.train-both::after, .train-both::before {content:var(--train)}
+.train-list { list-style: var(--train)}
+
+
+
+.tram::before, .tram-before::before{ content:var(--tram)}
+.tram-after::after{content:var(--tram)}
+.tram-both::after, .tram-both::before {content:var(--tram)}
+.tram-list { list-style: var(--tram)}
+
+
+
+.tram-car::before, .tram-car-before::before{ content:var(--tram-car)}
+.tram-car-after::after{content:var(--tram-car)}
+.tram-car-both::after, .tram-car-both::before {content:var(--tram-car)}
+.tram-car-list { list-style: var(--tram-car)}
+
+
+
+.triangle-with-rounded-corners::before, .triangle-with-rounded-corners-before::before{ content:var(--triangle-with-rounded-corners)}
+.triangle-with-rounded-corners-after::after{content:var(--triangle-with-rounded-corners)}
+.triangle-with-rounded-corners-both::after, .triangle-with-rounded-corners-both::before {content:var(--triangle-with-rounded-corners)}
+.triangle-with-rounded-corners-list { list-style: var(--triangle-with-rounded-corners)}
+
+
+
+.triangular-flag-on-post::before, .triangular-flag-on-post-before::before{ content:var(--triangular-flag-on-post)}
+.triangular-flag-on-post-after::after{content:var(--triangular-flag-on-post)}
+.triangular-flag-on-post-both::after, .triangular-flag-on-post-both::before {content:var(--triangular-flag-on-post)}
+.triangular-flag-on-post-list { list-style: var(--triangular-flag-on-post)}
+
+
+
+.trolleybus::before, .trolleybus-before::before{ content:var(--trolleybus)}
+.trolleybus-after::after{content:var(--trolleybus)}
+.trolleybus-both::after, .trolleybus-both::before {content:var(--trolleybus)}
+.trolleybus-list { list-style: var(--trolleybus)}
+
+
+
+.up-pointing-airplane::before, .up-pointing-airplane-before::before{ content:var(--up-pointing-airplane)}
+.up-pointing-airplane-after::after{content:var(--up-pointing-airplane)}
+.up-pointing-airplane-both::after, .up-pointing-airplane-both::before {content:var(--up-pointing-airplane)}
+.up-pointing-airplane-list { list-style: var(--up-pointing-airplane)}
+
+
+
+.up-pointing-military-airplane::before, .up-pointing-military-airplane-before::before{ content:var(--up-pointing-military-airplane)}
+.up-pointing-military-airplane-after::after{content:var(--up-pointing-military-airplane)}
+.up-pointing-military-airplane-both::after, .up-pointing-military-airplane-both::before {content:var(--up-pointing-military-airplane)}
+.up-pointing-military-airplane-list { list-style: var(--up-pointing-military-airplane)}
+
+
+
+.up-pointing-small-airplane::before, .up-pointing-small-airplane-before::before{ content:var(--up-pointing-small-airplane)}
+.up-pointing-small-airplane-after::after{content:var(--up-pointing-small-airplane)}
+.up-pointing-small-airplane-both::after, .up-pointing-small-airplane-both::before {content:var(--up-pointing-small-airplane)}
+.up-pointing-small-airplane-list { list-style: var(--up-pointing-small-airplane)}
+
+
+
+.vertical-traffic-light::before, .vertical-traffic-light-before::before{ content:var(--vertical-traffic-light)}
+.vertical-traffic-light-after::after{content:var(--vertical-traffic-light)}
+.vertical-traffic-light-both::after, .vertical-traffic-light-both::before {content:var(--vertical-traffic-light)}
+.vertical-traffic-light-list { list-style: var(--vertical-traffic-light)}
+
+
+
+.water-closet::before, .water-closet-before::before{ content:var(--water-closet)}
+.water-closet-after::after{content:var(--water-closet)}
+.water-closet-both::after, .water-closet-both::before {content:var(--water-closet)}
+.water-closet-list { list-style: var(--water-closet)}
+
+
+
+.wheel::before, .wheel-before::before{ content:var(--wheel)}
+.wheel-after::after{content:var(--wheel)}
+.wheel-both::after, .wheel-both::before {content:var(--wheel)}
+.wheel-list { list-style: var(--wheel)}
+
+
+
+.wireless::before, .wireless-before::before{ content:var(--wireless)}
+.wireless-after::after{content:var(--wireless)}
+.wireless-both::after, .wireless-both::before {content:var(--wireless)}
+.wireless-list { list-style: var(--wireless)}
+
+
+
+.womens-symbol::before, .womens-symbol-before::before{ content:var(--womens-symbol)}
+.womens-symbol-after::after{content:var(--womens-symbol)}
+.womens-symbol-both::after, .womens-symbol-both::before {content:var(--womens-symbol)}
+.womens-symbol-list { list-style: var(--womens-symbol)}
+}

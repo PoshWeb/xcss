@@ -1,0 +1,13 @@
+@keyframes blink-red-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--red);
+    background-color: var(--red);
+  }
+}
+
+.blink-red-box { animation-name: blink-red-box; }
+

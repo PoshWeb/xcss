@@ -1,0 +1,43 @@
+
+name: Build Module
+on: 
+  push: 
+  workflow_dispatch: 
+jobs: 
+  BuildXcss: 
+    runs-on: ubuntu-latest
+    if: ${{ success() }}
+    steps: 
+      - name: Check out repository
+        uses: actions/checkout@main
+      - name: BuildPreview
+        id: BuildPreview
+        shell: pwsh
+        run: |
+          <#
+          .SYNOPSIS
+              Preview Build
+          .DESCRIPTION
+              Generates a preview build of the website
+          #>
+          if (-not (Test-Path "./build.ps1")) {
+              throw "Build not found"
+          }
+          
+          if (-not (Get-Module Turtle -ErrorAction Ignore)) {
+              Install-Module Turtle -Scope CurrentUser -Force
+              Import-Module Turtle -Global -PassThru | Out-Host
+          }
+          
+          Import-Module ./xcss.psd1 -Global -PassThru | Out-Host
+          
+          . .\build.ps1
+          
+          
+      - name: PreviewUpload
+        uses: actions/upload-artifact@main
+        with: 
+          name: Preview
+          path: '**/**'
+        if: ${{always()}}
+

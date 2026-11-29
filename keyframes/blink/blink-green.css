@@ -1,0 +1,11 @@
+@keyframes blink-green {
+  0%, 100% {
+    color: var(--foreground);
+  }
+  50% {
+    color: var(--green);
+  }
+}
+
+.blink-green { animation-name: blink-green; }
+

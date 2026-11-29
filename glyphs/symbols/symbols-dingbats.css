@@ -1,0 +1,1540 @@
+@layer dingbats {
+:root {
+--airplane:'\2708';
+--back-tilted-shadowed-white-rightwards-arrow:'\27AB';
+--balloon-spoked-asterisk:'\2749';
+--ballot-x:'\2717';
+--black-centre-white-star:'\272C';
+--black-diamond-minus-white-x:'\2756';
+--black-florette:'\273F';
+--black-four-pointed-star:'\2726';
+--black-nib:'\2712';
+--black-question-mark-ornament:'\2753';
+--black-rightwards-arrow:'\27A1';
+--black-rightwards-arrowhead:'\27A4';
+--black-safety-scissors:'\2700';
+--black-scissors:'\2702';
+--black-feathered-north-east-arrow:'\27B6';
+--black-feathered-rightwards-arrow:'\27B5';
+--black-feathered-south-east-arrow:'\27B4';
+--check-mark:'\2713';
+--circled-heavy-white-rightwards-arrow:'\27B2';
+--circled-open-centre-eight-pointed-star:'\2742';
+--circled-white-star:'\272A';
+--cross-mark:'\274C';
+--curly-loop:'\27B0';
+--curved-stem-paragraph-sign-ornament:'\2761';
+--dashed-triangle-headed-rightwards-arrow:'\279F';
+--dingbat-circled-sans-serif-digit-eight:'\2787';
+--dingbat-circled-sans-serif-digit-five:'\2784';
+--dingbat-circled-sans-serif-digit-four:'\2783';
+--dingbat-circled-sans-serif-digit-nine:'\2788';
+--dingbat-circled-sans-serif-digit-one:'\2780';
+--dingbat-circled-sans-serif-digit-seven:'\2786';
+--dingbat-circled-sans-serif-digit-six:'\2785';
+--dingbat-circled-sans-serif-digit-three:'\2782';
+--dingbat-circled-sans-serif-digit-two:'\2781';
+--dingbat-circled-sans-serif-number-ten:'\2789';
+--dingbat-negative-circled-digit-eight:'\277D';
+--dingbat-negative-circled-digit-five:'\277A';
+--dingbat-negative-circled-digit-four:'\2779';
+--dingbat-negative-circled-digit-nine:'\277E';
+--dingbat-negative-circled-digit-one:'\2776';
+--dingbat-negative-circled-digit-seven:'\277C';
+--dingbat-negative-circled-digit-six:'\277B';
+--dingbat-negative-circled-digit-three:'\2778';
+--dingbat-negative-circled-digit-two:'\2777';
+--dingbat-negative-circled-number-ten:'\277F';
+--dingbat-negative-circled-sans-serif-digit-eight:'\2791';
+--dingbat-negative-circled-sans-serif-digit-five:'\278E';
+--dingbat-negative-circled-sans-serif-digit-four:'\278D';
+--dingbat-negative-circled-sans-serif-digit-nine:'\2792';
+--dingbat-negative-circled-sans-serif-digit-one:'\278A';
+--dingbat-negative-circled-sans-serif-digit-seven:'\2790';
+--dingbat-negative-circled-sans-serif-digit-six:'\278F';
+--dingbat-negative-circled-sans-serif-digit-three:'\278C';
+--dingbat-negative-circled-sans-serif-digit-two:'\278B';
+--dingbat-negative-circled-sans-serif-number-ten:'\2793';
+--double-curly-loop:'\27BF';
+--drafting-point-rightwards-arrow:'\279B';
+--eight-petalled-outlined-black-florette:'\2741';
+--eight-pointed-black-star:'\2734';
+--eight-pointed-pinwheel-star:'\2735';
+--eight-pointed-rectilinear-black-star:'\2737';
+--eight-spoked-asterisk:'\2733';
+--eight-teardrop-spoked-propeller-asterisk:'\274A';
+--envelope:'\2709';
+--floral-heart:'\2766';
+--four-balloon-spoked-asterisk:'\2723';
+--four-club-spoked-asterisk:'\2725';
+--four-teardrop-spoked-asterisk:'\2722';
+--front-tilted-shadowed-white-rightwards-arrow:'\27AC';
+--heavy-asterisk:'\2731';
+--heavy-ballot-x:'\2718';
+--heavy-black-curved-downwards-and-rightwards-arrow:'\27A5';
+--heavy-black-curved-upwards-and-rightwards-arrow:'\27A6';
+--heavy-black-heart:'\2764';
+--heavy-black-feathered-north-east-arrow:'\27B9';
+--heavy-black-feathered-rightwards-arrow:'\27B8';
+--heavy-black-feathered-south-east-arrow:'\27B7';
+--heavy-check-mark:'\2714';
+--heavy-chevron-snowflake:'\2746';
+--heavy-concave-pointed-black-rightwards-arrow:'\27A8';
+--heavy-dashed-triangle-headed-rightwards-arrow:'\27A0';
+--heavy-division-sign:'\2797';
+--heavy-double-comma-quotation-mark-ornament:'\275E';
+--heavy-double-turned-comma-quotation-mark-ornament:'\275D';
+--heavy-eight-pointed-rectilinear-black-star:'\2738';
+--heavy-eight-teardrop-spoked-propeller-asterisk:'\274B';
+--heavy-exclamation-mark-ornament:'\2762';
+--heavy-exclamation-mark-symbol:'\2757';
+--heavy-four-balloon-spoked-asterisk:'\2724';
+--heavy-greek-cross:'\271A';
+--heavy-heart-exclamation-mark-ornament:'\2763';
+--heavy-left-pointing-angle-bracket-ornament:'\2770';
+--heavy-left-pointing-angle-quotation-mark-ornament:'\276E';
+--heavy-low-double-comma-quotation-mark-ornament:'\2760';
+--heavy-low-single-comma-quotation-mark-ornament:'\275F';
+--heavy-lower-right-shadowed-white-rightwards-arrow:'\27AD';
+--heavy-minus-sign:'\2796';
+--heavy-multiplication-x:'\2716';
+--heavy-north-east-arrow:'\279A';
+--heavy-open-centre-cross:'\271C';
+--heavy-outlined-black-star:'\272E';
+--heavy-plus-sign:'\2795';
+--heavy-right-pointing-angle-bracket-ornament:'\2771';
+--heavy-right-pointing-angle-quotation-mark-ornament:'\276F';
+--heavy-rightwards-arrow:'\2799';
+--heavy-round-tipped-rightwards-arrow:'\279C';
+--heavy-single-comma-quotation-mark-ornament:'\275C';
+--heavy-single-turned-comma-quotation-mark-ornament:'\275B';
+--heavy-south-east-arrow:'\2798';
+--heavy-sparkle:'\2748';
+--heavy-teardrop-shanked-rightwards-arrow:'\27BB';
+--heavy-teardrop-spoked-asterisk:'\273D';
+--heavy-teardrop-spoked-pinwheel-asterisk:'\2743';
+--heavy-triangle-headed-rightwards-arrow:'\279E';
+--heavy-upper-right-shadowed-white-rightwards-arrow:'\27AE';
+--heavy-vertical-bar:'\275A';
+--heavy-wedge-tailed-rightwards-arrow:'\27BD';
+--heavy-wide-headed-rightwards-arrow:'\2794';
+--latin-cross:'\271D';
+--left-shaded-white-rightwards-arrow:'\27AA';
+--light-left-tortoise-shell-bracket-ornament:'\2772';
+--light-right-tortoise-shell-bracket-ornament:'\2773';
+--light-vertical-bar:'\2758';
+--lower-blade-scissors:'\2703';
+--lower-right-drop-shadowed-white-square:'\274F';
+--lower-right-pencil:'\270E';
+--lower-right-shadowed-white-square:'\2751';
+--maltese-cross:'\2720';
+--medium-flattened-left-parenthesis-ornament:'\276A';
+--medium-flattened-right-parenthesis-ornament:'\276B';
+--medium-left-curly-bracket-ornament:'\2774';
+--medium-left-parenthesis-ornament:'\2768';
+--medium-left-pointing-angle-bracket-ornament:'\276C';
+--medium-right-curly-bracket-ornament:'\2775';
+--medium-right-parenthesis-ornament:'\2769';
+--medium-right-pointing-angle-bracket-ornament:'\276D';
+--medium-vertical-bar:'\2759';
+--multiplication-x:'\2715';
+--negative-squared-cross-mark:'\274E';
+--notched-lower-right-shadowed-white-rightwards-arrow:'\27AF';
+--notched-upper-right-shadowed-white-rightwards-arrow:'\27B1';
+--open-centre-asterisk:'\2732';
+--open-centre-black-star:'\272B';
+--open-centre-cross:'\271B';
+--open-centre-teardrop-spoked-asterisk:'\273C';
+--open-outlined-rightwards-arrow:'\27BE';
+--outlined-black-star:'\272D';
+--outlined-greek-cross:'\2719';
+--outlined-latin-cross:'\271F';
+--pencil:'\270F';
+--pinwheel-star:'\272F';
+--raised-fist:'\270A';
+--raised-hand:'\270B';
+--right-shaded-white-rightwards-arrow:'\27A9';
+--rotated-floral-heart-bullet:'\2767';
+--rotated-heavy-black-heart-bullet:'\2765';
+--shadowed-white-circle:'\274D';
+--shadowed-white-latin-cross:'\271E';
+--shadowed-white-star:'\2730';
+--six-petalled-black-and-white-florette:'\273E';
+--six-pointed-black-star:'\2736';
+--sixteen-pointed-asterisk:'\273A';
+--snowflake:'\2744';
+--sparkle:'\2747';
+--sparkles:'\2728';
+--squat-black-rightwards-arrow:'\27A7';
+--star-of-david:'\2721';
+--stress-outlined-white-star:'\2729';
+--tape-drive:'\2707';
+--teardrop-barbed-rightwards-arrow:'\27BA';
+--teardrop-spoked-asterisk:'\273B';
+--telephone-location-sign:'\2706';
+--three-d-bottom-lighted-rightwards-arrowhead:'\27A3';
+--three-d-top-lighted-rightwards-arrowhead:'\27A2';
+--tight-trifoliate-snowflake:'\2745';
+--triangle-headed-rightwards-arrow:'\279D';
+--twelve-pointed-black-star:'\2739';
+--upper-blade-scissors:'\2701';
+--upper-right-drop-shadowed-white-square:'\2750';
+--upper-right-pencil:'\2710';
+--upper-right-shadowed-white-square:'\2752';
+--victory-hand:'\270C';
+--wedge-tailed-rightwards-arrow:'\27BC';
+--white-exclamation-mark-ornament:'\2755';
+--white-florette:'\2740';
+--white-four-pointed-star:'\2727';
+--white-heavy-check-mark:'\2705';
+--white-nib:'\2711';
+--white-question-mark-ornament:'\2754';
+--white-scissors:'\2704';
+--white-feathered-rightwards-arrow:'\27B3';
+--writing-hand:'\270D';
+}
+
+
+
+.airplane::before, .airplane-before::before{ content:var(--airplane)}
+.airplane-after::after{content:var(--airplane)}
+.airplane-both::after, .airplane-both::before {content:var(--airplane)}
+.airplane-list { list-style: var(--airplane)}
+
+
+
+.back-tilted-shadowed-white-rightwards-arrow::before, .back-tilted-shadowed-white-rightwards-arrow-before::before{ content:var(--back-tilted-shadowed-white-rightwards-arrow)}
+.back-tilted-shadowed-white-rightwards-arrow-after::after{content:var(--back-tilted-shadowed-white-rightwards-arrow)}
+.back-tilted-shadowed-white-rightwards-arrow-both::after, .back-tilted-shadowed-white-rightwards-arrow-both::before {content:var(--back-tilted-shadowed-white-rightwards-arrow)}
+.back-tilted-shadowed-white-rightwards-arrow-list { list-style: var(--back-tilted-shadowed-white-rightwards-arrow)}
+
+
+
+.balloon-spoked-asterisk::before, .balloon-spoked-asterisk-before::before{ content:var(--balloon-spoked-asterisk)}
+.balloon-spoked-asterisk-after::after{content:var(--balloon-spoked-asterisk)}
+.balloon-spoked-asterisk-both::after, .balloon-spoked-asterisk-both::before {content:var(--balloon-spoked-asterisk)}
+.balloon-spoked-asterisk-list { list-style: var(--balloon-spoked-asterisk)}
+
+
+
+.ballot-x::before, .ballot-x-before::before{ content:var(--ballot-x)}
+.ballot-x-after::after{content:var(--ballot-x)}
+.ballot-x-both::after, .ballot-x-both::before {content:var(--ballot-x)}
+.ballot-x-list { list-style: var(--ballot-x)}
+
+
+
+.black-centre-white-star::before, .black-centre-white-star-before::before{ content:var(--black-centre-white-star)}
+.black-centre-white-star-after::after{content:var(--black-centre-white-star)}
+.black-centre-white-star-both::after, .black-centre-white-star-both::before {content:var(--black-centre-white-star)}
+.black-centre-white-star-list { list-style: var(--black-centre-white-star)}
+
+
+
+.black-diamond-minus-white-x::before, .black-diamond-minus-white-x-before::before{ content:var(--black-diamond-minus-white-x)}
+.black-diamond-minus-white-x-after::after{content:var(--black-diamond-minus-white-x)}
+.black-diamond-minus-white-x-both::after, .black-diamond-minus-white-x-both::before {content:var(--black-diamond-minus-white-x)}
+.black-diamond-minus-white-x-list { list-style: var(--black-diamond-minus-white-x)}
+
+
+
+.black-florette::before, .black-florette-before::before{ content:var(--black-florette)}
+.black-florette-after::after{content:var(--black-florette)}
+.black-florette-both::after, .black-florette-both::before {content:var(--black-florette)}
+.black-florette-list { list-style: var(--black-florette)}
+
+
+
+.black-four-pointed-star::before, .black-four-pointed-star-before::before{ content:var(--black-four-pointed-star)}
+.black-four-pointed-star-after::after{content:var(--black-four-pointed-star)}
+.black-four-pointed-star-both::after, .black-four-pointed-star-both::before {content:var(--black-four-pointed-star)}
+.black-four-pointed-star-list { list-style: var(--black-four-pointed-star)}
+
+
+
+.black-nib::before, .black-nib-before::before{ content:var(--black-nib)}
+.black-nib-after::after{content:var(--black-nib)}
+.black-nib-both::after, .black-nib-both::before {content:var(--black-nib)}
+.black-nib-list { list-style: var(--black-nib)}
+
+
+
+.black-question-mark-ornament::before, .black-question-mark-ornament-before::before{ content:var(--black-question-mark-ornament)}
+.black-question-mark-ornament-after::after{content:var(--black-question-mark-ornament)}
+.black-question-mark-ornament-both::after, .black-question-mark-ornament-both::before {content:var(--black-question-mark-ornament)}
+.black-question-mark-ornament-list { list-style: var(--black-question-mark-ornament)}
+
+
+
+.black-rightwards-arrow::before, .black-rightwards-arrow-before::before{ content:var(--black-rightwards-arrow)}
+.black-rightwards-arrow-after::after{content:var(--black-rightwards-arrow)}
+.black-rightwards-arrow-both::after, .black-rightwards-arrow-both::before {content:var(--black-rightwards-arrow)}
+.black-rightwards-arrow-list { list-style: var(--black-rightwards-arrow)}
+
+
+
+.black-rightwards-arrowhead::before, .black-rightwards-arrowhead-before::before{ content:var(--black-rightwards-arrowhead)}
+.black-rightwards-arrowhead-after::after{content:var(--black-rightwards-arrowhead)}
+.black-rightwards-arrowhead-both::after, .black-rightwards-arrowhead-both::before {content:var(--black-rightwards-arrowhead)}
+.black-rightwards-arrowhead-list { list-style: var(--black-rightwards-arrowhead)}
+
+
+
+.black-safety-scissors::before, .black-safety-scissors-before::before{ content:var(--black-safety-scissors)}
+.black-safety-scissors-after::after{content:var(--black-safety-scissors)}
+.black-safety-scissors-both::after, .black-safety-scissors-both::before {content:var(--black-safety-scissors)}
+.black-safety-scissors-list { list-style: var(--black-safety-scissors)}
+
+
+
+.black-scissors::before, .black-scissors-before::before{ content:var(--black-scissors)}
+.black-scissors-after::after{content:var(--black-scissors)}
+.black-scissors-both::after, .black-scissors-both::before {content:var(--black-scissors)}
+.black-scissors-list { list-style: var(--black-scissors)}
+
+
+
+.black-feathered-north-east-arrow::before, .black-feathered-north-east-arrow-before::before{ content:var(--black-feathered-north-east-arrow)}
+.black-feathered-north-east-arrow-after::after{content:var(--black-feathered-north-east-arrow)}
+.black-feathered-north-east-arrow-both::after, .black-feathered-north-east-arrow-both::before {content:var(--black-feathered-north-east-arrow)}
+.black-feathered-north-east-arrow-list { list-style: var(--black-feathered-north-east-arrow)}
+
+
+
+.black-feathered-rightwards-arrow::before, .black-feathered-rightwards-arrow-before::before{ content:var(--black-feathered-rightwards-arrow)}
+.black-feathered-rightwards-arrow-after::after{content:var(--black-feathered-rightwards-arrow)}
+.black-feathered-rightwards-arrow-both::after, .black-feathered-rightwards-arrow-both::before {content:var(--black-feathered-rightwards-arrow)}
+.black-feathered-rightwards-arrow-list { list-style: var(--black-feathered-rightwards-arrow)}
+
+
+
+.black-feathered-south-east-arrow::before, .black-feathered-south-east-arrow-before::before{ content:var(--black-feathered-south-east-arrow)}
+.black-feathered-south-east-arrow-after::after{content:var(--black-feathered-south-east-arrow)}
+.black-feathered-south-east-arrow-both::after, .black-feathered-south-east-arrow-both::before {content:var(--black-feathered-south-east-arrow)}
+.black-feathered-south-east-arrow-list { list-style: var(--black-feathered-south-east-arrow)}
+
+
+
+.check-mark::before, .check-mark-before::before{ content:var(--check-mark)}
+.check-mark-after::after{content:var(--check-mark)}
+.check-mark-both::after, .check-mark-both::before {content:var(--check-mark)}
+.check-mark-list { list-style: var(--check-mark)}
+
+
+
+.circled-heavy-white-rightwards-arrow::before, .circled-heavy-white-rightwards-arrow-before::before{ content:var(--circled-heavy-white-rightwards-arrow)}
+.circled-heavy-white-rightwards-arrow-after::after{content:var(--circled-heavy-white-rightwards-arrow)}
+.circled-heavy-white-rightwards-arrow-both::after, .circled-heavy-white-rightwards-arrow-both::before {content:var(--circled-heavy-white-rightwards-arrow)}
+.circled-heavy-white-rightwards-arrow-list { list-style: var(--circled-heavy-white-rightwards-arrow)}
+
+
+
+.circled-open-centre-eight-pointed-star::before, .circled-open-centre-eight-pointed-star-before::before{ content:var(--circled-open-centre-eight-pointed-star)}
+.circled-open-centre-eight-pointed-star-after::after{content:var(--circled-open-centre-eight-pointed-star)}
+.circled-open-centre-eight-pointed-star-both::after, .circled-open-centre-eight-pointed-star-both::before {content:var(--circled-open-centre-eight-pointed-star)}
+.circled-open-centre-eight-pointed-star-list { list-style: var(--circled-open-centre-eight-pointed-star)}
+
+
+
+.circled-white-star::before, .circled-white-star-before::before{ content:var(--circled-white-star)}
+.circled-white-star-after::after{content:var(--circled-white-star)}
+.circled-white-star-both::after, .circled-white-star-both::before {content:var(--circled-white-star)}
+.circled-white-star-list { list-style: var(--circled-white-star)}
+
+
+
+.cross-mark::before, .cross-mark-before::before{ content:var(--cross-mark)}
+.cross-mark-after::after{content:var(--cross-mark)}
+.cross-mark-both::after, .cross-mark-both::before {content:var(--cross-mark)}
+.cross-mark-list { list-style: var(--cross-mark)}
+
+
+
+.curly-loop::before, .curly-loop-before::before{ content:var(--curly-loop)}
+.curly-loop-after::after{content:var(--curly-loop)}
+.curly-loop-both::after, .curly-loop-both::before {content:var(--curly-loop)}
+.curly-loop-list { list-style: var(--curly-loop)}
+
+
+
+.curved-stem-paragraph-sign-ornament::before, .curved-stem-paragraph-sign-ornament-before::before{ content:var(--curved-stem-paragraph-sign-ornament)}
+.curved-stem-paragraph-sign-ornament-after::after{content:var(--curved-stem-paragraph-sign-ornament)}
+.curved-stem-paragraph-sign-ornament-both::after, .curved-stem-paragraph-sign-ornament-both::before {content:var(--curved-stem-paragraph-sign-ornament)}
+.curved-stem-paragraph-sign-ornament-list { list-style: var(--curved-stem-paragraph-sign-ornament)}
+
+
+
+.dashed-triangle-headed-rightwards-arrow::before, .dashed-triangle-headed-rightwards-arrow-before::before{ content:var(--dashed-triangle-headed-rightwards-arrow)}
+.dashed-triangle-headed-rightwards-arrow-after::after{content:var(--dashed-triangle-headed-rightwards-arrow)}
+.dashed-triangle-headed-rightwards-arrow-both::after, .dashed-triangle-headed-rightwards-arrow-both::before {content:var(--dashed-triangle-headed-rightwards-arrow)}
+.dashed-triangle-headed-rightwards-arrow-list { list-style: var(--dashed-triangle-headed-rightwards-arrow)}
+
+
+
+.dingbat-circled-sans-serif-digit-eight::before, .dingbat-circled-sans-serif-digit-eight-before::before{ content:var(--dingbat-circled-sans-serif-digit-eight)}
+.dingbat-circled-sans-serif-digit-eight-after::after{content:var(--dingbat-circled-sans-serif-digit-eight)}
+.dingbat-circled-sans-serif-digit-eight-both::after, .dingbat-circled-sans-serif-digit-eight-both::before {content:var(--dingbat-circled-sans-serif-digit-eight)}
+.dingbat-circled-sans-serif-digit-eight-list { list-style: var(--dingbat-circled-sans-serif-digit-eight)}
+
+
+
+.dingbat-circled-sans-serif-digit-five::before, .dingbat-circled-sans-serif-digit-five-before::before{ content:var(--dingbat-circled-sans-serif-digit-five)}
+.dingbat-circled-sans-serif-digit-five-after::after{content:var(--dingbat-circled-sans-serif-digit-five)}
+.dingbat-circled-sans-serif-digit-five-both::after, .dingbat-circled-sans-serif-digit-five-both::before {content:var(--dingbat-circled-sans-serif-digit-five)}
+.dingbat-circled-sans-serif-digit-five-list { list-style: var(--dingbat-circled-sans-serif-digit-five)}
+
+
+
+.dingbat-circled-sans-serif-digit-four::before, .dingbat-circled-sans-serif-digit-four-before::before{ content:var(--dingbat-circled-sans-serif-digit-four)}
+.dingbat-circled-sans-serif-digit-four-after::after{content:var(--dingbat-circled-sans-serif-digit-four)}
+.dingbat-circled-sans-serif-digit-four-both::after, .dingbat-circled-sans-serif-digit-four-both::before {content:var(--dingbat-circled-sans-serif-digit-four)}
+.dingbat-circled-sans-serif-digit-four-list { list-style: var(--dingbat-circled-sans-serif-digit-four)}
+
+
+
+.dingbat-circled-sans-serif-digit-nine::before, .dingbat-circled-sans-serif-digit-nine-before::before{ content:var(--dingbat-circled-sans-serif-digit-nine)}
+.dingbat-circled-sans-serif-digit-nine-after::after{content:var(--dingbat-circled-sans-serif-digit-nine)}
+.dingbat-circled-sans-serif-digit-nine-both::after, .dingbat-circled-sans-serif-digit-nine-both::before {content:var(--dingbat-circled-sans-serif-digit-nine)}
+.dingbat-circled-sans-serif-digit-nine-list { list-style: var(--dingbat-circled-sans-serif-digit-nine)}
+
+
+
+.dingbat-circled-sans-serif-digit-one::before, .dingbat-circled-sans-serif-digit-one-before::before{ content:var(--dingbat-circled-sans-serif-digit-one)}
+.dingbat-circled-sans-serif-digit-one-after::after{content:var(--dingbat-circled-sans-serif-digit-one)}
+.dingbat-circled-sans-serif-digit-one-both::after, .dingbat-circled-sans-serif-digit-one-both::before {content:var(--dingbat-circled-sans-serif-digit-one)}
+.dingbat-circled-sans-serif-digit-one-list { list-style: var(--dingbat-circled-sans-serif-digit-one)}
+
+
+
+.dingbat-circled-sans-serif-digit-seven::before, .dingbat-circled-sans-serif-digit-seven-before::before{ content:var(--dingbat-circled-sans-serif-digit-seven)}
+.dingbat-circled-sans-serif-digit-seven-after::after{content:var(--dingbat-circled-sans-serif-digit-seven)}
+.dingbat-circled-sans-serif-digit-seven-both::after, .dingbat-circled-sans-serif-digit-seven-both::before {content:var(--dingbat-circled-sans-serif-digit-seven)}
+.dingbat-circled-sans-serif-digit-seven-list { list-style: var(--dingbat-circled-sans-serif-digit-seven)}
+
+
+
+.dingbat-circled-sans-serif-digit-six::before, .dingbat-circled-sans-serif-digit-six-before::before{ content:var(--dingbat-circled-sans-serif-digit-six)}
+.dingbat-circled-sans-serif-digit-six-after::after{content:var(--dingbat-circled-sans-serif-digit-six)}
+.dingbat-circled-sans-serif-digit-six-both::after, .dingbat-circled-sans-serif-digit-six-both::before {content:var(--dingbat-circled-sans-serif-digit-six)}
+.dingbat-circled-sans-serif-digit-six-list { list-style: var(--dingbat-circled-sans-serif-digit-six)}
+
+
+
+.dingbat-circled-sans-serif-digit-three::before, .dingbat-circled-sans-serif-digit-three-before::before{ content:var(--dingbat-circled-sans-serif-digit-three)}
+.dingbat-circled-sans-serif-digit-three-after::after{content:var(--dingbat-circled-sans-serif-digit-three)}
+.dingbat-circled-sans-serif-digit-three-both::after, .dingbat-circled-sans-serif-digit-three-both::before {content:var(--dingbat-circled-sans-serif-digit-three)}
+.dingbat-circled-sans-serif-digit-three-list { list-style: var(--dingbat-circled-sans-serif-digit-three)}
+
+
+
+.dingbat-circled-sans-serif-digit-two::before, .dingbat-circled-sans-serif-digit-two-before::before{ content:var(--dingbat-circled-sans-serif-digit-two)}
+.dingbat-circled-sans-serif-digit-two-after::after{content:var(--dingbat-circled-sans-serif-digit-two)}
+.dingbat-circled-sans-serif-digit-two-both::after, .dingbat-circled-sans-serif-digit-two-both::before {content:var(--dingbat-circled-sans-serif-digit-two)}
+.dingbat-circled-sans-serif-digit-two-list { list-style: var(--dingbat-circled-sans-serif-digit-two)}
+
+
+
+.dingbat-circled-sans-serif-number-ten::before, .dingbat-circled-sans-serif-number-ten-before::before{ content:var(--dingbat-circled-sans-serif-number-ten)}
+.dingbat-circled-sans-serif-number-ten-after::after{content:var(--dingbat-circled-sans-serif-number-ten)}
+.dingbat-circled-sans-serif-number-ten-both::after, .dingbat-circled-sans-serif-number-ten-both::before {content:var(--dingbat-circled-sans-serif-number-ten)}
+.dingbat-circled-sans-serif-number-ten-list { list-style: var(--dingbat-circled-sans-serif-number-ten)}
+
+
+
+.dingbat-negative-circled-digit-eight::before, .dingbat-negative-circled-digit-eight-before::before{ content:var(--dingbat-negative-circled-digit-eight)}
+.dingbat-negative-circled-digit-eight-after::after{content:var(--dingbat-negative-circled-digit-eight)}
+.dingbat-negative-circled-digit-eight-both::after, .dingbat-negative-circled-digit-eight-both::before {content:var(--dingbat-negative-circled-digit-eight)}
+.dingbat-negative-circled-digit-eight-list { list-style: var(--dingbat-negative-circled-digit-eight)}
+
+
+
+.dingbat-negative-circled-digit-five::before, .dingbat-negative-circled-digit-five-before::before{ content:var(--dingbat-negative-circled-digit-five)}
+.dingbat-negative-circled-digit-five-after::after{content:var(--dingbat-negative-circled-digit-five)}
+.dingbat-negative-circled-digit-five-both::after, .dingbat-negative-circled-digit-five-both::before {content:var(--dingbat-negative-circled-digit-five)}
+.dingbat-negative-circled-digit-five-list { list-style: var(--dingbat-negative-circled-digit-five)}
+
+
+
+.dingbat-negative-circled-digit-four::before, .dingbat-negative-circled-digit-four-before::before{ content:var(--dingbat-negative-circled-digit-four)}
+.dingbat-negative-circled-digit-four-after::after{content:var(--dingbat-negative-circled-digit-four)}
+.dingbat-negative-circled-digit-four-both::after, .dingbat-negative-circled-digit-four-both::before {content:var(--dingbat-negative-circled-digit-four)}
+.dingbat-negative-circled-digit-four-list { list-style: var(--dingbat-negative-circled-digit-four)}
+
+
+
+.dingbat-negative-circled-digit-nine::before, .dingbat-negative-circled-digit-nine-before::before{ content:var(--dingbat-negative-circled-digit-nine)}
+.dingbat-negative-circled-digit-nine-after::after{content:var(--dingbat-negative-circled-digit-nine)}
+.dingbat-negative-circled-digit-nine-both::after, .dingbat-negative-circled-digit-nine-both::before {content:var(--dingbat-negative-circled-digit-nine)}
+.dingbat-negative-circled-digit-nine-list { list-style: var(--dingbat-negative-circled-digit-nine)}
+
+
+
+.dingbat-negative-circled-digit-one::before, .dingbat-negative-circled-digit-one-before::before{ content:var(--dingbat-negative-circled-digit-one)}
+.dingbat-negative-circled-digit-one-after::after{content:var(--dingbat-negative-circled-digit-one)}
+.dingbat-negative-circled-digit-one-both::after, .dingbat-negative-circled-digit-one-both::before {content:var(--dingbat-negative-circled-digit-one)}
+.dingbat-negative-circled-digit-one-list { list-style: var(--dingbat-negative-circled-digit-one)}
+
+
+
+.dingbat-negative-circled-digit-seven::before, .dingbat-negative-circled-digit-seven-before::before{ content:var(--dingbat-negative-circled-digit-seven)}
+.dingbat-negative-circled-digit-seven-after::after{content:var(--dingbat-negative-circled-digit-seven)}
+.dingbat-negative-circled-digit-seven-both::after, .dingbat-negative-circled-digit-seven-both::before {content:var(--dingbat-negative-circled-digit-seven)}
+.dingbat-negative-circled-digit-seven-list { list-style: var(--dingbat-negative-circled-digit-seven)}
+
+
+
+.dingbat-negative-circled-digit-six::before, .dingbat-negative-circled-digit-six-before::before{ content:var(--dingbat-negative-circled-digit-six)}
+.dingbat-negative-circled-digit-six-after::after{content:var(--dingbat-negative-circled-digit-six)}
+.dingbat-negative-circled-digit-six-both::after, .dingbat-negative-circled-digit-six-both::before {content:var(--dingbat-negative-circled-digit-six)}
+.dingbat-negative-circled-digit-six-list { list-style: var(--dingbat-negative-circled-digit-six)}
+
+
+
+.dingbat-negative-circled-digit-three::before, .dingbat-negative-circled-digit-three-before::before{ content:var(--dingbat-negative-circled-digit-three)}
+.dingbat-negative-circled-digit-three-after::after{content:var(--dingbat-negative-circled-digit-three)}
+.dingbat-negative-circled-digit-three-both::after, .dingbat-negative-circled-digit-three-both::before {content:var(--dingbat-negative-circled-digit-three)}
+.dingbat-negative-circled-digit-three-list { list-style: var(--dingbat-negative-circled-digit-three)}
+
+
+
+.dingbat-negative-circled-digit-two::before, .dingbat-negative-circled-digit-two-before::before{ content:var(--dingbat-negative-circled-digit-two)}
+.dingbat-negative-circled-digit-two-after::after{content:var(--dingbat-negative-circled-digit-two)}
+.dingbat-negative-circled-digit-two-both::after, .dingbat-negative-circled-digit-two-both::before {content:var(--dingbat-negative-circled-digit-two)}
+.dingbat-negative-circled-digit-two-list { list-style: var(--dingbat-negative-circled-digit-two)}
+
+
+
+.dingbat-negative-circled-number-ten::before, .dingbat-negative-circled-number-ten-before::before{ content:var(--dingbat-negative-circled-number-ten)}
+.dingbat-negative-circled-number-ten-after::after{content:var(--dingbat-negative-circled-number-ten)}
+.dingbat-negative-circled-number-ten-both::after, .dingbat-negative-circled-number-ten-both::before {content:var(--dingbat-negative-circled-number-ten)}
+.dingbat-negative-circled-number-ten-list { list-style: var(--dingbat-negative-circled-number-ten)}
+
+
+
+.dingbat-negative-circled-sans-serif-digit-eight::before, .dingbat-negative-circled-sans-serif-digit-eight-before::before{ content:var(--dingbat-negative-circled-sans-serif-digit-eight)}
+.dingbat-negative-circled-sans-serif-digit-eight-after::after{content:var(--dingbat-negative-circled-sans-serif-digit-eight)}
+.dingbat-negative-circled-sans-serif-digit-eight-both::after, .dingbat-negative-circled-sans-serif-digit-eight-both::before {content:var(--dingbat-negative-circled-sans-serif-digit-eight)}
+.dingbat-negative-circled-sans-serif-digit-eight-list { list-style: var(--dingbat-negative-circled-sans-serif-digit-eight)}
+
+
+
+.dingbat-negative-circled-sans-serif-digit-five::before, .dingbat-negative-circled-sans-serif-digit-five-before::before{ content:var(--dingbat-negative-circled-sans-serif-digit-five)}
+.dingbat-negative-circled-sans-serif-digit-five-after::after{content:var(--dingbat-negative-circled-sans-serif-digit-five)}
+.dingbat-negative-circled-sans-serif-digit-five-both::after, .dingbat-negative-circled-sans-serif-digit-five-both::before {content:var(--dingbat-negative-circled-sans-serif-digit-five)}
+.dingbat-negative-circled-sans-serif-digit-five-list { list-style: var(--dingbat-negative-circled-sans-serif-digit-five)}
+
+
+
+.dingbat-negative-circled-sans-serif-digit-four::before, .dingbat-negative-circled-sans-serif-digit-four-before::before{ content:var(--dingbat-negative-circled-sans-serif-digit-four)}
+.dingbat-negative-circled-sans-serif-digit-four-after::after{content:var(--dingbat-negative-circled-sans-serif-digit-four)}
+.dingbat-negative-circled-sans-serif-digit-four-both::after, .dingbat-negative-circled-sans-serif-digit-four-both::before {content:var(--dingbat-negative-circled-sans-serif-digit-four)}
+.dingbat-negative-circled-sans-serif-digit-four-list { list-style: var(--dingbat-negative-circled-sans-serif-digit-four)}
+
+
+
+.dingbat-negative-circled-sans-serif-digit-nine::before, .dingbat-negative-circled-sans-serif-digit-nine-before::before{ content:var(--dingbat-negative-circled-sans-serif-digit-nine)}
+.dingbat-negative-circled-sans-serif-digit-nine-after::after{content:var(--dingbat-negative-circled-sans-serif-digit-nine)}
+.dingbat-negative-circled-sans-serif-digit-nine-both::after, .dingbat-negative-circled-sans-serif-digit-nine-both::before {content:var(--dingbat-negative-circled-sans-serif-digit-nine)}
+.dingbat-negative-circled-sans-serif-digit-nine-list { list-style: var(--dingbat-negative-circled-sans-serif-digit-nine)}
+
+
+
+.dingbat-negative-circled-sans-serif-digit-one::before, .dingbat-negative-circled-sans-serif-digit-one-before::before{ content:var(--dingbat-negative-circled-sans-serif-digit-one)}
+.dingbat-negative-circled-sans-serif-digit-one-after::after{content:var(--dingbat-negative-circled-sans-serif-digit-one)}
+.dingbat-negative-circled-sans-serif-digit-one-both::after, .dingbat-negative-circled-sans-serif-digit-one-both::before {content:var(--dingbat-negative-circled-sans-serif-digit-one)}
+.dingbat-negative-circled-sans-serif-digit-one-list { list-style: var(--dingbat-negative-circled-sans-serif-digit-one)}
+
+
+
+.dingbat-negative-circled-sans-serif-digit-seven::before, .dingbat-negative-circled-sans-serif-digit-seven-before::before{ content:var(--dingbat-negative-circled-sans-serif-digit-seven)}
+.dingbat-negative-circled-sans-serif-digit-seven-after::after{content:var(--dingbat-negative-circled-sans-serif-digit-seven)}
+.dingbat-negative-circled-sans-serif-digit-seven-both::after, .dingbat-negative-circled-sans-serif-digit-seven-both::before {content:var(--dingbat-negative-circled-sans-serif-digit-seven)}
+.dingbat-negative-circled-sans-serif-digit-seven-list { list-style: var(--dingbat-negative-circled-sans-serif-digit-seven)}
+
+
+
+.dingbat-negative-circled-sans-serif-digit-six::before, .dingbat-negative-circled-sans-serif-digit-six-before::before{ content:var(--dingbat-negative-circled-sans-serif-digit-six)}
+.dingbat-negative-circled-sans-serif-digit-six-after::after{content:var(--dingbat-negative-circled-sans-serif-digit-six)}
+.dingbat-negative-circled-sans-serif-digit-six-both::after, .dingbat-negative-circled-sans-serif-digit-six-both::before {content:var(--dingbat-negative-circled-sans-serif-digit-six)}
+.dingbat-negative-circled-sans-serif-digit-six-list { list-style: var(--dingbat-negative-circled-sans-serif-digit-six)}
+
+
+
+.dingbat-negative-circled-sans-serif-digit-three::before, .dingbat-negative-circled-sans-serif-digit-three-before::before{ content:var(--dingbat-negative-circled-sans-serif-digit-three)}
+.dingbat-negative-circled-sans-serif-digit-three-after::after{content:var(--dingbat-negative-circled-sans-serif-digit-three)}
+.dingbat-negative-circled-sans-serif-digit-three-both::after, .dingbat-negative-circled-sans-serif-digit-three-both::before {content:var(--dingbat-negative-circled-sans-serif-digit-three)}
+.dingbat-negative-circled-sans-serif-digit-three-list { list-style: var(--dingbat-negative-circled-sans-serif-digit-three)}
+
+
+
+.dingbat-negative-circled-sans-serif-digit-two::before, .dingbat-negative-circled-sans-serif-digit-two-before::before{ content:var(--dingbat-negative-circled-sans-serif-digit-two)}
+.dingbat-negative-circled-sans-serif-digit-two-after::after{content:var(--dingbat-negative-circled-sans-serif-digit-two)}
+.dingbat-negative-circled-sans-serif-digit-two-both::after, .dingbat-negative-circled-sans-serif-digit-two-both::before {content:var(--dingbat-negative-circled-sans-serif-digit-two)}
+.dingbat-negative-circled-sans-serif-digit-two-list { list-style: var(--dingbat-negative-circled-sans-serif-digit-two)}
+
+
+
+.dingbat-negative-circled-sans-serif-number-ten::before, .dingbat-negative-circled-sans-serif-number-ten-before::before{ content:var(--dingbat-negative-circled-sans-serif-number-ten)}
+.dingbat-negative-circled-sans-serif-number-ten-after::after{content:var(--dingbat-negative-circled-sans-serif-number-ten)}
+.dingbat-negative-circled-sans-serif-number-ten-both::after, .dingbat-negative-circled-sans-serif-number-ten-both::before {content:var(--dingbat-negative-circled-sans-serif-number-ten)}
+.dingbat-negative-circled-sans-serif-number-ten-list { list-style: var(--dingbat-negative-circled-sans-serif-number-ten)}
+
+
+
+.double-curly-loop::before, .double-curly-loop-before::before{ content:var(--double-curly-loop)}
+.double-curly-loop-after::after{content:var(--double-curly-loop)}
+.double-curly-loop-both::after, .double-curly-loop-both::before {content:var(--double-curly-loop)}
+.double-curly-loop-list { list-style: var(--double-curly-loop)}
+
+
+
+.drafting-point-rightwards-arrow::before, .drafting-point-rightwards-arrow-before::before{ content:var(--drafting-point-rightwards-arrow)}
+.drafting-point-rightwards-arrow-after::after{content:var(--drafting-point-rightwards-arrow)}
+.drafting-point-rightwards-arrow-both::after, .drafting-point-rightwards-arrow-both::before {content:var(--drafting-point-rightwards-arrow)}
+.drafting-point-rightwards-arrow-list { list-style: var(--drafting-point-rightwards-arrow)}
+
+
+
+.eight-petalled-outlined-black-florette::before, .eight-petalled-outlined-black-florette-before::before{ content:var(--eight-petalled-outlined-black-florette)}
+.eight-petalled-outlined-black-florette-after::after{content:var(--eight-petalled-outlined-black-florette)}
+.eight-petalled-outlined-black-florette-both::after, .eight-petalled-outlined-black-florette-both::before {content:var(--eight-petalled-outlined-black-florette)}
+.eight-petalled-outlined-black-florette-list { list-style: var(--eight-petalled-outlined-black-florette)}
+
+
+
+.eight-pointed-black-star::before, .eight-pointed-black-star-before::before{ content:var(--eight-pointed-black-star)}
+.eight-pointed-black-star-after::after{content:var(--eight-pointed-black-star)}
+.eight-pointed-black-star-both::after, .eight-pointed-black-star-both::before {content:var(--eight-pointed-black-star)}
+.eight-pointed-black-star-list { list-style: var(--eight-pointed-black-star)}
+
+
+
+.eight-pointed-pinwheel-star::before, .eight-pointed-pinwheel-star-before::before{ content:var(--eight-pointed-pinwheel-star)}
+.eight-pointed-pinwheel-star-after::after{content:var(--eight-pointed-pinwheel-star)}
+.eight-pointed-pinwheel-star-both::after, .eight-pointed-pinwheel-star-both::before {content:var(--eight-pointed-pinwheel-star)}
+.eight-pointed-pinwheel-star-list { list-style: var(--eight-pointed-pinwheel-star)}
+
+
+
+.eight-pointed-rectilinear-black-star::before, .eight-pointed-rectilinear-black-star-before::before{ content:var(--eight-pointed-rectilinear-black-star)}
+.eight-pointed-rectilinear-black-star-after::after{content:var(--eight-pointed-rectilinear-black-star)}
+.eight-pointed-rectilinear-black-star-both::after, .eight-pointed-rectilinear-black-star-both::before {content:var(--eight-pointed-rectilinear-black-star)}
+.eight-pointed-rectilinear-black-star-list { list-style: var(--eight-pointed-rectilinear-black-star)}
+
+
+
+.eight-spoked-asterisk::before, .eight-spoked-asterisk-before::before{ content:var(--eight-spoked-asterisk)}
+.eight-spoked-asterisk-after::after{content:var(--eight-spoked-asterisk)}
+.eight-spoked-asterisk-both::after, .eight-spoked-asterisk-both::before {content:var(--eight-spoked-asterisk)}
+.eight-spoked-asterisk-list { list-style: var(--eight-spoked-asterisk)}
+
+
+
+.eight-teardrop-spoked-propeller-asterisk::before, .eight-teardrop-spoked-propeller-asterisk-before::before{ content:var(--eight-teardrop-spoked-propeller-asterisk)}
+.eight-teardrop-spoked-propeller-asterisk-after::after{content:var(--eight-teardrop-spoked-propeller-asterisk)}
+.eight-teardrop-spoked-propeller-asterisk-both::after, .eight-teardrop-spoked-propeller-asterisk-both::before {content:var(--eight-teardrop-spoked-propeller-asterisk)}
+.eight-teardrop-spoked-propeller-asterisk-list { list-style: var(--eight-teardrop-spoked-propeller-asterisk)}
+
+
+
+.envelope::before, .envelope-before::before{ content:var(--envelope)}
+.envelope-after::after{content:var(--envelope)}
+.envelope-both::after, .envelope-both::before {content:var(--envelope)}
+.envelope-list { list-style: var(--envelope)}
+
+
+
+.floral-heart::before, .floral-heart-before::before{ content:var(--floral-heart)}
+.floral-heart-after::after{content:var(--floral-heart)}
+.floral-heart-both::after, .floral-heart-both::before {content:var(--floral-heart)}
+.floral-heart-list { list-style: var(--floral-heart)}
+
+
+
+.four-balloon-spoked-asterisk::before, .four-balloon-spoked-asterisk-before::before{ content:var(--four-balloon-spoked-asterisk)}
+.four-balloon-spoked-asterisk-after::after{content:var(--four-balloon-spoked-asterisk)}
+.four-balloon-spoked-asterisk-both::after, .four-balloon-spoked-asterisk-both::before {content:var(--four-balloon-spoked-asterisk)}
+.four-balloon-spoked-asterisk-list { list-style: var(--four-balloon-spoked-asterisk)}
+
+
+
+.four-club-spoked-asterisk::before, .four-club-spoked-asterisk-before::before{ content:var(--four-club-spoked-asterisk)}
+.four-club-spoked-asterisk-after::after{content:var(--four-club-spoked-asterisk)}
+.four-club-spoked-asterisk-both::after, .four-club-spoked-asterisk-both::before {content:var(--four-club-spoked-asterisk)}
+.four-club-spoked-asterisk-list { list-style: var(--four-club-spoked-asterisk)}
+
+
+
+.four-teardrop-spoked-asterisk::before, .four-teardrop-spoked-asterisk-before::before{ content:var(--four-teardrop-spoked-asterisk)}
+.four-teardrop-spoked-asterisk-after::after{content:var(--four-teardrop-spoked-asterisk)}
+.four-teardrop-spoked-asterisk-both::after, .four-teardrop-spoked-asterisk-both::before {content:var(--four-teardrop-spoked-asterisk)}
+.four-teardrop-spoked-asterisk-list { list-style: var(--four-teardrop-spoked-asterisk)}
+
+
+
+.front-tilted-shadowed-white-rightwards-arrow::before, .front-tilted-shadowed-white-rightwards-arrow-before::before{ content:var(--front-tilted-shadowed-white-rightwards-arrow)}
+.front-tilted-shadowed-white-rightwards-arrow-after::after{content:var(--front-tilted-shadowed-white-rightwards-arrow)}
+.front-tilted-shadowed-white-rightwards-arrow-both::after, .front-tilted-shadowed-white-rightwards-arrow-both::before {content:var(--front-tilted-shadowed-white-rightwards-arrow)}
+.front-tilted-shadowed-white-rightwards-arrow-list { list-style: var(--front-tilted-shadowed-white-rightwards-arrow)}
+
+
+
+.heavy-asterisk::before, .heavy-asterisk-before::before{ content:var(--heavy-asterisk)}
+.heavy-asterisk-after::after{content:var(--heavy-asterisk)}
+.heavy-asterisk-both::after, .heavy-asterisk-both::before {content:var(--heavy-asterisk)}
+.heavy-asterisk-list { list-style: var(--heavy-asterisk)}
+
+
+
+.heavy-ballot-x::before, .heavy-ballot-x-before::before{ content:var(--heavy-ballot-x)}
+.heavy-ballot-x-after::after{content:var(--heavy-ballot-x)}
+.heavy-ballot-x-both::after, .heavy-ballot-x-both::before {content:var(--heavy-ballot-x)}
+.heavy-ballot-x-list { list-style: var(--heavy-ballot-x)}
+
+
+
+.heavy-black-curved-downwards-and-rightwards-arrow::before, .heavy-black-curved-downwards-and-rightwards-arrow-before::before{ content:var(--heavy-black-curved-downwards-and-rightwards-arrow)}
+.heavy-black-curved-downwards-and-rightwards-arrow-after::after{content:var(--heavy-black-curved-downwards-and-rightwards-arrow)}
+.heavy-black-curved-downwards-and-rightwards-arrow-both::after, .heavy-black-curved-downwards-and-rightwards-arrow-both::before {content:var(--heavy-black-curved-downwards-and-rightwards-arrow)}
+.heavy-black-curved-downwards-and-rightwards-arrow-list { list-style: var(--heavy-black-curved-downwards-and-rightwards-arrow)}
+
+
+
+.heavy-black-curved-upwards-and-rightwards-arrow::before, .heavy-black-curved-upwards-and-rightwards-arrow-before::before{ content:var(--heavy-black-curved-upwards-and-rightwards-arrow)}
+.heavy-black-curved-upwards-and-rightwards-arrow-after::after{content:var(--heavy-black-curved-upwards-and-rightwards-arrow)}
+.heavy-black-curved-upwards-and-rightwards-arrow-both::after, .heavy-black-curved-upwards-and-rightwards-arrow-both::before {content:var(--heavy-black-curved-upwards-and-rightwards-arrow)}
+.heavy-black-curved-upwards-and-rightwards-arrow-list { list-style: var(--heavy-black-curved-upwards-and-rightwards-arrow)}
+
+
+
+.heavy-black-heart::before, .heavy-black-heart-before::before{ content:var(--heavy-black-heart)}
+.heavy-black-heart-after::after{content:var(--heavy-black-heart)}
+.heavy-black-heart-both::after, .heavy-black-heart-both::before {content:var(--heavy-black-heart)}
+.heavy-black-heart-list { list-style: var(--heavy-black-heart)}
+
+
+
+.heavy-black-feathered-north-east-arrow::before, .heavy-black-feathered-north-east-arrow-before::before{ content:var(--heavy-black-feathered-north-east-arrow)}
+.heavy-black-feathered-north-east-arrow-after::after{content:var(--heavy-black-feathered-north-east-arrow)}
+.heavy-black-feathered-north-east-arrow-both::after, .heavy-black-feathered-north-east-arrow-both::before {content:var(--heavy-black-feathered-north-east-arrow)}
+.heavy-black-feathered-north-east-arrow-list { list-style: var(--heavy-black-feathered-north-east-arrow)}
+
+
+
+.heavy-black-feathered-rightwards-arrow::before, .heavy-black-feathered-rightwards-arrow-before::before{ content:var(--heavy-black-feathered-rightwards-arrow)}
+.heavy-black-feathered-rightwards-arrow-after::after{content:var(--heavy-black-feathered-rightwards-arrow)}
+.heavy-black-feathered-rightwards-arrow-both::after, .heavy-black-feathered-rightwards-arrow-both::before {content:var(--heavy-black-feathered-rightwards-arrow)}
+.heavy-black-feathered-rightwards-arrow-list { list-style: var(--heavy-black-feathered-rightwards-arrow)}
+
+
+
+.heavy-black-feathered-south-east-arrow::before, .heavy-black-feathered-south-east-arrow-before::before{ content:var(--heavy-black-feathered-south-east-arrow)}
+.heavy-black-feathered-south-east-arrow-after::after{content:var(--heavy-black-feathered-south-east-arrow)}
+.heavy-black-feathered-south-east-arrow-both::after, .heavy-black-feathered-south-east-arrow-both::before {content:var(--heavy-black-feathered-south-east-arrow)}
+.heavy-black-feathered-south-east-arrow-list { list-style: var(--heavy-black-feathered-south-east-arrow)}
+
+
+
+.heavy-check-mark::before, .heavy-check-mark-before::before{ content:var(--heavy-check-mark)}
+.heavy-check-mark-after::after{content:var(--heavy-check-mark)}
+.heavy-check-mark-both::after, .heavy-check-mark-both::before {content:var(--heavy-check-mark)}
+.heavy-check-mark-list { list-style: var(--heavy-check-mark)}
+
+
+
+.heavy-chevron-snowflake::before, .heavy-chevron-snowflake-before::before{ content:var(--heavy-chevron-snowflake)}
+.heavy-chevron-snowflake-after::after{content:var(--heavy-chevron-snowflake)}
+.heavy-chevron-snowflake-both::after, .heavy-chevron-snowflake-both::before {content:var(--heavy-chevron-snowflake)}
+.heavy-chevron-snowflake-list { list-style: var(--heavy-chevron-snowflake)}
+
+
+
+.heavy-concave-pointed-black-rightwards-arrow::before, .heavy-concave-pointed-black-rightwards-arrow-before::before{ content:var(--heavy-concave-pointed-black-rightwards-arrow)}
+.heavy-concave-pointed-black-rightwards-arrow-after::after{content:var(--heavy-concave-pointed-black-rightwards-arrow)}
+.heavy-concave-pointed-black-rightwards-arrow-both::after, .heavy-concave-pointed-black-rightwards-arrow-both::before {content:var(--heavy-concave-pointed-black-rightwards-arrow)}
+.heavy-concave-pointed-black-rightwards-arrow-list { list-style: var(--heavy-concave-pointed-black-rightwards-arrow)}
+
+
+
+.heavy-dashed-triangle-headed-rightwards-arrow::before, .heavy-dashed-triangle-headed-rightwards-arrow-before::before{ content:var(--heavy-dashed-triangle-headed-rightwards-arrow)}
+.heavy-dashed-triangle-headed-rightwards-arrow-after::after{content:var(--heavy-dashed-triangle-headed-rightwards-arrow)}
+.heavy-dashed-triangle-headed-rightwards-arrow-both::after, .heavy-dashed-triangle-headed-rightwards-arrow-both::before {content:var(--heavy-dashed-triangle-headed-rightwards-arrow)}
+.heavy-dashed-triangle-headed-rightwards-arrow-list { list-style: var(--heavy-dashed-triangle-headed-rightwards-arrow)}
+
+
+
+.heavy-division-sign::before, .heavy-division-sign-before::before{ content:var(--heavy-division-sign)}
+.heavy-division-sign-after::after{content:var(--heavy-division-sign)}
+.heavy-division-sign-both::after, .heavy-division-sign-both::before {content:var(--heavy-division-sign)}
+.heavy-division-sign-list { list-style: var(--heavy-division-sign)}
+
+
+
+.heavy-double-comma-quotation-mark-ornament::before, .heavy-double-comma-quotation-mark-ornament-before::before{ content:var(--heavy-double-comma-quotation-mark-ornament)}
+.heavy-double-comma-quotation-mark-ornament-after::after{content:var(--heavy-double-comma-quotation-mark-ornament)}
+.heavy-double-comma-quotation-mark-ornament-both::after, .heavy-double-comma-quotation-mark-ornament-both::before {content:var(--heavy-double-comma-quotation-mark-ornament)}
+.heavy-double-comma-quotation-mark-ornament-list { list-style: var(--heavy-double-comma-quotation-mark-ornament)}
+
+
+
+.heavy-double-turned-comma-quotation-mark-ornament::before, .heavy-double-turned-comma-quotation-mark-ornament-before::before{ content:var(--heavy-double-turned-comma-quotation-mark-ornament)}
+.heavy-double-turned-comma-quotation-mark-ornament-after::after{content:var(--heavy-double-turned-comma-quotation-mark-ornament)}
+.heavy-double-turned-comma-quotation-mark-ornament-both::after, .heavy-double-turned-comma-quotation-mark-ornament-both::before {content:var(--heavy-double-turned-comma-quotation-mark-ornament)}
+.heavy-double-turned-comma-quotation-mark-ornament-list { list-style: var(--heavy-double-turned-comma-quotation-mark-ornament)}
+
+
+
+.heavy-eight-pointed-rectilinear-black-star::before, .heavy-eight-pointed-rectilinear-black-star-before::before{ content:var(--heavy-eight-pointed-rectilinear-black-star)}
+.heavy-eight-pointed-rectilinear-black-star-after::after{content:var(--heavy-eight-pointed-rectilinear-black-star)}
+.heavy-eight-pointed-rectilinear-black-star-both::after, .heavy-eight-pointed-rectilinear-black-star-both::before {content:var(--heavy-eight-pointed-rectilinear-black-star)}
+.heavy-eight-pointed-rectilinear-black-star-list { list-style: var(--heavy-eight-pointed-rectilinear-black-star)}
+
+
+
+.heavy-eight-teardrop-spoked-propeller-asterisk::before, .heavy-eight-teardrop-spoked-propeller-asterisk-before::before{ content:var(--heavy-eight-teardrop-spoked-propeller-asterisk)}
+.heavy-eight-teardrop-spoked-propeller-asterisk-after::after{content:var(--heavy-eight-teardrop-spoked-propeller-asterisk)}
+.heavy-eight-teardrop-spoked-propeller-asterisk-both::after, .heavy-eight-teardrop-spoked-propeller-asterisk-both::before {content:var(--heavy-eight-teardrop-spoked-propeller-asterisk)}
+.heavy-eight-teardrop-spoked-propeller-asterisk-list { list-style: var(--heavy-eight-teardrop-spoked-propeller-asterisk)}
+
+
+
+.heavy-exclamation-mark-ornament::before, .heavy-exclamation-mark-ornament-before::before{ content:var(--heavy-exclamation-mark-ornament)}
+.heavy-exclamation-mark-ornament-after::after{content:var(--heavy-exclamation-mark-ornament)}
+.heavy-exclamation-mark-ornament-both::after, .heavy-exclamation-mark-ornament-both::before {content:var(--heavy-exclamation-mark-ornament)}
+.heavy-exclamation-mark-ornament-list { list-style: var(--heavy-exclamation-mark-ornament)}
+
+
+
+.heavy-exclamation-mark-symbol::before, .heavy-exclamation-mark-symbol-before::before{ content:var(--heavy-exclamation-mark-symbol)}
+.heavy-exclamation-mark-symbol-after::after{content:var(--heavy-exclamation-mark-symbol)}
+.heavy-exclamation-mark-symbol-both::after, .heavy-exclamation-mark-symbol-both::before {content:var(--heavy-exclamation-mark-symbol)}
+.heavy-exclamation-mark-symbol-list { list-style: var(--heavy-exclamation-mark-symbol)}
+
+
+
+.heavy-four-balloon-spoked-asterisk::before, .heavy-four-balloon-spoked-asterisk-before::before{ content:var(--heavy-four-balloon-spoked-asterisk)}
+.heavy-four-balloon-spoked-asterisk-after::after{content:var(--heavy-four-balloon-spoked-asterisk)}
+.heavy-four-balloon-spoked-asterisk-both::after, .heavy-four-balloon-spoked-asterisk-both::before {content:var(--heavy-four-balloon-spoked-asterisk)}
+.heavy-four-balloon-spoked-asterisk-list { list-style: var(--heavy-four-balloon-spoked-asterisk)}
+
+
+
+.heavy-greek-cross::before, .heavy-greek-cross-before::before{ content:var(--heavy-greek-cross)}
+.heavy-greek-cross-after::after{content:var(--heavy-greek-cross)}
+.heavy-greek-cross-both::after, .heavy-greek-cross-both::before {content:var(--heavy-greek-cross)}
+.heavy-greek-cross-list { list-style: var(--heavy-greek-cross)}
+
+
+
+.heavy-heart-exclamation-mark-ornament::before, .heavy-heart-exclamation-mark-ornament-before::before{ content:var(--heavy-heart-exclamation-mark-ornament)}
+.heavy-heart-exclamation-mark-ornament-after::after{content:var(--heavy-heart-exclamation-mark-ornament)}
+.heavy-heart-exclamation-mark-ornament-both::after, .heavy-heart-exclamation-mark-ornament-both::before {content:var(--heavy-heart-exclamation-mark-ornament)}
+.heavy-heart-exclamation-mark-ornament-list { list-style: var(--heavy-heart-exclamation-mark-ornament)}
+
+
+
+.heavy-left-pointing-angle-bracket-ornament::before, .heavy-left-pointing-angle-bracket-ornament-before::before{ content:var(--heavy-left-pointing-angle-bracket-ornament)}
+.heavy-left-pointing-angle-bracket-ornament-after::after{content:var(--heavy-left-pointing-angle-bracket-ornament)}
+.heavy-left-pointing-angle-bracket-ornament-both::after, .heavy-left-pointing-angle-bracket-ornament-both::before {content:var(--heavy-left-pointing-angle-bracket-ornament)}
+.heavy-left-pointing-angle-bracket-ornament-list { list-style: var(--heavy-left-pointing-angle-bracket-ornament)}
+
+
+
+.heavy-left-pointing-angle-quotation-mark-ornament::before, .heavy-left-pointing-angle-quotation-mark-ornament-before::before{ content:var(--heavy-left-pointing-angle-quotation-mark-ornament)}
+.heavy-left-pointing-angle-quotation-mark-ornament-after::after{content:var(--heavy-left-pointing-angle-quotation-mark-ornament)}
+.heavy-left-pointing-angle-quotation-mark-ornament-both::after, .heavy-left-pointing-angle-quotation-mark-ornament-both::before {content:var(--heavy-left-pointing-angle-quotation-mark-ornament)}
+.heavy-left-pointing-angle-quotation-mark-ornament-list { list-style: var(--heavy-left-pointing-angle-quotation-mark-ornament)}
+
+
+
+.heavy-low-double-comma-quotation-mark-ornament::before, .heavy-low-double-comma-quotation-mark-ornament-before::before{ content:var(--heavy-low-double-comma-quotation-mark-ornament)}
+.heavy-low-double-comma-quotation-mark-ornament-after::after{content:var(--heavy-low-double-comma-quotation-mark-ornament)}
+.heavy-low-double-comma-quotation-mark-ornament-both::after, .heavy-low-double-comma-quotation-mark-ornament-both::before {content:var(--heavy-low-double-comma-quotation-mark-ornament)}
+.heavy-low-double-comma-quotation-mark-ornament-list { list-style: var(--heavy-low-double-comma-quotation-mark-ornament)}
+
+
+
+.heavy-low-single-comma-quotation-mark-ornament::before, .heavy-low-single-comma-quotation-mark-ornament-before::before{ content:var(--heavy-low-single-comma-quotation-mark-ornament)}
+.heavy-low-single-comma-quotation-mark-ornament-after::after{content:var(--heavy-low-single-comma-quotation-mark-ornament)}
+.heavy-low-single-comma-quotation-mark-ornament-both::after, .heavy-low-single-comma-quotation-mark-ornament-both::before {content:var(--heavy-low-single-comma-quotation-mark-ornament)}
+.heavy-low-single-comma-quotation-mark-ornament-list { list-style: var(--heavy-low-single-comma-quotation-mark-ornament)}
+
+
+
+.heavy-lower-right-shadowed-white-rightwards-arrow::before, .heavy-lower-right-shadowed-white-rightwards-arrow-before::before{ content:var(--heavy-lower-right-shadowed-white-rightwards-arrow)}
+.heavy-lower-right-shadowed-white-rightwards-arrow-after::after{content:var(--heavy-lower-right-shadowed-white-rightwards-arrow)}
+.heavy-lower-right-shadowed-white-rightwards-arrow-both::after, .heavy-lower-right-shadowed-white-rightwards-arrow-both::before {content:var(--heavy-lower-right-shadowed-white-rightwards-arrow)}
+.heavy-lower-right-shadowed-white-rightwards-arrow-list { list-style: var(--heavy-lower-right-shadowed-white-rightwards-arrow)}
+
+
+
+.heavy-minus-sign::before, .heavy-minus-sign-before::before{ content:var(--heavy-minus-sign)}
+.heavy-minus-sign-after::after{content:var(--heavy-minus-sign)}
+.heavy-minus-sign-both::after, .heavy-minus-sign-both::before {content:var(--heavy-minus-sign)}
+.heavy-minus-sign-list { list-style: var(--heavy-minus-sign)}
+
+
+
+.heavy-multiplication-x::before, .heavy-multiplication-x-before::before{ content:var(--heavy-multiplication-x)}
+.heavy-multiplication-x-after::after{content:var(--heavy-multiplication-x)}
+.heavy-multiplication-x-both::after, .heavy-multiplication-x-both::before {content:var(--heavy-multiplication-x)}
+.heavy-multiplication-x-list { list-style: var(--heavy-multiplication-x)}
+
+
+
+.heavy-north-east-arrow::before, .heavy-north-east-arrow-before::before{ content:var(--heavy-north-east-arrow)}
+.heavy-north-east-arrow-after::after{content:var(--heavy-north-east-arrow)}
+.heavy-north-east-arrow-both::after, .heavy-north-east-arrow-both::before {content:var(--heavy-north-east-arrow)}
+.heavy-north-east-arrow-list { list-style: var(--heavy-north-east-arrow)}
+
+
+
+.heavy-open-centre-cross::before, .heavy-open-centre-cross-before::before{ content:var(--heavy-open-centre-cross)}
+.heavy-open-centre-cross-after::after{content:var(--heavy-open-centre-cross)}
+.heavy-open-centre-cross-both::after, .heavy-open-centre-cross-both::before {content:var(--heavy-open-centre-cross)}
+.heavy-open-centre-cross-list { list-style: var(--heavy-open-centre-cross)}
+
+
+
+.heavy-outlined-black-star::before, .heavy-outlined-black-star-before::before{ content:var(--heavy-outlined-black-star)}
+.heavy-outlined-black-star-after::after{content:var(--heavy-outlined-black-star)}
+.heavy-outlined-black-star-both::after, .heavy-outlined-black-star-both::before {content:var(--heavy-outlined-black-star)}
+.heavy-outlined-black-star-list { list-style: var(--heavy-outlined-black-star)}
+
+
+
+.heavy-plus-sign::before, .heavy-plus-sign-before::before{ content:var(--heavy-plus-sign)}
+.heavy-plus-sign-after::after{content:var(--heavy-plus-sign)}
+.heavy-plus-sign-both::after, .heavy-plus-sign-both::before {content:var(--heavy-plus-sign)}
+.heavy-plus-sign-list { list-style: var(--heavy-plus-sign)}
+
+
+
+.heavy-right-pointing-angle-bracket-ornament::before, .heavy-right-pointing-angle-bracket-ornament-before::before{ content:var(--heavy-right-pointing-angle-bracket-ornament)}
+.heavy-right-pointing-angle-bracket-ornament-after::after{content:var(--heavy-right-pointing-angle-bracket-ornament)}
+.heavy-right-pointing-angle-bracket-ornament-both::after, .heavy-right-pointing-angle-bracket-ornament-both::before {content:var(--heavy-right-pointing-angle-bracket-ornament)}
+.heavy-right-pointing-angle-bracket-ornament-list { list-style: var(--heavy-right-pointing-angle-bracket-ornament)}
+
+
+
+.heavy-right-pointing-angle-quotation-mark-ornament::before, .heavy-right-pointing-angle-quotation-mark-ornament-before::before{ content:var(--heavy-right-pointing-angle-quotation-mark-ornament)}
+.heavy-right-pointing-angle-quotation-mark-ornament-after::after{content:var(--heavy-right-pointing-angle-quotation-mark-ornament)}
+.heavy-right-pointing-angle-quotation-mark-ornament-both::after, .heavy-right-pointing-angle-quotation-mark-ornament-both::before {content:var(--heavy-right-pointing-angle-quotation-mark-ornament)}
+.heavy-right-pointing-angle-quotation-mark-ornament-list { list-style: var(--heavy-right-pointing-angle-quotation-mark-ornament)}
+
+
+
+.heavy-rightwards-arrow::before, .heavy-rightwards-arrow-before::before{ content:var(--heavy-rightwards-arrow)}
+.heavy-rightwards-arrow-after::after{content:var(--heavy-rightwards-arrow)}
+.heavy-rightwards-arrow-both::after, .heavy-rightwards-arrow-both::before {content:var(--heavy-rightwards-arrow)}
+.heavy-rightwards-arrow-list { list-style: var(--heavy-rightwards-arrow)}
+
+
+
+.heavy-round-tipped-rightwards-arrow::before, .heavy-round-tipped-rightwards-arrow-before::before{ content:var(--heavy-round-tipped-rightwards-arrow)}
+.heavy-round-tipped-rightwards-arrow-after::after{content:var(--heavy-round-tipped-rightwards-arrow)}
+.heavy-round-tipped-rightwards-arrow-both::after, .heavy-round-tipped-rightwards-arrow-both::before {content:var(--heavy-round-tipped-rightwards-arrow)}
+.heavy-round-tipped-rightwards-arrow-list { list-style: var(--heavy-round-tipped-rightwards-arrow)}
+
+
+
+.heavy-single-comma-quotation-mark-ornament::before, .heavy-single-comma-quotation-mark-ornament-before::before{ content:var(--heavy-single-comma-quotation-mark-ornament)}
+.heavy-single-comma-quotation-mark-ornament-after::after{content:var(--heavy-single-comma-quotation-mark-ornament)}
+.heavy-single-comma-quotation-mark-ornament-both::after, .heavy-single-comma-quotation-mark-ornament-both::before {content:var(--heavy-single-comma-quotation-mark-ornament)}
+.heavy-single-comma-quotation-mark-ornament-list { list-style: var(--heavy-single-comma-quotation-mark-ornament)}
+
+
+
+.heavy-single-turned-comma-quotation-mark-ornament::before, .heavy-single-turned-comma-quotation-mark-ornament-before::before{ content:var(--heavy-single-turned-comma-quotation-mark-ornament)}
+.heavy-single-turned-comma-quotation-mark-ornament-after::after{content:var(--heavy-single-turned-comma-quotation-mark-ornament)}
+.heavy-single-turned-comma-quotation-mark-ornament-both::after, .heavy-single-turned-comma-quotation-mark-ornament-both::before {content:var(--heavy-single-turned-comma-quotation-mark-ornament)}
+.heavy-single-turned-comma-quotation-mark-ornament-list { list-style: var(--heavy-single-turned-comma-quotation-mark-ornament)}
+
+
+
+.heavy-south-east-arrow::before, .heavy-south-east-arrow-before::before{ content:var(--heavy-south-east-arrow)}
+.heavy-south-east-arrow-after::after{content:var(--heavy-south-east-arrow)}
+.heavy-south-east-arrow-both::after, .heavy-south-east-arrow-both::before {content:var(--heavy-south-east-arrow)}
+.heavy-south-east-arrow-list { list-style: var(--heavy-south-east-arrow)}
+
+
+
+.heavy-sparkle::before, .heavy-sparkle-before::before{ content:var(--heavy-sparkle)}
+.heavy-sparkle-after::after{content:var(--heavy-sparkle)}
+.heavy-sparkle-both::after, .heavy-sparkle-both::before {content:var(--heavy-sparkle)}
+.heavy-sparkle-list { list-style: var(--heavy-sparkle)}
+
+
+
+.heavy-teardrop-shanked-rightwards-arrow::before, .heavy-teardrop-shanked-rightwards-arrow-before::before{ content:var(--heavy-teardrop-shanked-rightwards-arrow)}
+.heavy-teardrop-shanked-rightwards-arrow-after::after{content:var(--heavy-teardrop-shanked-rightwards-arrow)}
+.heavy-teardrop-shanked-rightwards-arrow-both::after, .heavy-teardrop-shanked-rightwards-arrow-both::before {content:var(--heavy-teardrop-shanked-rightwards-arrow)}
+.heavy-teardrop-shanked-rightwards-arrow-list { list-style: var(--heavy-teardrop-shanked-rightwards-arrow)}
+
+
+
+.heavy-teardrop-spoked-asterisk::before, .heavy-teardrop-spoked-asterisk-before::before{ content:var(--heavy-teardrop-spoked-asterisk)}
+.heavy-teardrop-spoked-asterisk-after::after{content:var(--heavy-teardrop-spoked-asterisk)}
+.heavy-teardrop-spoked-asterisk-both::after, .heavy-teardrop-spoked-asterisk-both::before {content:var(--heavy-teardrop-spoked-asterisk)}
+.heavy-teardrop-spoked-asterisk-list { list-style: var(--heavy-teardrop-spoked-asterisk)}
+
+
+
+.heavy-teardrop-spoked-pinwheel-asterisk::before, .heavy-teardrop-spoked-pinwheel-asterisk-before::before{ content:var(--heavy-teardrop-spoked-pinwheel-asterisk)}
+.heavy-teardrop-spoked-pinwheel-asterisk-after::after{content:var(--heavy-teardrop-spoked-pinwheel-asterisk)}
+.heavy-teardrop-spoked-pinwheel-asterisk-both::after, .heavy-teardrop-spoked-pinwheel-asterisk-both::before {content:var(--heavy-teardrop-spoked-pinwheel-asterisk)}
+.heavy-teardrop-spoked-pinwheel-asterisk-list { list-style: var(--heavy-teardrop-spoked-pinwheel-asterisk)}
+
+
+
+.heavy-triangle-headed-rightwards-arrow::before, .heavy-triangle-headed-rightwards-arrow-before::before{ content:var(--heavy-triangle-headed-rightwards-arrow)}
+.heavy-triangle-headed-rightwards-arrow-after::after{content:var(--heavy-triangle-headed-rightwards-arrow)}
+.heavy-triangle-headed-rightwards-arrow-both::after, .heavy-triangle-headed-rightwards-arrow-both::before {content:var(--heavy-triangle-headed-rightwards-arrow)}
+.heavy-triangle-headed-rightwards-arrow-list { list-style: var(--heavy-triangle-headed-rightwards-arrow)}
+
+
+
+.heavy-upper-right-shadowed-white-rightwards-arrow::before, .heavy-upper-right-shadowed-white-rightwards-arrow-before::before{ content:var(--heavy-upper-right-shadowed-white-rightwards-arrow)}
+.heavy-upper-right-shadowed-white-rightwards-arrow-after::after{content:var(--heavy-upper-right-shadowed-white-rightwards-arrow)}
+.heavy-upper-right-shadowed-white-rightwards-arrow-both::after, .heavy-upper-right-shadowed-white-rightwards-arrow-both::before {content:var(--heavy-upper-right-shadowed-white-rightwards-arrow)}
+.heavy-upper-right-shadowed-white-rightwards-arrow-list { list-style: var(--heavy-upper-right-shadowed-white-rightwards-arrow)}
+
+
+
+.heavy-vertical-bar::before, .heavy-vertical-bar-before::before{ content:var(--heavy-vertical-bar)}
+.heavy-vertical-bar-after::after{content:var(--heavy-vertical-bar)}
+.heavy-vertical-bar-both::after, .heavy-vertical-bar-both::before {content:var(--heavy-vertical-bar)}
+.heavy-vertical-bar-list { list-style: var(--heavy-vertical-bar)}
+
+
+
+.heavy-wedge-tailed-rightwards-arrow::before, .heavy-wedge-tailed-rightwards-arrow-before::before{ content:var(--heavy-wedge-tailed-rightwards-arrow)}
+.heavy-wedge-tailed-rightwards-arrow-after::after{content:var(--heavy-wedge-tailed-rightwards-arrow)}
+.heavy-wedge-tailed-rightwards-arrow-both::after, .heavy-wedge-tailed-rightwards-arrow-both::before {content:var(--heavy-wedge-tailed-rightwards-arrow)}
+.heavy-wedge-tailed-rightwards-arrow-list { list-style: var(--heavy-wedge-tailed-rightwards-arrow)}
+
+
+
+.heavy-wide-headed-rightwards-arrow::before, .heavy-wide-headed-rightwards-arrow-before::before{ content:var(--heavy-wide-headed-rightwards-arrow)}
+.heavy-wide-headed-rightwards-arrow-after::after{content:var(--heavy-wide-headed-rightwards-arrow)}
+.heavy-wide-headed-rightwards-arrow-both::after, .heavy-wide-headed-rightwards-arrow-both::before {content:var(--heavy-wide-headed-rightwards-arrow)}
+.heavy-wide-headed-rightwards-arrow-list { list-style: var(--heavy-wide-headed-rightwards-arrow)}
+
+
+
+.latin-cross::before, .latin-cross-before::before{ content:var(--latin-cross)}
+.latin-cross-after::after{content:var(--latin-cross)}
+.latin-cross-both::after, .latin-cross-both::before {content:var(--latin-cross)}
+.latin-cross-list { list-style: var(--latin-cross)}
+
+
+
+.left-shaded-white-rightwards-arrow::before, .left-shaded-white-rightwards-arrow-before::before{ content:var(--left-shaded-white-rightwards-arrow)}
+.left-shaded-white-rightwards-arrow-after::after{content:var(--left-shaded-white-rightwards-arrow)}
+.left-shaded-white-rightwards-arrow-both::after, .left-shaded-white-rightwards-arrow-both::before {content:var(--left-shaded-white-rightwards-arrow)}
+.left-shaded-white-rightwards-arrow-list { list-style: var(--left-shaded-white-rightwards-arrow)}
+
+
+
+.light-left-tortoise-shell-bracket-ornament::before, .light-left-tortoise-shell-bracket-ornament-before::before{ content:var(--light-left-tortoise-shell-bracket-ornament)}
+.light-left-tortoise-shell-bracket-ornament-after::after{content:var(--light-left-tortoise-shell-bracket-ornament)}
+.light-left-tortoise-shell-bracket-ornament-both::after, .light-left-tortoise-shell-bracket-ornament-both::before {content:var(--light-left-tortoise-shell-bracket-ornament)}
+.light-left-tortoise-shell-bracket-ornament-list { list-style: var(--light-left-tortoise-shell-bracket-ornament)}
+
+
+
+.light-right-tortoise-shell-bracket-ornament::before, .light-right-tortoise-shell-bracket-ornament-before::before{ content:var(--light-right-tortoise-shell-bracket-ornament)}
+.light-right-tortoise-shell-bracket-ornament-after::after{content:var(--light-right-tortoise-shell-bracket-ornament)}
+.light-right-tortoise-shell-bracket-ornament-both::after, .light-right-tortoise-shell-bracket-ornament-both::before {content:var(--light-right-tortoise-shell-bracket-ornament)}
+.light-right-tortoise-shell-bracket-ornament-list { list-style: var(--light-right-tortoise-shell-bracket-ornament)}
+
+
+
+.light-vertical-bar::before, .light-vertical-bar-before::before{ content:var(--light-vertical-bar)}
+.light-vertical-bar-after::after{content:var(--light-vertical-bar)}
+.light-vertical-bar-both::after, .light-vertical-bar-both::before {content:var(--light-vertical-bar)}
+.light-vertical-bar-list { list-style: var(--light-vertical-bar)}
+
+
+
+.lower-blade-scissors::before, .lower-blade-scissors-before::before{ content:var(--lower-blade-scissors)}
+.lower-blade-scissors-after::after{content:var(--lower-blade-scissors)}
+.lower-blade-scissors-both::after, .lower-blade-scissors-both::before {content:var(--lower-blade-scissors)}
+.lower-blade-scissors-list { list-style: var(--lower-blade-scissors)}
+
+
+
+.lower-right-drop-shadowed-white-square::before, .lower-right-drop-shadowed-white-square-before::before{ content:var(--lower-right-drop-shadowed-white-square)}
+.lower-right-drop-shadowed-white-square-after::after{content:var(--lower-right-drop-shadowed-white-square)}
+.lower-right-drop-shadowed-white-square-both::after, .lower-right-drop-shadowed-white-square-both::before {content:var(--lower-right-drop-shadowed-white-square)}
+.lower-right-drop-shadowed-white-square-list { list-style: var(--lower-right-drop-shadowed-white-square)}
+
+
+
+.lower-right-pencil::before, .lower-right-pencil-before::before{ content:var(--lower-right-pencil)}
+.lower-right-pencil-after::after{content:var(--lower-right-pencil)}
+.lower-right-pencil-both::after, .lower-right-pencil-both::before {content:var(--lower-right-pencil)}
+.lower-right-pencil-list { list-style: var(--lower-right-pencil)}
+
+
+
+.lower-right-shadowed-white-square::before, .lower-right-shadowed-white-square-before::before{ content:var(--lower-right-shadowed-white-square)}
+.lower-right-shadowed-white-square-after::after{content:var(--lower-right-shadowed-white-square)}
+.lower-right-shadowed-white-square-both::after, .lower-right-shadowed-white-square-both::before {content:var(--lower-right-shadowed-white-square)}
+.lower-right-shadowed-white-square-list { list-style: var(--lower-right-shadowed-white-square)}
+
+
+
+.maltese-cross::before, .maltese-cross-before::before{ content:var(--maltese-cross)}
+.maltese-cross-after::after{content:var(--maltese-cross)}
+.maltese-cross-both::after, .maltese-cross-both::before {content:var(--maltese-cross)}
+.maltese-cross-list { list-style: var(--maltese-cross)}
+
+
+
+.medium-flattened-left-parenthesis-ornament::before, .medium-flattened-left-parenthesis-ornament-before::before{ content:var(--medium-flattened-left-parenthesis-ornament)}
+.medium-flattened-left-parenthesis-ornament-after::after{content:var(--medium-flattened-left-parenthesis-ornament)}
+.medium-flattened-left-parenthesis-ornament-both::after, .medium-flattened-left-parenthesis-ornament-both::before {content:var(--medium-flattened-left-parenthesis-ornament)}
+.medium-flattened-left-parenthesis-ornament-list { list-style: var(--medium-flattened-left-parenthesis-ornament)}
+
+
+
+.medium-flattened-right-parenthesis-ornament::before, .medium-flattened-right-parenthesis-ornament-before::before{ content:var(--medium-flattened-right-parenthesis-ornament)}
+.medium-flattened-right-parenthesis-ornament-after::after{content:var(--medium-flattened-right-parenthesis-ornament)}
+.medium-flattened-right-parenthesis-ornament-both::after, .medium-flattened-right-parenthesis-ornament-both::before {content:var(--medium-flattened-right-parenthesis-ornament)}
+.medium-flattened-right-parenthesis-ornament-list { list-style: var(--medium-flattened-right-parenthesis-ornament)}
+
+
+
+.medium-left-curly-bracket-ornament::before, .medium-left-curly-bracket-ornament-before::before{ content:var(--medium-left-curly-bracket-ornament)}
+.medium-left-curly-bracket-ornament-after::after{content:var(--medium-left-curly-bracket-ornament)}
+.medium-left-curly-bracket-ornament-both::after, .medium-left-curly-bracket-ornament-both::before {content:var(--medium-left-curly-bracket-ornament)}
+.medium-left-curly-bracket-ornament-list { list-style: var(--medium-left-curly-bracket-ornament)}
+
+
+
+.medium-left-parenthesis-ornament::before, .medium-left-parenthesis-ornament-before::before{ content:var(--medium-left-parenthesis-ornament)}
+.medium-left-parenthesis-ornament-after::after{content:var(--medium-left-parenthesis-ornament)}
+.medium-left-parenthesis-ornament-both::after, .medium-left-parenthesis-ornament-both::before {content:var(--medium-left-parenthesis-ornament)}
+.medium-left-parenthesis-ornament-list { list-style: var(--medium-left-parenthesis-ornament)}
+
+
+
+.medium-left-pointing-angle-bracket-ornament::before, .medium-left-pointing-angle-bracket-ornament-before::before{ content:var(--medium-left-pointing-angle-bracket-ornament)}
+.medium-left-pointing-angle-bracket-ornament-after::after{content:var(--medium-left-pointing-angle-bracket-ornament)}
+.medium-left-pointing-angle-bracket-ornament-both::after, .medium-left-pointing-angle-bracket-ornament-both::before {content:var(--medium-left-pointing-angle-bracket-ornament)}
+.medium-left-pointing-angle-bracket-ornament-list { list-style: var(--medium-left-pointing-angle-bracket-ornament)}
+
+
+
+.medium-right-curly-bracket-ornament::before, .medium-right-curly-bracket-ornament-before::before{ content:var(--medium-right-curly-bracket-ornament)}
+.medium-right-curly-bracket-ornament-after::after{content:var(--medium-right-curly-bracket-ornament)}
+.medium-right-curly-bracket-ornament-both::after, .medium-right-curly-bracket-ornament-both::before {content:var(--medium-right-curly-bracket-ornament)}
+.medium-right-curly-bracket-ornament-list { list-style: var(--medium-right-curly-bracket-ornament)}
+
+
+
+.medium-right-parenthesis-ornament::before, .medium-right-parenthesis-ornament-before::before{ content:var(--medium-right-parenthesis-ornament)}
+.medium-right-parenthesis-ornament-after::after{content:var(--medium-right-parenthesis-ornament)}
+.medium-right-parenthesis-ornament-both::after, .medium-right-parenthesis-ornament-both::before {content:var(--medium-right-parenthesis-ornament)}
+.medium-right-parenthesis-ornament-list { list-style: var(--medium-right-parenthesis-ornament)}
+
+
+
+.medium-right-pointing-angle-bracket-ornament::before, .medium-right-pointing-angle-bracket-ornament-before::before{ content:var(--medium-right-pointing-angle-bracket-ornament)}
+.medium-right-pointing-angle-bracket-ornament-after::after{content:var(--medium-right-pointing-angle-bracket-ornament)}
+.medium-right-pointing-angle-bracket-ornament-both::after, .medium-right-pointing-angle-bracket-ornament-both::before {content:var(--medium-right-pointing-angle-bracket-ornament)}
+.medium-right-pointing-angle-bracket-ornament-list { list-style: var(--medium-right-pointing-angle-bracket-ornament)}
+
+
+
+.medium-vertical-bar::before, .medium-vertical-bar-before::before{ content:var(--medium-vertical-bar)}
+.medium-vertical-bar-after::after{content:var(--medium-vertical-bar)}
+.medium-vertical-bar-both::after, .medium-vertical-bar-both::before {content:var(--medium-vertical-bar)}
+.medium-vertical-bar-list { list-style: var(--medium-vertical-bar)}
+
+
+
+.multiplication-x::before, .multiplication-x-before::before{ content:var(--multiplication-x)}
+.multiplication-x-after::after{content:var(--multiplication-x)}
+.multiplication-x-both::after, .multiplication-x-both::before {content:var(--multiplication-x)}
+.multiplication-x-list { list-style: var(--multiplication-x)}
+
+
+
+.negative-squared-cross-mark::before, .negative-squared-cross-mark-before::before{ content:var(--negative-squared-cross-mark)}
+.negative-squared-cross-mark-after::after{content:var(--negative-squared-cross-mark)}
+.negative-squared-cross-mark-both::after, .negative-squared-cross-mark-both::before {content:var(--negative-squared-cross-mark)}
+.negative-squared-cross-mark-list { list-style: var(--negative-squared-cross-mark)}
+
+
+
+.notched-lower-right-shadowed-white-rightwards-arrow::before, .notched-lower-right-shadowed-white-rightwards-arrow-before::before{ content:var(--notched-lower-right-shadowed-white-rightwards-arrow)}
+.notched-lower-right-shadowed-white-rightwards-arrow-after::after{content:var(--notched-lower-right-shadowed-white-rightwards-arrow)}
+.notched-lower-right-shadowed-white-rightwards-arrow-both::after, .notched-lower-right-shadowed-white-rightwards-arrow-both::before {content:var(--notched-lower-right-shadowed-white-rightwards-arrow)}
+.notched-lower-right-shadowed-white-rightwards-arrow-list { list-style: var(--notched-lower-right-shadowed-white-rightwards-arrow)}
+
+
+
+.notched-upper-right-shadowed-white-rightwards-arrow::before, .notched-upper-right-shadowed-white-rightwards-arrow-before::before{ content:var(--notched-upper-right-shadowed-white-rightwards-arrow)}
+.notched-upper-right-shadowed-white-rightwards-arrow-after::after{content:var(--notched-upper-right-shadowed-white-rightwards-arrow)}
+.notched-upper-right-shadowed-white-rightwards-arrow-both::after, .notched-upper-right-shadowed-white-rightwards-arrow-both::before {content:var(--notched-upper-right-shadowed-white-rightwards-arrow)}
+.notched-upper-right-shadowed-white-rightwards-arrow-list { list-style: var(--notched-upper-right-shadowed-white-rightwards-arrow)}
+
+
+
+.open-centre-asterisk::before, .open-centre-asterisk-before::before{ content:var(--open-centre-asterisk)}
+.open-centre-asterisk-after::after{content:var(--open-centre-asterisk)}
+.open-centre-asterisk-both::after, .open-centre-asterisk-both::before {content:var(--open-centre-asterisk)}
+.open-centre-asterisk-list { list-style: var(--open-centre-asterisk)}
+
+
+
+.open-centre-black-star::before, .open-centre-black-star-before::before{ content:var(--open-centre-black-star)}
+.open-centre-black-star-after::after{content:var(--open-centre-black-star)}
+.open-centre-black-star-both::after, .open-centre-black-star-both::before {content:var(--open-centre-black-star)}
+.open-centre-black-star-list { list-style: var(--open-centre-black-star)}
+
+
+
+.open-centre-cross::before, .open-centre-cross-before::before{ content:var(--open-centre-cross)}
+.open-centre-cross-after::after{content:var(--open-centre-cross)}
+.open-centre-cross-both::after, .open-centre-cross-both::before {content:var(--open-centre-cross)}
+.open-centre-cross-list { list-style: var(--open-centre-cross)}
+
+
+
+.open-centre-teardrop-spoked-asterisk::before, .open-centre-teardrop-spoked-asterisk-before::before{ content:var(--open-centre-teardrop-spoked-asterisk)}
+.open-centre-teardrop-spoked-asterisk-after::after{content:var(--open-centre-teardrop-spoked-asterisk)}
+.open-centre-teardrop-spoked-asterisk-both::after, .open-centre-teardrop-spoked-asterisk-both::before {content:var(--open-centre-teardrop-spoked-asterisk)}
+.open-centre-teardrop-spoked-asterisk-list { list-style: var(--open-centre-teardrop-spoked-asterisk)}
+
+
+
+.open-outlined-rightwards-arrow::before, .open-outlined-rightwards-arrow-before::before{ content:var(--open-outlined-rightwards-arrow)}
+.open-outlined-rightwards-arrow-after::after{content:var(--open-outlined-rightwards-arrow)}
+.open-outlined-rightwards-arrow-both::after, .open-outlined-rightwards-arrow-both::before {content:var(--open-outlined-rightwards-arrow)}
+.open-outlined-rightwards-arrow-list { list-style: var(--open-outlined-rightwards-arrow)}
+
+
+
+.outlined-black-star::before, .outlined-black-star-before::before{ content:var(--outlined-black-star)}
+.outlined-black-star-after::after{content:var(--outlined-black-star)}
+.outlined-black-star-both::after, .outlined-black-star-both::before {content:var(--outlined-black-star)}
+.outlined-black-star-list { list-style: var(--outlined-black-star)}
+
+
+
+.outlined-greek-cross::before, .outlined-greek-cross-before::before{ content:var(--outlined-greek-cross)}
+.outlined-greek-cross-after::after{content:var(--outlined-greek-cross)}
+.outlined-greek-cross-both::after, .outlined-greek-cross-both::before {content:var(--outlined-greek-cross)}
+.outlined-greek-cross-list { list-style: var(--outlined-greek-cross)}
+
+
+
+.outlined-latin-cross::before, .outlined-latin-cross-before::before{ content:var(--outlined-latin-cross)}
+.outlined-latin-cross-after::after{content:var(--outlined-latin-cross)}
+.outlined-latin-cross-both::after, .outlined-latin-cross-both::before {content:var(--outlined-latin-cross)}
+.outlined-latin-cross-list { list-style: var(--outlined-latin-cross)}
+
+
+
+.pencil::before, .pencil-before::before{ content:var(--pencil)}
+.pencil-after::after{content:var(--pencil)}
+.pencil-both::after, .pencil-both::before {content:var(--pencil)}
+.pencil-list { list-style: var(--pencil)}
+
+
+
+.pinwheel-star::before, .pinwheel-star-before::before{ content:var(--pinwheel-star)}
+.pinwheel-star-after::after{content:var(--pinwheel-star)}
+.pinwheel-star-both::after, .pinwheel-star-both::before {content:var(--pinwheel-star)}
+.pinwheel-star-list { list-style: var(--pinwheel-star)}
+
+
+
+.raised-fist::before, .raised-fist-before::before{ content:var(--raised-fist)}
+.raised-fist-after::after{content:var(--raised-fist)}
+.raised-fist-both::after, .raised-fist-both::before {content:var(--raised-fist)}
+.raised-fist-list { list-style: var(--raised-fist)}
+
+
+
+.raised-hand::before, .raised-hand-before::before{ content:var(--raised-hand)}
+.raised-hand-after::after{content:var(--raised-hand)}
+.raised-hand-both::after, .raised-hand-both::before {content:var(--raised-hand)}
+.raised-hand-list { list-style: var(--raised-hand)}
+
+
+
+.right-shaded-white-rightwards-arrow::before, .right-shaded-white-rightwards-arrow-before::before{ content:var(--right-shaded-white-rightwards-arrow)}
+.right-shaded-white-rightwards-arrow-after::after{content:var(--right-shaded-white-rightwards-arrow)}
+.right-shaded-white-rightwards-arrow-both::after, .right-shaded-white-rightwards-arrow-both::before {content:var(--right-shaded-white-rightwards-arrow)}
+.right-shaded-white-rightwards-arrow-list { list-style: var(--right-shaded-white-rightwards-arrow)}
+
+
+
+.rotated-floral-heart-bullet::before, .rotated-floral-heart-bullet-before::before{ content:var(--rotated-floral-heart-bullet)}
+.rotated-floral-heart-bullet-after::after{content:var(--rotated-floral-heart-bullet)}
+.rotated-floral-heart-bullet-both::after, .rotated-floral-heart-bullet-both::before {content:var(--rotated-floral-heart-bullet)}
+.rotated-floral-heart-bullet-list { list-style: var(--rotated-floral-heart-bullet)}
+
+
+
+.rotated-heavy-black-heart-bullet::before, .rotated-heavy-black-heart-bullet-before::before{ content:var(--rotated-heavy-black-heart-bullet)}
+.rotated-heavy-black-heart-bullet-after::after{content:var(--rotated-heavy-black-heart-bullet)}
+.rotated-heavy-black-heart-bullet-both::after, .rotated-heavy-black-heart-bullet-both::before {content:var(--rotated-heavy-black-heart-bullet)}
+.rotated-heavy-black-heart-bullet-list { list-style: var(--rotated-heavy-black-heart-bullet)}
+
+
+
+.shadowed-white-circle::before, .shadowed-white-circle-before::before{ content:var(--shadowed-white-circle)}
+.shadowed-white-circle-after::after{content:var(--shadowed-white-circle)}
+.shadowed-white-circle-both::after, .shadowed-white-circle-both::before {content:var(--shadowed-white-circle)}
+.shadowed-white-circle-list { list-style: var(--shadowed-white-circle)}
+
+
+
+.shadowed-white-latin-cross::before, .shadowed-white-latin-cross-before::before{ content:var(--shadowed-white-latin-cross)}
+.shadowed-white-latin-cross-after::after{content:var(--shadowed-white-latin-cross)}
+.shadowed-white-latin-cross-both::after, .shadowed-white-latin-cross-both::before {content:var(--shadowed-white-latin-cross)}
+.shadowed-white-latin-cross-list { list-style: var(--shadowed-white-latin-cross)}
+
+
+
+.shadowed-white-star::before, .shadowed-white-star-before::before{ content:var(--shadowed-white-star)}
+.shadowed-white-star-after::after{content:var(--shadowed-white-star)}
+.shadowed-white-star-both::after, .shadowed-white-star-both::before {content:var(--shadowed-white-star)}
+.shadowed-white-star-list { list-style: var(--shadowed-white-star)}
+
+
+
+.six-petalled-black-and-white-florette::before, .six-petalled-black-and-white-florette-before::before{ content:var(--six-petalled-black-and-white-florette)}
+.six-petalled-black-and-white-florette-after::after{content:var(--six-petalled-black-and-white-florette)}
+.six-petalled-black-and-white-florette-both::after, .six-petalled-black-and-white-florette-both::before {content:var(--six-petalled-black-and-white-florette)}
+.six-petalled-black-and-white-florette-list { list-style: var(--six-petalled-black-and-white-florette)}
+
+
+
+.six-pointed-black-star::before, .six-pointed-black-star-before::before{ content:var(--six-pointed-black-star)}
+.six-pointed-black-star-after::after{content:var(--six-pointed-black-star)}
+.six-pointed-black-star-both::after, .six-pointed-black-star-both::before {content:var(--six-pointed-black-star)}
+.six-pointed-black-star-list { list-style: var(--six-pointed-black-star)}
+
+
+
+.sixteen-pointed-asterisk::before, .sixteen-pointed-asterisk-before::before{ content:var(--sixteen-pointed-asterisk)}
+.sixteen-pointed-asterisk-after::after{content:var(--sixteen-pointed-asterisk)}
+.sixteen-pointed-asterisk-both::after, .sixteen-pointed-asterisk-both::before {content:var(--sixteen-pointed-asterisk)}
+.sixteen-pointed-asterisk-list { list-style: var(--sixteen-pointed-asterisk)}
+
+
+
+.snowflake::before, .snowflake-before::before{ content:var(--snowflake)}
+.snowflake-after::after{content:var(--snowflake)}
+.snowflake-both::after, .snowflake-both::before {content:var(--snowflake)}
+.snowflake-list { list-style: var(--snowflake)}
+
+
+
+.sparkle::before, .sparkle-before::before{ content:var(--sparkle)}
+.sparkle-after::after{content:var(--sparkle)}
+.sparkle-both::after, .sparkle-both::before {content:var(--sparkle)}
+.sparkle-list { list-style: var(--sparkle)}
+
+
+
+.sparkles::before, .sparkles-before::before{ content:var(--sparkles)}
+.sparkles-after::after{content:var(--sparkles)}
+.sparkles-both::after, .sparkles-both::before {content:var(--sparkles)}
+.sparkles-list { list-style: var(--sparkles)}
+
+
+
+.squat-black-rightwards-arrow::before, .squat-black-rightwards-arrow-before::before{ content:var(--squat-black-rightwards-arrow)}
+.squat-black-rightwards-arrow-after::after{content:var(--squat-black-rightwards-arrow)}
+.squat-black-rightwards-arrow-both::after, .squat-black-rightwards-arrow-both::before {content:var(--squat-black-rightwards-arrow)}
+.squat-black-rightwards-arrow-list { list-style: var(--squat-black-rightwards-arrow)}
+
+
+
+.star-of-david::before, .star-of-david-before::before{ content:var(--star-of-david)}
+.star-of-david-after::after{content:var(--star-of-david)}
+.star-of-david-both::after, .star-of-david-both::before {content:var(--star-of-david)}
+.star-of-david-list { list-style: var(--star-of-david)}
+
+
+
+.stress-outlined-white-star::before, .stress-outlined-white-star-before::before{ content:var(--stress-outlined-white-star)}
+.stress-outlined-white-star-after::after{content:var(--stress-outlined-white-star)}
+.stress-outlined-white-star-both::after, .stress-outlined-white-star-both::before {content:var(--stress-outlined-white-star)}
+.stress-outlined-white-star-list { list-style: var(--stress-outlined-white-star)}
+
+
+
+.tape-drive::before, .tape-drive-before::before{ content:var(--tape-drive)}
+.tape-drive-after::after{content:var(--tape-drive)}
+.tape-drive-both::after, .tape-drive-both::before {content:var(--tape-drive)}
+.tape-drive-list { list-style: var(--tape-drive)}
+
+
+
+.teardrop-barbed-rightwards-arrow::before, .teardrop-barbed-rightwards-arrow-before::before{ content:var(--teardrop-barbed-rightwards-arrow)}
+.teardrop-barbed-rightwards-arrow-after::after{content:var(--teardrop-barbed-rightwards-arrow)}
+.teardrop-barbed-rightwards-arrow-both::after, .teardrop-barbed-rightwards-arrow-both::before {content:var(--teardrop-barbed-rightwards-arrow)}
+.teardrop-barbed-rightwards-arrow-list { list-style: var(--teardrop-barbed-rightwards-arrow)}
+
+
+
+.teardrop-spoked-asterisk::before, .teardrop-spoked-asterisk-before::before{ content:var(--teardrop-spoked-asterisk)}
+.teardrop-spoked-asterisk-after::after{content:var(--teardrop-spoked-asterisk)}
+.teardrop-spoked-asterisk-both::after, .teardrop-spoked-asterisk-both::before {content:var(--teardrop-spoked-asterisk)}
+.teardrop-spoked-asterisk-list { list-style: var(--teardrop-spoked-asterisk)}
+
+
+
+.telephone-location-sign::before, .telephone-location-sign-before::before{ content:var(--telephone-location-sign)}
+.telephone-location-sign-after::after{content:var(--telephone-location-sign)}
+.telephone-location-sign-both::after, .telephone-location-sign-both::before {content:var(--telephone-location-sign)}
+.telephone-location-sign-list { list-style: var(--telephone-location-sign)}
+
+
+
+.three-d-bottom-lighted-rightwards-arrowhead::before, .three-d-bottom-lighted-rightwards-arrowhead-before::before{ content:var(--three-d-bottom-lighted-rightwards-arrowhead)}
+.three-d-bottom-lighted-rightwards-arrowhead-after::after{content:var(--three-d-bottom-lighted-rightwards-arrowhead)}
+.three-d-bottom-lighted-rightwards-arrowhead-both::after, .three-d-bottom-lighted-rightwards-arrowhead-both::before {content:var(--three-d-bottom-lighted-rightwards-arrowhead)}
+.three-d-bottom-lighted-rightwards-arrowhead-list { list-style: var(--three-d-bottom-lighted-rightwards-arrowhead)}
+
+
+
+.three-d-top-lighted-rightwards-arrowhead::before, .three-d-top-lighted-rightwards-arrowhead-before::before{ content:var(--three-d-top-lighted-rightwards-arrowhead)}
+.three-d-top-lighted-rightwards-arrowhead-after::after{content:var(--three-d-top-lighted-rightwards-arrowhead)}
+.three-d-top-lighted-rightwards-arrowhead-both::after, .three-d-top-lighted-rightwards-arrowhead-both::before {content:var(--three-d-top-lighted-rightwards-arrowhead)}
+.three-d-top-lighted-rightwards-arrowhead-list { list-style: var(--three-d-top-lighted-rightwards-arrowhead)}
+
+
+
+.tight-trifoliate-snowflake::before, .tight-trifoliate-snowflake-before::before{ content:var(--tight-trifoliate-snowflake)}
+.tight-trifoliate-snowflake-after::after{content:var(--tight-trifoliate-snowflake)}
+.tight-trifoliate-snowflake-both::after, .tight-trifoliate-snowflake-both::before {content:var(--tight-trifoliate-snowflake)}
+.tight-trifoliate-snowflake-list { list-style: var(--tight-trifoliate-snowflake)}
+
+
+
+.triangle-headed-rightwards-arrow::before, .triangle-headed-rightwards-arrow-before::before{ content:var(--triangle-headed-rightwards-arrow)}
+.triangle-headed-rightwards-arrow-after::after{content:var(--triangle-headed-rightwards-arrow)}
+.triangle-headed-rightwards-arrow-both::after, .triangle-headed-rightwards-arrow-both::before {content:var(--triangle-headed-rightwards-arrow)}
+.triangle-headed-rightwards-arrow-list { list-style: var(--triangle-headed-rightwards-arrow)}
+
+
+
+.twelve-pointed-black-star::before, .twelve-pointed-black-star-before::before{ content:var(--twelve-pointed-black-star)}
+.twelve-pointed-black-star-after::after{content:var(--twelve-pointed-black-star)}
+.twelve-pointed-black-star-both::after, .twelve-pointed-black-star-both::before {content:var(--twelve-pointed-black-star)}
+.twelve-pointed-black-star-list { list-style: var(--twelve-pointed-black-star)}
+
+
+
+.upper-blade-scissors::before, .upper-blade-scissors-before::before{ content:var(--upper-blade-scissors)}
+.upper-blade-scissors-after::after{content:var(--upper-blade-scissors)}
+.upper-blade-scissors-both::after, .upper-blade-scissors-both::before {content:var(--upper-blade-scissors)}
+.upper-blade-scissors-list { list-style: var(--upper-blade-scissors)}
+
+
+
+.upper-right-drop-shadowed-white-square::before, .upper-right-drop-shadowed-white-square-before::before{ content:var(--upper-right-drop-shadowed-white-square)}
+.upper-right-drop-shadowed-white-square-after::after{content:var(--upper-right-drop-shadowed-white-square)}
+.upper-right-drop-shadowed-white-square-both::after, .upper-right-drop-shadowed-white-square-both::before {content:var(--upper-right-drop-shadowed-white-square)}
+.upper-right-drop-shadowed-white-square-list { list-style: var(--upper-right-drop-shadowed-white-square)}
+
+
+
+.upper-right-pencil::before, .upper-right-pencil-before::before{ content:var(--upper-right-pencil)}
+.upper-right-pencil-after::after{content:var(--upper-right-pencil)}
+.upper-right-pencil-both::after, .upper-right-pencil-both::before {content:var(--upper-right-pencil)}
+.upper-right-pencil-list { list-style: var(--upper-right-pencil)}
+
+
+
+.upper-right-shadowed-white-square::before, .upper-right-shadowed-white-square-before::before{ content:var(--upper-right-shadowed-white-square)}
+.upper-right-shadowed-white-square-after::after{content:var(--upper-right-shadowed-white-square)}
+.upper-right-shadowed-white-square-both::after, .upper-right-shadowed-white-square-both::before {content:var(--upper-right-shadowed-white-square)}
+.upper-right-shadowed-white-square-list { list-style: var(--upper-right-shadowed-white-square)}
+
+
+
+.victory-hand::before, .victory-hand-before::before{ content:var(--victory-hand)}
+.victory-hand-after::after{content:var(--victory-hand)}
+.victory-hand-both::after, .victory-hand-both::before {content:var(--victory-hand)}
+.victory-hand-list { list-style: var(--victory-hand)}
+
+
+
+.wedge-tailed-rightwards-arrow::before, .wedge-tailed-rightwards-arrow-before::before{ content:var(--wedge-tailed-rightwards-arrow)}
+.wedge-tailed-rightwards-arrow-after::after{content:var(--wedge-tailed-rightwards-arrow)}
+.wedge-tailed-rightwards-arrow-both::after, .wedge-tailed-rightwards-arrow-both::before {content:var(--wedge-tailed-rightwards-arrow)}
+.wedge-tailed-rightwards-arrow-list { list-style: var(--wedge-tailed-rightwards-arrow)}
+
+
+
+.white-exclamation-mark-ornament::before, .white-exclamation-mark-ornament-before::before{ content:var(--white-exclamation-mark-ornament)}
+.white-exclamation-mark-ornament-after::after{content:var(--white-exclamation-mark-ornament)}
+.white-exclamation-mark-ornament-both::after, .white-exclamation-mark-ornament-both::before {content:var(--white-exclamation-mark-ornament)}
+.white-exclamation-mark-ornament-list { list-style: var(--white-exclamation-mark-ornament)}
+
+
+
+.white-florette::before, .white-florette-before::before{ content:var(--white-florette)}
+.white-florette-after::after{content:var(--white-florette)}
+.white-florette-both::after, .white-florette-both::before {content:var(--white-florette)}
+.white-florette-list { list-style: var(--white-florette)}
+
+
+
+.white-four-pointed-star::before, .white-four-pointed-star-before::before{ content:var(--white-four-pointed-star)}
+.white-four-pointed-star-after::after{content:var(--white-four-pointed-star)}
+.white-four-pointed-star-both::after, .white-four-pointed-star-both::before {content:var(--white-four-pointed-star)}
+.white-four-pointed-star-list { list-style: var(--white-four-pointed-star)}
+
+
+
+.white-heavy-check-mark::before, .white-heavy-check-mark-before::before{ content:var(--white-heavy-check-mark)}
+.white-heavy-check-mark-after::after{content:var(--white-heavy-check-mark)}
+.white-heavy-check-mark-both::after, .white-heavy-check-mark-both::before {content:var(--white-heavy-check-mark)}
+.white-heavy-check-mark-list { list-style: var(--white-heavy-check-mark)}
+
+
+
+.white-nib::before, .white-nib-before::before{ content:var(--white-nib)}
+.white-nib-after::after{content:var(--white-nib)}
+.white-nib-both::after, .white-nib-both::before {content:var(--white-nib)}
+.white-nib-list { list-style: var(--white-nib)}
+
+
+
+.white-question-mark-ornament::before, .white-question-mark-ornament-before::before{ content:var(--white-question-mark-ornament)}
+.white-question-mark-ornament-after::after{content:var(--white-question-mark-ornament)}
+.white-question-mark-ornament-both::after, .white-question-mark-ornament-both::before {content:var(--white-question-mark-ornament)}
+.white-question-mark-ornament-list { list-style: var(--white-question-mark-ornament)}
+
+
+
+.white-scissors::before, .white-scissors-before::before{ content:var(--white-scissors)}
+.white-scissors-after::after{content:var(--white-scissors)}
+.white-scissors-both::after, .white-scissors-both::before {content:var(--white-scissors)}
+.white-scissors-list { list-style: var(--white-scissors)}
+
+
+
+.white-feathered-rightwards-arrow::before, .white-feathered-rightwards-arrow-before::before{ content:var(--white-feathered-rightwards-arrow)}
+.white-feathered-rightwards-arrow-after::after{content:var(--white-feathered-rightwards-arrow)}
+.white-feathered-rightwards-arrow-both::after, .white-feathered-rightwards-arrow-both::before {content:var(--white-feathered-rightwards-arrow)}
+.white-feathered-rightwards-arrow-list { list-style: var(--white-feathered-rightwards-arrow)}
+
+
+
+.writing-hand::before, .writing-hand-before::before{ content:var(--writing-hand)}
+.writing-hand-after::after{content:var(--writing-hand)}
+.writing-hand-both::after, .writing-hand-both::before {content:var(--writing-hand)}
+.writing-hand-list { list-style: var(--writing-hand)}
+}

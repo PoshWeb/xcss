@@ -1,0 +1,30 @@
+:root {
+  --name: JetBrains Darcula;
+  --black: #000000;
+  --red: #fa5355;
+  --green: #126e00;
+  --yellow: #c2c300;
+  --blue: #4581eb;
+  --purple: #fa54ff;
+  --cyan: #33c2c1;
+  --white: #adadad;
+  --brightBlack: #555555;
+  --brightRed: #fb7172;
+  --brightGreen: #67ff4f;
+  --brightYellow: #ffff00;
+  --brightBlue: #6d9df1;
+  --brightPurple: #fb82ff;
+  --brightCyan: #60d3d1;
+  --brightWhite: #eeeeee;
+  --background: #202020;
+  --foreground: #adadad;
+  --cursorColor: #ffffff;
+  --selectionBackground: #1a3272;
+  --luma: 0.12549;
+  --contrast: 0.552941;
+  --paletteName: JetBrains Darcula;
+  --paletteFileName: JetBrains-Darcula;
+  --isBright: 0;
+  --isDark: 1;
+  --by: vitstr  
+}

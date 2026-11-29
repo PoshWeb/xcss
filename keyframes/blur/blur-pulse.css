@@ -1,0 +1,11 @@
+@keyframes blur-pulse {
+  0%,50%,100% {
+    filter: blur(0rem);
+  }
+  25%,75% {
+    filter: blur(.5rem);
+  }
+}
+
+.blur-pulse { animation-name: blur-pulse; }
+

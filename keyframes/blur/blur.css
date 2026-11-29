@@ -1,0 +1,44 @@
+@keyframes blur-in {
+  from {
+    filter: blur(.5rem);
+  }
+  to {
+    filter: blur(0rem);
+  }
+}
+
+.blur-in { animation-name: blur-in; }
+
+@keyframes blur-out {
+  from {
+    filter: blur(0rem);
+  }
+  to {
+    filter: blur(.5rem);
+  }
+}
+
+.blur-out { animation-name: blur-out; }
+
+@keyframes blur-blink {
+  0%,100% {
+    filter: blur(0rem);
+  }
+  50% {
+    filter: blur(.5rem);
+  }
+}
+
+.blur-blink { animation-name: blur-blink; }
+
+@keyframes blur-pulse {
+  0%,50%,100% {
+    filter: blur(0rem);
+  }
+  25%,75% {
+    filter: blur(.5rem);
+  }
+}
+
+.blur-pulse { animation-name: blur-pulse; }
+

@@ -1,0 +1,644 @@
+@layer letterlike-symbols {
+:root {
+--account-of:'\2100';
+--addressed-to-the-subject:'\2101';
+--aktieselskab:'\214D';
+--alef-symbol:'\2135';
+--angstrom-sign:'\212B';
+--bet-symbol:'\2136';
+--black-letter-capital-c:'\212D';
+--black-letter-capital-h:'\210C';
+--black-letter-capital-i:'\2111';
+--black-letter-capital-r:'\211C';
+--black-letter-capital-z:'\2128';
+--cada-una:'\2106';
+--care-of:'\2105';
+--centre-line-symbol:'\2104';
+--dalet-symbol:'\2138';
+--degree-celsius:'\2103';
+--degree-fahrenheit:'\2109';
+--double-struck-capital-c:'\2102';
+--double-struck-capital-gamma:'\213E';
+--double-struck-capital-h:'\210D';
+--double-struck-capital-n:'\2115';
+--double-struck-capital-p:'\2119';
+--double-struck-capital-pi:'\213F';
+--double-struck-capital-q:'\211A';
+--double-struck-capital-r:'\211D';
+--double-struck-capital-z:'\2124';
+--double-struck-italic-capital-d:'\2145';
+--double-struck-italic-small-d:'\2146';
+--double-struck-italic-small-e:'\2147';
+--double-struck-italic-small-i:'\2148';
+--double-struck-italic-small-j:'\2149';
+--double-struck-n-ary-summation:'\2140';
+--double-struck-small-gamma:'\213D';
+--double-struck-small-pi:'\213C';
+--estimated-symbol:'\212E';
+--euler-constant:'\2107';
+--facsimile-sign:'\213B';
+--gimel-symbol:'\2137';
+--information-source:'\2139';
+--inverted-ohm-sign:'\2127';
+--kelvin-sign:'\212A';
+--l-b-bar-symbol:'\2114';
+--numero-sign:'\2116';
+--ohm-sign:'\2126';
+--ounce-sign:'\2125';
+--per-sign:'\214C';
+--planck-constant:'\210E';
+--planck-constant-over-two-pi:'\210F';
+--prescription-take:'\211E';
+--property-line:'\214A';
+--response:'\211F';
+--reversed-sans-serif-capital-l:'\2143';
+--rotated-capital-q:'\213A';
+--script-capital-b:'\212C';
+--script-capital-e:'\2130';
+--script-capital-f:'\2131';
+--script-capital-h:'\210B';
+--script-capital-i:'\2110';
+--script-capital-l:'\2112';
+--script-capital-m:'\2133';
+--script-capital-p:'\2118';
+--script-capital-r:'\211B';
+--script-small-e:'\212F';
+--script-small-g:'\210A';
+--script-small-l:'\2113';
+--script-small-o:'\2134';
+--scruple:'\2108';
+--service-mark:'\2120';
+--sound-recording-copyright:'\2117';
+--symbol-for-samaritan-source:'\214F';
+--telephone-sign:'\2121';
+--trade-mark-sign:'\2122';
+--turned-ampersand:'\214B';
+--turned-capital-f:'\2132';
+--turned-greek-small-letter-iota:'\2129';
+--turned-sans-serif-capital-g:'\2141';
+--turned-sans-serif-capital-l:'\2142';
+--turned-sans-serif-capital-y:'\2144';
+--turned-small-f:'\214E';
+--versicle:'\2123';
+}
+
+
+
+.account-of::before, .account-of-before::before{ content:var(--account-of)}
+.account-of-after::after{content:var(--account-of)}
+.account-of-both::after, .account-of-both::before {content:var(--account-of)}
+.account-of-list { list-style: var(--account-of)}
+
+
+
+.addressed-to-the-subject::before, .addressed-to-the-subject-before::before{ content:var(--addressed-to-the-subject)}
+.addressed-to-the-subject-after::after{content:var(--addressed-to-the-subject)}
+.addressed-to-the-subject-both::after, .addressed-to-the-subject-both::before {content:var(--addressed-to-the-subject)}
+.addressed-to-the-subject-list { list-style: var(--addressed-to-the-subject)}
+
+
+
+.aktieselskab::before, .aktieselskab-before::before{ content:var(--aktieselskab)}
+.aktieselskab-after::after{content:var(--aktieselskab)}
+.aktieselskab-both::after, .aktieselskab-both::before {content:var(--aktieselskab)}
+.aktieselskab-list { list-style: var(--aktieselskab)}
+
+
+
+.alef-symbol::before, .alef-symbol-before::before{ content:var(--alef-symbol)}
+.alef-symbol-after::after{content:var(--alef-symbol)}
+.alef-symbol-both::after, .alef-symbol-both::before {content:var(--alef-symbol)}
+.alef-symbol-list { list-style: var(--alef-symbol)}
+
+
+
+.angstrom-sign::before, .angstrom-sign-before::before{ content:var(--angstrom-sign)}
+.angstrom-sign-after::after{content:var(--angstrom-sign)}
+.angstrom-sign-both::after, .angstrom-sign-both::before {content:var(--angstrom-sign)}
+.angstrom-sign-list { list-style: var(--angstrom-sign)}
+
+
+
+.bet-symbol::before, .bet-symbol-before::before{ content:var(--bet-symbol)}
+.bet-symbol-after::after{content:var(--bet-symbol)}
+.bet-symbol-both::after, .bet-symbol-both::before {content:var(--bet-symbol)}
+.bet-symbol-list { list-style: var(--bet-symbol)}
+
+
+
+.black-letter-capital-c::before, .black-letter-capital-c-before::before{ content:var(--black-letter-capital-c)}
+.black-letter-capital-c-after::after{content:var(--black-letter-capital-c)}
+.black-letter-capital-c-both::after, .black-letter-capital-c-both::before {content:var(--black-letter-capital-c)}
+.black-letter-capital-c-list { list-style: var(--black-letter-capital-c)}
+
+
+
+.black-letter-capital-h::before, .black-letter-capital-h-before::before{ content:var(--black-letter-capital-h)}
+.black-letter-capital-h-after::after{content:var(--black-letter-capital-h)}
+.black-letter-capital-h-both::after, .black-letter-capital-h-both::before {content:var(--black-letter-capital-h)}
+.black-letter-capital-h-list { list-style: var(--black-letter-capital-h)}
+
+
+
+.black-letter-capital-i::before, .black-letter-capital-i-before::before{ content:var(--black-letter-capital-i)}
+.black-letter-capital-i-after::after{content:var(--black-letter-capital-i)}
+.black-letter-capital-i-both::after, .black-letter-capital-i-both::before {content:var(--black-letter-capital-i)}
+.black-letter-capital-i-list { list-style: var(--black-letter-capital-i)}
+
+
+
+.black-letter-capital-r::before, .black-letter-capital-r-before::before{ content:var(--black-letter-capital-r)}
+.black-letter-capital-r-after::after{content:var(--black-letter-capital-r)}
+.black-letter-capital-r-both::after, .black-letter-capital-r-both::before {content:var(--black-letter-capital-r)}
+.black-letter-capital-r-list { list-style: var(--black-letter-capital-r)}
+
+
+
+.black-letter-capital-z::before, .black-letter-capital-z-before::before{ content:var(--black-letter-capital-z)}
+.black-letter-capital-z-after::after{content:var(--black-letter-capital-z)}
+.black-letter-capital-z-both::after, .black-letter-capital-z-both::before {content:var(--black-letter-capital-z)}
+.black-letter-capital-z-list { list-style: var(--black-letter-capital-z)}
+
+
+
+.cada-una::before, .cada-una-before::before{ content:var(--cada-una)}
+.cada-una-after::after{content:var(--cada-una)}
+.cada-una-both::after, .cada-una-both::before {content:var(--cada-una)}
+.cada-una-list { list-style: var(--cada-una)}
+
+
+
+.care-of::before, .care-of-before::before{ content:var(--care-of)}
+.care-of-after::after{content:var(--care-of)}
+.care-of-both::after, .care-of-both::before {content:var(--care-of)}
+.care-of-list { list-style: var(--care-of)}
+
+
+
+.centre-line-symbol::before, .centre-line-symbol-before::before{ content:var(--centre-line-symbol)}
+.centre-line-symbol-after::after{content:var(--centre-line-symbol)}
+.centre-line-symbol-both::after, .centre-line-symbol-both::before {content:var(--centre-line-symbol)}
+.centre-line-symbol-list { list-style: var(--centre-line-symbol)}
+
+
+
+.dalet-symbol::before, .dalet-symbol-before::before{ content:var(--dalet-symbol)}
+.dalet-symbol-after::after{content:var(--dalet-symbol)}
+.dalet-symbol-both::after, .dalet-symbol-both::before {content:var(--dalet-symbol)}
+.dalet-symbol-list { list-style: var(--dalet-symbol)}
+
+
+
+.degree-celsius::before, .degree-celsius-before::before{ content:var(--degree-celsius)}
+.degree-celsius-after::after{content:var(--degree-celsius)}
+.degree-celsius-both::after, .degree-celsius-both::before {content:var(--degree-celsius)}
+.degree-celsius-list { list-style: var(--degree-celsius)}
+
+
+
+.degree-fahrenheit::before, .degree-fahrenheit-before::before{ content:var(--degree-fahrenheit)}
+.degree-fahrenheit-after::after{content:var(--degree-fahrenheit)}
+.degree-fahrenheit-both::after, .degree-fahrenheit-both::before {content:var(--degree-fahrenheit)}
+.degree-fahrenheit-list { list-style: var(--degree-fahrenheit)}
+
+
+
+.double-struck-capital-c::before, .double-struck-capital-c-before::before{ content:var(--double-struck-capital-c)}
+.double-struck-capital-c-after::after{content:var(--double-struck-capital-c)}
+.double-struck-capital-c-both::after, .double-struck-capital-c-both::before {content:var(--double-struck-capital-c)}
+.double-struck-capital-c-list { list-style: var(--double-struck-capital-c)}
+
+
+
+.double-struck-capital-gamma::before, .double-struck-capital-gamma-before::before{ content:var(--double-struck-capital-gamma)}
+.double-struck-capital-gamma-after::after{content:var(--double-struck-capital-gamma)}
+.double-struck-capital-gamma-both::after, .double-struck-capital-gamma-both::before {content:var(--double-struck-capital-gamma)}
+.double-struck-capital-gamma-list { list-style: var(--double-struck-capital-gamma)}
+
+
+
+.double-struck-capital-h::before, .double-struck-capital-h-before::before{ content:var(--double-struck-capital-h)}
+.double-struck-capital-h-after::after{content:var(--double-struck-capital-h)}
+.double-struck-capital-h-both::after, .double-struck-capital-h-both::before {content:var(--double-struck-capital-h)}
+.double-struck-capital-h-list { list-style: var(--double-struck-capital-h)}
+
+
+
+.double-struck-capital-n::before, .double-struck-capital-n-before::before{ content:var(--double-struck-capital-n)}
+.double-struck-capital-n-after::after{content:var(--double-struck-capital-n)}
+.double-struck-capital-n-both::after, .double-struck-capital-n-both::before {content:var(--double-struck-capital-n)}
+.double-struck-capital-n-list { list-style: var(--double-struck-capital-n)}
+
+
+
+.double-struck-capital-p::before, .double-struck-capital-p-before::before{ content:var(--double-struck-capital-p)}
+.double-struck-capital-p-after::after{content:var(--double-struck-capital-p)}
+.double-struck-capital-p-both::after, .double-struck-capital-p-both::before {content:var(--double-struck-capital-p)}
+.double-struck-capital-p-list { list-style: var(--double-struck-capital-p)}
+
+
+
+.double-struck-capital-pi::before, .double-struck-capital-pi-before::before{ content:var(--double-struck-capital-pi)}
+.double-struck-capital-pi-after::after{content:var(--double-struck-capital-pi)}
+.double-struck-capital-pi-both::after, .double-struck-capital-pi-both::before {content:var(--double-struck-capital-pi)}
+.double-struck-capital-pi-list { list-style: var(--double-struck-capital-pi)}
+
+
+
+.double-struck-capital-q::before, .double-struck-capital-q-before::before{ content:var(--double-struck-capital-q)}
+.double-struck-capital-q-after::after{content:var(--double-struck-capital-q)}
+.double-struck-capital-q-both::after, .double-struck-capital-q-both::before {content:var(--double-struck-capital-q)}
+.double-struck-capital-q-list { list-style: var(--double-struck-capital-q)}
+
+
+
+.double-struck-capital-r::before, .double-struck-capital-r-before::before{ content:var(--double-struck-capital-r)}
+.double-struck-capital-r-after::after{content:var(--double-struck-capital-r)}
+.double-struck-capital-r-both::after, .double-struck-capital-r-both::before {content:var(--double-struck-capital-r)}
+.double-struck-capital-r-list { list-style: var(--double-struck-capital-r)}
+
+
+
+.double-struck-capital-z::before, .double-struck-capital-z-before::before{ content:var(--double-struck-capital-z)}
+.double-struck-capital-z-after::after{content:var(--double-struck-capital-z)}
+.double-struck-capital-z-both::after, .double-struck-capital-z-both::before {content:var(--double-struck-capital-z)}
+.double-struck-capital-z-list { list-style: var(--double-struck-capital-z)}
+
+
+
+.double-struck-italic-capital-d::before, .double-struck-italic-capital-d-before::before{ content:var(--double-struck-italic-capital-d)}
+.double-struck-italic-capital-d-after::after{content:var(--double-struck-italic-capital-d)}
+.double-struck-italic-capital-d-both::after, .double-struck-italic-capital-d-both::before {content:var(--double-struck-italic-capital-d)}
+.double-struck-italic-capital-d-list { list-style: var(--double-struck-italic-capital-d)}
+
+
+
+.double-struck-italic-small-d::before, .double-struck-italic-small-d-before::before{ content:var(--double-struck-italic-small-d)}
+.double-struck-italic-small-d-after::after{content:var(--double-struck-italic-small-d)}
+.double-struck-italic-small-d-both::after, .double-struck-italic-small-d-both::before {content:var(--double-struck-italic-small-d)}
+.double-struck-italic-small-d-list { list-style: var(--double-struck-italic-small-d)}
+
+
+
+.double-struck-italic-small-e::before, .double-struck-italic-small-e-before::before{ content:var(--double-struck-italic-small-e)}
+.double-struck-italic-small-e-after::after{content:var(--double-struck-italic-small-e)}
+.double-struck-italic-small-e-both::after, .double-struck-italic-small-e-both::before {content:var(--double-struck-italic-small-e)}
+.double-struck-italic-small-e-list { list-style: var(--double-struck-italic-small-e)}
+
+
+
+.double-struck-italic-small-i::before, .double-struck-italic-small-i-before::before{ content:var(--double-struck-italic-small-i)}
+.double-struck-italic-small-i-after::after{content:var(--double-struck-italic-small-i)}
+.double-struck-italic-small-i-both::after, .double-struck-italic-small-i-both::before {content:var(--double-struck-italic-small-i)}
+.double-struck-italic-small-i-list { list-style: var(--double-struck-italic-small-i)}
+
+
+
+.double-struck-italic-small-j::before, .double-struck-italic-small-j-before::before{ content:var(--double-struck-italic-small-j)}
+.double-struck-italic-small-j-after::after{content:var(--double-struck-italic-small-j)}
+.double-struck-italic-small-j-both::after, .double-struck-italic-small-j-both::before {content:var(--double-struck-italic-small-j)}
+.double-struck-italic-small-j-list { list-style: var(--double-struck-italic-small-j)}
+
+
+
+.double-struck-n-ary-summation::before, .double-struck-n-ary-summation-before::before{ content:var(--double-struck-n-ary-summation)}
+.double-struck-n-ary-summation-after::after{content:var(--double-struck-n-ary-summation)}
+.double-struck-n-ary-summation-both::after, .double-struck-n-ary-summation-both::before {content:var(--double-struck-n-ary-summation)}
+.double-struck-n-ary-summation-list { list-style: var(--double-struck-n-ary-summation)}
+
+
+
+.double-struck-small-gamma::before, .double-struck-small-gamma-before::before{ content:var(--double-struck-small-gamma)}
+.double-struck-small-gamma-after::after{content:var(--double-struck-small-gamma)}
+.double-struck-small-gamma-both::after, .double-struck-small-gamma-both::before {content:var(--double-struck-small-gamma)}
+.double-struck-small-gamma-list { list-style: var(--double-struck-small-gamma)}
+
+
+
+.double-struck-small-pi::before, .double-struck-small-pi-before::before{ content:var(--double-struck-small-pi)}
+.double-struck-small-pi-after::after{content:var(--double-struck-small-pi)}
+.double-struck-small-pi-both::after, .double-struck-small-pi-both::before {content:var(--double-struck-small-pi)}
+.double-struck-small-pi-list { list-style: var(--double-struck-small-pi)}
+
+
+
+.estimated-symbol::before, .estimated-symbol-before::before{ content:var(--estimated-symbol)}
+.estimated-symbol-after::after{content:var(--estimated-symbol)}
+.estimated-symbol-both::after, .estimated-symbol-both::before {content:var(--estimated-symbol)}
+.estimated-symbol-list { list-style: var(--estimated-symbol)}
+
+
+
+.euler-constant::before, .euler-constant-before::before{ content:var(--euler-constant)}
+.euler-constant-after::after{content:var(--euler-constant)}
+.euler-constant-both::after, .euler-constant-both::before {content:var(--euler-constant)}
+.euler-constant-list { list-style: var(--euler-constant)}
+
+
+
+.facsimile-sign::before, .facsimile-sign-before::before{ content:var(--facsimile-sign)}
+.facsimile-sign-after::after{content:var(--facsimile-sign)}
+.facsimile-sign-both::after, .facsimile-sign-both::before {content:var(--facsimile-sign)}
+.facsimile-sign-list { list-style: var(--facsimile-sign)}
+
+
+
+.gimel-symbol::before, .gimel-symbol-before::before{ content:var(--gimel-symbol)}
+.gimel-symbol-after::after{content:var(--gimel-symbol)}
+.gimel-symbol-both::after, .gimel-symbol-both::before {content:var(--gimel-symbol)}
+.gimel-symbol-list { list-style: var(--gimel-symbol)}
+
+
+
+.information-source::before, .information-source-before::before{ content:var(--information-source)}
+.information-source-after::after{content:var(--information-source)}
+.information-source-both::after, .information-source-both::before {content:var(--information-source)}
+.information-source-list { list-style: var(--information-source)}
+
+
+
+.inverted-ohm-sign::before, .inverted-ohm-sign-before::before{ content:var(--inverted-ohm-sign)}
+.inverted-ohm-sign-after::after{content:var(--inverted-ohm-sign)}
+.inverted-ohm-sign-both::after, .inverted-ohm-sign-both::before {content:var(--inverted-ohm-sign)}
+.inverted-ohm-sign-list { list-style: var(--inverted-ohm-sign)}
+
+
+
+.kelvin-sign::before, .kelvin-sign-before::before{ content:var(--kelvin-sign)}
+.kelvin-sign-after::after{content:var(--kelvin-sign)}
+.kelvin-sign-both::after, .kelvin-sign-both::before {content:var(--kelvin-sign)}
+.kelvin-sign-list { list-style: var(--kelvin-sign)}
+
+
+
+.l-b-bar-symbol::before, .l-b-bar-symbol-before::before{ content:var(--l-b-bar-symbol)}
+.l-b-bar-symbol-after::after{content:var(--l-b-bar-symbol)}
+.l-b-bar-symbol-both::after, .l-b-bar-symbol-both::before {content:var(--l-b-bar-symbol)}
+.l-b-bar-symbol-list { list-style: var(--l-b-bar-symbol)}
+
+
+
+.numero-sign::before, .numero-sign-before::before{ content:var(--numero-sign)}
+.numero-sign-after::after{content:var(--numero-sign)}
+.numero-sign-both::after, .numero-sign-both::before {content:var(--numero-sign)}
+.numero-sign-list { list-style: var(--numero-sign)}
+
+
+
+.ohm-sign::before, .ohm-sign-before::before{ content:var(--ohm-sign)}
+.ohm-sign-after::after{content:var(--ohm-sign)}
+.ohm-sign-both::after, .ohm-sign-both::before {content:var(--ohm-sign)}
+.ohm-sign-list { list-style: var(--ohm-sign)}
+
+
+
+.ounce-sign::before, .ounce-sign-before::before{ content:var(--ounce-sign)}
+.ounce-sign-after::after{content:var(--ounce-sign)}
+.ounce-sign-both::after, .ounce-sign-both::before {content:var(--ounce-sign)}
+.ounce-sign-list { list-style: var(--ounce-sign)}
+
+
+
+.per-sign::before, .per-sign-before::before{ content:var(--per-sign)}
+.per-sign-after::after{content:var(--per-sign)}
+.per-sign-both::after, .per-sign-both::before {content:var(--per-sign)}
+.per-sign-list { list-style: var(--per-sign)}
+
+
+
+.planck-constant::before, .planck-constant-before::before{ content:var(--planck-constant)}
+.planck-constant-after::after{content:var(--planck-constant)}
+.planck-constant-both::after, .planck-constant-both::before {content:var(--planck-constant)}
+.planck-constant-list { list-style: var(--planck-constant)}
+
+
+
+.planck-constant-over-two-pi::before, .planck-constant-over-two-pi-before::before{ content:var(--planck-constant-over-two-pi)}
+.planck-constant-over-two-pi-after::after{content:var(--planck-constant-over-two-pi)}
+.planck-constant-over-two-pi-both::after, .planck-constant-over-two-pi-both::before {content:var(--planck-constant-over-two-pi)}
+.planck-constant-over-two-pi-list { list-style: var(--planck-constant-over-two-pi)}
+
+
+
+.prescription-take::before, .prescription-take-before::before{ content:var(--prescription-take)}
+.prescription-take-after::after{content:var(--prescription-take)}
+.prescription-take-both::after, .prescription-take-both::before {content:var(--prescription-take)}
+.prescription-take-list { list-style: var(--prescription-take)}
+
+
+
+.property-line::before, .property-line-before::before{ content:var(--property-line)}
+.property-line-after::after{content:var(--property-line)}
+.property-line-both::after, .property-line-both::before {content:var(--property-line)}
+.property-line-list { list-style: var(--property-line)}
+
+
+
+.response::before, .response-before::before{ content:var(--response)}
+.response-after::after{content:var(--response)}
+.response-both::after, .response-both::before {content:var(--response)}
+.response-list { list-style: var(--response)}
+
+
+
+.reversed-sans-serif-capital-l::before, .reversed-sans-serif-capital-l-before::before{ content:var(--reversed-sans-serif-capital-l)}
+.reversed-sans-serif-capital-l-after::after{content:var(--reversed-sans-serif-capital-l)}
+.reversed-sans-serif-capital-l-both::after, .reversed-sans-serif-capital-l-both::before {content:var(--reversed-sans-serif-capital-l)}
+.reversed-sans-serif-capital-l-list { list-style: var(--reversed-sans-serif-capital-l)}
+
+
+
+.rotated-capital-q::before, .rotated-capital-q-before::before{ content:var(--rotated-capital-q)}
+.rotated-capital-q-after::after{content:var(--rotated-capital-q)}
+.rotated-capital-q-both::after, .rotated-capital-q-both::before {content:var(--rotated-capital-q)}
+.rotated-capital-q-list { list-style: var(--rotated-capital-q)}
+
+
+
+.script-capital-b::before, .script-capital-b-before::before{ content:var(--script-capital-b)}
+.script-capital-b-after::after{content:var(--script-capital-b)}
+.script-capital-b-both::after, .script-capital-b-both::before {content:var(--script-capital-b)}
+.script-capital-b-list { list-style: var(--script-capital-b)}
+
+
+
+.script-capital-e::before, .script-capital-e-before::before{ content:var(--script-capital-e)}
+.script-capital-e-after::after{content:var(--script-capital-e)}
+.script-capital-e-both::after, .script-capital-e-both::before {content:var(--script-capital-e)}
+.script-capital-e-list { list-style: var(--script-capital-e)}
+
+
+
+.script-capital-f::before, .script-capital-f-before::before{ content:var(--script-capital-f)}
+.script-capital-f-after::after{content:var(--script-capital-f)}
+.script-capital-f-both::after, .script-capital-f-both::before {content:var(--script-capital-f)}
+.script-capital-f-list { list-style: var(--script-capital-f)}
+
+
+
+.script-capital-h::before, .script-capital-h-before::before{ content:var(--script-capital-h)}
+.script-capital-h-after::after{content:var(--script-capital-h)}
+.script-capital-h-both::after, .script-capital-h-both::before {content:var(--script-capital-h)}
+.script-capital-h-list { list-style: var(--script-capital-h)}
+
+
+
+.script-capital-i::before, .script-capital-i-before::before{ content:var(--script-capital-i)}
+.script-capital-i-after::after{content:var(--script-capital-i)}
+.script-capital-i-both::after, .script-capital-i-both::before {content:var(--script-capital-i)}
+.script-capital-i-list { list-style: var(--script-capital-i)}
+
+
+
+.script-capital-l::before, .script-capital-l-before::before{ content:var(--script-capital-l)}
+.script-capital-l-after::after{content:var(--script-capital-l)}
+.script-capital-l-both::after, .script-capital-l-both::before {content:var(--script-capital-l)}
+.script-capital-l-list { list-style: var(--script-capital-l)}
+
+
+
+.script-capital-m::before, .script-capital-m-before::before{ content:var(--script-capital-m)}
+.script-capital-m-after::after{content:var(--script-capital-m)}
+.script-capital-m-both::after, .script-capital-m-both::before {content:var(--script-capital-m)}
+.script-capital-m-list { list-style: var(--script-capital-m)}
+
+
+
+.script-capital-p::before, .script-capital-p-before::before{ content:var(--script-capital-p)}
+.script-capital-p-after::after{content:var(--script-capital-p)}
+.script-capital-p-both::after, .script-capital-p-both::before {content:var(--script-capital-p)}
+.script-capital-p-list { list-style: var(--script-capital-p)}
+
+
+
+.script-capital-r::before, .script-capital-r-before::before{ content:var(--script-capital-r)}
+.script-capital-r-after::after{content:var(--script-capital-r)}
+.script-capital-r-both::after, .script-capital-r-both::before {content:var(--script-capital-r)}
+.script-capital-r-list { list-style: var(--script-capital-r)}
+
+
+
+.script-small-e::before, .script-small-e-before::before{ content:var(--script-small-e)}
+.script-small-e-after::after{content:var(--script-small-e)}
+.script-small-e-both::after, .script-small-e-both::before {content:var(--script-small-e)}
+.script-small-e-list { list-style: var(--script-small-e)}
+
+
+
+.script-small-g::before, .script-small-g-before::before{ content:var(--script-small-g)}
+.script-small-g-after::after{content:var(--script-small-g)}
+.script-small-g-both::after, .script-small-g-both::before {content:var(--script-small-g)}
+.script-small-g-list { list-style: var(--script-small-g)}
+
+
+
+.script-small-l::before, .script-small-l-before::before{ content:var(--script-small-l)}
+.script-small-l-after::after{content:var(--script-small-l)}
+.script-small-l-both::after, .script-small-l-both::before {content:var(--script-small-l)}
+.script-small-l-list { list-style: var(--script-small-l)}
+
+
+
+.script-small-o::before, .script-small-o-before::before{ content:var(--script-small-o)}
+.script-small-o-after::after{content:var(--script-small-o)}
+.script-small-o-both::after, .script-small-o-both::before {content:var(--script-small-o)}
+.script-small-o-list { list-style: var(--script-small-o)}
+
+
+
+.scruple::before, .scruple-before::before{ content:var(--scruple)}
+.scruple-after::after{content:var(--scruple)}
+.scruple-both::after, .scruple-both::before {content:var(--scruple)}
+.scruple-list { list-style: var(--scruple)}
+
+
+
+.service-mark::before, .service-mark-before::before{ content:var(--service-mark)}
+.service-mark-after::after{content:var(--service-mark)}
+.service-mark-both::after, .service-mark-both::before {content:var(--service-mark)}
+.service-mark-list { list-style: var(--service-mark)}
+
+
+
+.sound-recording-copyright::before, .sound-recording-copyright-before::before{ content:var(--sound-recording-copyright)}
+.sound-recording-copyright-after::after{content:var(--sound-recording-copyright)}
+.sound-recording-copyright-both::after, .sound-recording-copyright-both::before {content:var(--sound-recording-copyright)}
+.sound-recording-copyright-list { list-style: var(--sound-recording-copyright)}
+
+
+
+.symbol-for-samaritan-source::before, .symbol-for-samaritan-source-before::before{ content:var(--symbol-for-samaritan-source)}
+.symbol-for-samaritan-source-after::after{content:var(--symbol-for-samaritan-source)}
+.symbol-for-samaritan-source-both::after, .symbol-for-samaritan-source-both::before {content:var(--symbol-for-samaritan-source)}
+.symbol-for-samaritan-source-list { list-style: var(--symbol-for-samaritan-source)}
+
+
+
+.telephone-sign::before, .telephone-sign-before::before{ content:var(--telephone-sign)}
+.telephone-sign-after::after{content:var(--telephone-sign)}
+.telephone-sign-both::after, .telephone-sign-both::before {content:var(--telephone-sign)}
+.telephone-sign-list { list-style: var(--telephone-sign)}
+
+
+
+.trade-mark-sign::before, .trade-mark-sign-before::before{ content:var(--trade-mark-sign)}
+.trade-mark-sign-after::after{content:var(--trade-mark-sign)}
+.trade-mark-sign-both::after, .trade-mark-sign-both::before {content:var(--trade-mark-sign)}
+.trade-mark-sign-list { list-style: var(--trade-mark-sign)}
+
+
+
+.turned-ampersand::before, .turned-ampersand-before::before{ content:var(--turned-ampersand)}
+.turned-ampersand-after::after{content:var(--turned-ampersand)}
+.turned-ampersand-both::after, .turned-ampersand-both::before {content:var(--turned-ampersand)}
+.turned-ampersand-list { list-style: var(--turned-ampersand)}
+
+
+
+.turned-capital-f::before, .turned-capital-f-before::before{ content:var(--turned-capital-f)}
+.turned-capital-f-after::after{content:var(--turned-capital-f)}
+.turned-capital-f-both::after, .turned-capital-f-both::before {content:var(--turned-capital-f)}
+.turned-capital-f-list { list-style: var(--turned-capital-f)}
+
+
+
+.turned-greek-small-letter-iota::before, .turned-greek-small-letter-iota-before::before{ content:var(--turned-greek-small-letter-iota)}
+.turned-greek-small-letter-iota-after::after{content:var(--turned-greek-small-letter-iota)}
+.turned-greek-small-letter-iota-both::after, .turned-greek-small-letter-iota-both::before {content:var(--turned-greek-small-letter-iota)}
+.turned-greek-small-letter-iota-list { list-style: var(--turned-greek-small-letter-iota)}
+
+
+
+.turned-sans-serif-capital-g::before, .turned-sans-serif-capital-g-before::before{ content:var(--turned-sans-serif-capital-g)}
+.turned-sans-serif-capital-g-after::after{content:var(--turned-sans-serif-capital-g)}
+.turned-sans-serif-capital-g-both::after, .turned-sans-serif-capital-g-both::before {content:var(--turned-sans-serif-capital-g)}
+.turned-sans-serif-capital-g-list { list-style: var(--turned-sans-serif-capital-g)}
+
+
+
+.turned-sans-serif-capital-l::before, .turned-sans-serif-capital-l-before::before{ content:var(--turned-sans-serif-capital-l)}
+.turned-sans-serif-capital-l-after::after{content:var(--turned-sans-serif-capital-l)}
+.turned-sans-serif-capital-l-both::after, .turned-sans-serif-capital-l-both::before {content:var(--turned-sans-serif-capital-l)}
+.turned-sans-serif-capital-l-list { list-style: var(--turned-sans-serif-capital-l)}
+
+
+
+.turned-sans-serif-capital-y::before, .turned-sans-serif-capital-y-before::before{ content:var(--turned-sans-serif-capital-y)}
+.turned-sans-serif-capital-y-after::after{content:var(--turned-sans-serif-capital-y)}
+.turned-sans-serif-capital-y-both::after, .turned-sans-serif-capital-y-both::before {content:var(--turned-sans-serif-capital-y)}
+.turned-sans-serif-capital-y-list { list-style: var(--turned-sans-serif-capital-y)}
+
+
+
+.turned-small-f::before, .turned-small-f-before::before{ content:var(--turned-small-f)}
+.turned-small-f-after::after{content:var(--turned-small-f)}
+.turned-small-f-both::after, .turned-small-f-both::before {content:var(--turned-small-f)}
+.turned-small-f-list { list-style: var(--turned-small-f)}
+
+
+
+.versicle::before, .versicle-before::before{ content:var(--versicle)}
+.versicle-after::after{content:var(--versicle)}
+.versicle-both::after, .versicle-both::before {content:var(--versicle)}
+.versicle-list { list-style: var(--versicle)}
+}
