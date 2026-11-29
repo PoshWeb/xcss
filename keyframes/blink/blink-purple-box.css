@@ -1,0 +1,13 @@
+@keyframes blink-purple-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--purple);
+    background-color: var(--purple);
+  }
+}
+
+.blink-purple-box { animation-name: blink-purple-box; }
+

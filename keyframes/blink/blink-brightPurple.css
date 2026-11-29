@@ -1,0 +1,11 @@
+@keyframes blink-brightPurple {
+  0%, 100% {
+    color: var(--foreground);
+  }
+  50% {
+    color: var(--brightPurple);
+  }
+}
+
+.blink-brightPurple { animation-name: blink-brightPurple; }
+

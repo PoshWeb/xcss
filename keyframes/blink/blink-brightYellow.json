@@ -1,0 +1,10 @@
+{
+  "blink-brightYellow": {
+    "0%, 100%": {
+      "color": "var(--foreground)"
+    },
+    "50%": {
+      "color": "var(--brightYellow)"
+    }
+  }
+}

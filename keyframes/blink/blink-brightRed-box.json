@@ -1,0 +1,12 @@
+{
+  "blink-brightRed-box": {
+    "0%, 100%": {
+      "color": "var(--foreground)",
+      "background-color": "var(--background)"
+    },
+    "50%": {
+      "color": "var(--brightRed)",
+      "background-color": "var(--brightRed)"
+    }
+  }
+}

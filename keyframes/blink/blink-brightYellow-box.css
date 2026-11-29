@@ -1,0 +1,13 @@
+@keyframes blink-brightYellow-box {
+  0%, 100% {
+    color: var(--foreground);
+    background-color: var(--background);
+  }
+  50% {
+    color: var(--brightYellow);
+    background-color: var(--brightYellow);
+  }
+}
+
+.blink-brightYellow-box { animation-name: blink-brightYellow-box; }
+

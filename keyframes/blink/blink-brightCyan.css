@@ -1,0 +1,11 @@
+@keyframes blink-brightCyan {
+  0%, 100% {
+    color: var(--foreground);
+  }
+  50% {
+    color: var(--brightCyan);
+  }
+}
+
+.blink-brightCyan { animation-name: blink-brightCyan; }
+
