@@ -27,6 +27,7 @@ function colorSquare() {
     $rowHeight = 25
     $columnWidth = 25
     
+    "<svg xmlns='http://www.w3.org/2000/svg'>"
     foreach ($row in 0..3) {
         foreach ($column in 0..3) {
             $color = $colorOrder[$index % $colorOrder.Count]
@@ -37,6 +38,7 @@ function colorSquare() {
             $index++
         }
     }
+    "</svg>"
 }
 
 
@@ -83,15 +85,6 @@ filter viewPalette {
         "</div>"
     ) |
         paletteInstructions -Summary "Animation" -Open
-
-    @(
-        "<div class='demoContainer'>"        
-            "<div>"
-            colorSquare
-            "</div>"
-        "</div>"
-    ) |
-        paletteInstructions -Summary "Square"    
 
     @(
         "<div class='demoContainer'>"        
