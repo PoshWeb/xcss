@@ -161,19 +161,20 @@ function updatePaletteLinks() {
             byLink.href = ``https://github.com/`${paletteBy}``
         }
     }
+
     for (const nameElement of [...document.querySelectorAll('.palette-name')]) {
         nameElement.innerText = paletteName
     }
+
     for (const linkElement of [...document.querySelectorAll('.palette-css-link')]) {
         linkElement.href = ``/palettes/`${paletteFileName}/`${paletteFileName}.css``
+        linkElement.innerText = ```${paletteFileName}.css``
     }
+
     for (const linkElement of [...document.querySelectorAll('.palette-css-cdn-link')]) {
         linkElement.href = 
             ``https://cdn.jsdelivr.net/gh/PoshWeb/xcss@latest/palettes/`${paletteFileName}/`${paletteFileName}.css``
-    }    
-    for (const linkElement of [...document.querySelectorAll('.palette-by-link')]) {
-        linkElement.href = ``/palettes/`${paletteFileName}/``
-    }        
+    }            
 }
 
 paletteLink.addEventListener('load', updatePaletteLinks)
