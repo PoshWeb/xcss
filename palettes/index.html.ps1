@@ -27,7 +27,7 @@ function colorSquare() {
     $rowHeight = 25
     $columnWidth = 25
     
-    "<svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%'>"
+    "<svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' preserveAspectRatio='xMidYMid meet'>"
     foreach ($row in 0..3) {
         foreach ($column in 0..3) {
             $color = $colorOrder[$index % $colorOrder.Count]
