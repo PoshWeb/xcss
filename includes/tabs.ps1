@@ -82,7 +82,11 @@ foreach ($tab in $tabs.Keys) {
 @"
     <details name="$TabName" style="--n: $n"$(if ($n -eq 1) { ' open' })>
         <summary>$([Web.HttpUtility]::HtmlEncode($tab))</summary>
-        $($tabs[$tab])    
+        $(
+            @(foreach ($item in $tabs[$tab]) {
+                $item.ToString()
+            }) -join [Environment]::NewLine
+        )
     </details>  
 "@
 }

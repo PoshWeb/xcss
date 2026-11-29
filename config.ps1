@@ -118,7 +118,10 @@ foreach ($include in $includeFiles) {
         $ExecutionContext.SessionState.InvokeCommand.GetCommand(
             $include.FullName, 'ExternalScript'
         )
-    $site.Includes[$include.Name -replace '\.ps1$'] = $includeScript
+    $includeName = $include.Name -replace '\.ps1$'
+    $site.Includes[$includeName] = $includeScript
+
+    Set-Alias "/includes/$includeName" $includeScript.Source 
 }
 
 #region Site Icons
