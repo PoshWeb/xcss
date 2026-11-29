@@ -46,6 +46,7 @@ $style = @"
             grid-column: var(--n) / span 1;
             grid-row: 1;
             display: grid;
+            place-items: center;
             padding: 1rem;    
             cursor: pointer;
             z-index: 1;
