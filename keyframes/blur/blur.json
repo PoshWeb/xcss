@@ -1,0 +1,34 @@
+{
+  "blur-in": {
+    "from": {
+      "filter": "blur(.5rem)"
+    },
+    "to": {
+      "filter": "blur(0rem)"
+    }
+  },
+  "blur-out": {
+    "from": {
+      "filter": "blur(0rem)"
+    },
+    "to": {
+      "filter": "blur(.5rem)"
+    }
+  },
+  "blur-blink": {
+    "0%,100%": {
+      "filter": "blur(0rem)"
+    },
+    "50%": {
+      "filter": "blur(.5rem)"
+    }
+  },
+  "blur-pulse": {
+    "0%,50%,100%": {
+      "filter": "blur(0rem)"
+    },
+    "25%,75%": {
+      "filter": "blur(.5rem)"
+    }
+  }
+}

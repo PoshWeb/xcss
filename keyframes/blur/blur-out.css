@@ -1,0 +1,11 @@
+@keyframes blur-out {
+  from {
+    filter: blur(0rem);
+  }
+  to {
+    filter: blur(.5rem);
+  }
+}
+
+.blur-out { animation-name: blur-out; }
+

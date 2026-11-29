@@ -1,0 +1,11 @@
+@keyframes blur-blink {
+  0%,100% {
+    filter: blur(0rem);
+  }
+  50% {
+    filter: blur(.5rem);
+  }
+}
+
+.blur-blink { animation-name: blur-blink; }
+
