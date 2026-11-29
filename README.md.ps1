@@ -3,7 +3,7 @@
 @"
 # xcss 
 
-## So much to share
+## So much style to share
 
 
 ---
@@ -32,7 +32,8 @@ $total += $palettes.Count
 
 
 #region Keyframes
-$keyframes = Get-Content ./keyframes/all.json -Raw | ConvertFrom-Json -AsHashtable
+$keyframes = Get-ChildItem ./keyframes -Filter *.css -File -Recurse |
+    Where-Object Name -ne 'all.css' 
 
 $total += $keyframes.Count
 @"
