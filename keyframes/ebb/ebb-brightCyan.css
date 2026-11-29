@@ -1,0 +1,13 @@
+@keyframes ebb-brightCyan {
+  0%, 100% {
+    opacity: 1;
+    color: var(--foreground);
+  }
+  50% {
+    opacity: 0.75;
+    color: var(--brightCyan);
+  }
+}
+
+.ebb-brightCyan { animation-name: ebb-brightCyan; }
+

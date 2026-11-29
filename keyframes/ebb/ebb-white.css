@@ -1,0 +1,13 @@
+@keyframes ebb-white {
+  0%, 100% {
+    opacity: 1;
+    color: var(--foreground);
+  }
+  50% {
+    opacity: 0.75;
+    color: var(--white);
+  }
+}
+
+.ebb-white { animation-name: ebb-white; }
+

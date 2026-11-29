@@ -1,0 +1,13 @@
+@keyframes ebb-brightBlack {
+  0%, 100% {
+    opacity: 1;
+    color: var(--foreground);
+  }
+  50% {
+    opacity: 0.75;
+    color: var(--brightBlack);
+  }
+}
+
+.ebb-brightBlack { animation-name: ebb-brightBlack; }
+

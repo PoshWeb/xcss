@@ -1,0 +1,234 @@
+@keyframes ebb-background {
+  0%, 100% {
+    opacity: 1;
+    color: var(--foreground);
+  }
+  50% {
+    opacity: 0.75;
+    color: var(--background);
+  }
+}
+
+.ebb-background { animation-name: ebb-background; }
+
+@keyframes ebb-black {
+  0%, 100% {
+    opacity: 1;
+    color: var(--foreground);
+  }
+  50% {
+    opacity: 0.75;
+    color: var(--black);
+  }
+}
+
+.ebb-black { animation-name: ebb-black; }
+
+@keyframes ebb-blue {
+  0%, 100% {
+    opacity: 1;
+    color: var(--foreground);
+  }
+  50% {
+    opacity: 0.75;
+    color: var(--blue);
+  }
+}
+
+.ebb-blue { animation-name: ebb-blue; }
+
+@keyframes ebb-brightBlack {
+  0%, 100% {
+    opacity: 1;
+    color: var(--foreground);
+  }
+  50% {
+    opacity: 0.75;
+    color: var(--brightBlack);
+  }
+}
+
+.ebb-brightBlack { animation-name: ebb-brightBlack; }
+
+@keyframes ebb-brightBlue {
+  0%, 100% {
+    opacity: 1;
+    color: var(--foreground);
+  }
+  50% {
+    opacity: 0.75;
+    color: var(--brightBlue);
+  }
+}
+
+.ebb-brightBlue { animation-name: ebb-brightBlue; }
+
+@keyframes ebb-brightCyan {
+  0%, 100% {
+    opacity: 1;
+    color: var(--foreground);
+  }
+  50% {
+    opacity: 0.75;
+    color: var(--brightCyan);
+  }
+}
+
+.ebb-brightCyan { animation-name: ebb-brightCyan; }
+
+@keyframes ebb-brightGreen {
+  0%, 100% {
+    opacity: 1;
+    color: var(--foreground);
+  }
+  50% {
+    opacity: 0.75;
+    color: var(--brightGreen);
+  }
+}
+
+.ebb-brightGreen { animation-name: ebb-brightGreen; }
+
+@keyframes ebb-brightPurple {
+  0%, 100% {
+    opacity: 1;
+    color: var(--foreground);
+  }
+  50% {
+    opacity: 0.75;
+    color: var(--brightPurple);
+  }
+}
+
+.ebb-brightPurple { animation-name: ebb-brightPurple; }
+
+@keyframes ebb-brightRed {
+  0%, 100% {
+    opacity: 1;
+    color: var(--foreground);
+  }
+  50% {
+    opacity: 0.75;
+    color: var(--brightRed);
+  }
+}
+
+.ebb-brightRed { animation-name: ebb-brightRed; }
+
+@keyframes ebb-brightWhite {
+  0%, 100% {
+    opacity: 1;
+    color: var(--foreground);
+  }
+  50% {
+    opacity: 0.75;
+    color: var(--brightWhite);
+  }
+}
+
+.ebb-brightWhite { animation-name: ebb-brightWhite; }
+
+@keyframes ebb-brightYellow {
+  0%, 100% {
+    opacity: 1;
+    color: var(--foreground);
+  }
+  50% {
+    opacity: 0.75;
+    color: var(--brightYellow);
+  }
+}
+
+.ebb-brightYellow { animation-name: ebb-brightYellow; }
+
+@keyframes ebb-cyan {
+  0%, 100% {
+    opacity: 1;
+    color: var(--foreground);
+  }
+  50% {
+    opacity: 0.75;
+    color: var(--cyan);
+  }
+}
+
+.ebb-cyan { animation-name: ebb-cyan; }
+
+@keyframes ebb-green {
+  0%, 100% {
+    opacity: 1;
+    color: var(--foreground);
+  }
+  50% {
+    opacity: 0.75;
+    color: var(--green);
+  }
+}
+
+.ebb-green { animation-name: ebb-green; }
+
+@keyframes ebb-purple {
+  0%, 100% {
+    opacity: 1;
+    color: var(--foreground);
+  }
+  50% {
+    opacity: 0.75;
+    color: var(--purple);
+  }
+}
+
+.ebb-purple { animation-name: ebb-purple; }
+
+@keyframes ebb-red {
+  0%, 100% {
+    opacity: 1;
+    color: var(--foreground);
+  }
+  50% {
+    opacity: 0.75;
+    color: var(--red);
+  }
+}
+
+.ebb-red { animation-name: ebb-red; }
+
+@keyframes ebb-white {
+  0%, 100% {
+    opacity: 1;
+    color: var(--foreground);
+  }
+  50% {
+    opacity: 0.75;
+    color: var(--white);
+  }
+}
+
+.ebb-white { animation-name: ebb-white; }
+
+@keyframes ebb-yellow {
+  0%, 100% {
+    opacity: 1;
+    color: var(--foreground);
+  }
+  50% {
+    opacity: 0.75;
+    color: var(--yellow);
+  }
+}
+
+.ebb-yellow { animation-name: ebb-yellow; }
+
+@keyframes ebb {
+  0%, 100% {
+    opacity: 1;
+    color: var(--foreground);
+  }
+  50% {
+    opacity: 0.75;
+    color: var(--foreground);
+  }
+}
+
+.ebb { animation-name: ebb; }
+

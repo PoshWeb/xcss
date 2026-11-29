@@ -1,0 +1,13 @@
+@keyframes ebb-brightYellow {
+  0%, 100% {
+    opacity: 1;
+    color: var(--foreground);
+  }
+  50% {
+    opacity: 0.75;
+    color: var(--brightYellow);
+  }
+}
+
+.ebb-brightYellow { animation-name: ebb-brightYellow; }
+

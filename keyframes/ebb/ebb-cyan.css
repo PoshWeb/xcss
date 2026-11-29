@@ -1,0 +1,13 @@
+@keyframes ebb-cyan {
+  0%, 100% {
+    opacity: 1;
+    color: var(--foreground);
+  }
+  50% {
+    opacity: 0.75;
+    color: var(--cyan);
+  }
+}
+
+.ebb-cyan { animation-name: ebb-cyan; }
+

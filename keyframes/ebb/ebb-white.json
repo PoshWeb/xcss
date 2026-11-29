@@ -1,0 +1,12 @@
+{
+  "ebb-white": {
+    "0%, 100%": {
+      "opacity": 1,
+      "color": "var(--foreground)"
+    },
+    "50%": {
+      "opacity": 0.75,
+      "color": "var(--white)"
+    }
+  }
+}
