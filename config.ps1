@@ -107,6 +107,20 @@ $Site.Title = 'xcss'
 $Site.Description = 'So much style we had to share'
 #endregion Site Metadata
 
+$includeFiles = Get-ChildItem -Path ./includes |
+    Where-Object Name -ne 'includes.ps1' |
+    Where-Object Extension -eq '.ps1'
+if (-not $site.Includes) {
+    $site.Includes = [Ordered]@{}
+}
+foreach ($include in $includeFiles) {
+    $includeScript = 
+        $ExecutionContext.SessionState.InvokeCommand.GetCommand(
+            $include.FullName, 'ExternalScript'
+        )
+    $site.Includes[$include.Name -replace '\.ps1$'] = $includeScript
+}
+
 #region Site Icons
 $Site.Icon  = [Ordered]@{
     # 'BlueSky' = $site.includes.'BlueSky.svg'.OuterXml
