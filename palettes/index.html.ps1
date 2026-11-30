@@ -210,7 +210,9 @@ function updatePaletteLinks() {
             ``https://cdn.jsdelivr.net/gh/PoshWeb/xcss@latest/palettes/`${paletteFileName}/`${paletteFileName}.css``
     }
     
-    window.history.replaceState({}, paletteName, ``/palettes/`${paletteFileName}``);
+    window.history.replaceState({
+        title: paletteName
+    }, paletteName, ``/palettes/`${paletteFileName}``);
 }
 
 paletteLink.addEventListener('load', updatePaletteLinks)
