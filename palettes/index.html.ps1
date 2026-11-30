@@ -122,6 +122,17 @@ $(
 </code>
 </pre>
 "@
+        Terminal = @"
+<pre>
+<code class='palette-terminal-demo-link'>
+$(
+[Web.HttpUtility]::HtmlEncode(
+"Invoke-RestMethod https://xcss.org/palettes/$($palette.FileName)/$($palette.FileName).demo.txt'"    
+)
+)
+</code>
+</pre>
+"@
         Table = @"
 |ANSI  |Color       |Sample                       |
 |------|------------|-----------------------------|
@@ -180,9 +191,15 @@ function updatePaletteLinks() {
     }
         
 
-    for (const nameElement of [...document.querySelectorAll('.palette-html-link')]) {
-        nameElement.innerText = ``
+    for (const htmlLink of [...document.querySelectorAll('.palette-html-link')]) {
+        htmlLink.innerText = ``
 <link rel='stylesheet' id='palette' href='`${paletteRef}' />
+``
+    }
+
+    for (const terminalDemoLink of [...document.querySelectorAll('.palette-terminal-demo-link')]) {
+        terminalDemoLink.innerText = ``
+Invoke-RestMethod https://xcss.org/palettes/`${paletteFileName}/`${paletteFileName}.demo.txt' />
 ``
     }
 
