@@ -111,7 +111,18 @@ filter viewPalette {
                 "</div>"
             "</div>"        
         )
-        "Table" = @"
+        Link = @"
+<pre>
+<code class='palette-html-link'>
+$(
+[Web.HttpUtility]::HtmlEncode(
+"<link rel='stylesheet' id='palette' href='https://xcss.org/palettes/$($palette.FileName)' />"    
+)
+)
+</code>
+</pre>
+"@
+        Table = @"
 |ANSI  |Color       |Sample                       |
 |------|------------|-----------------------------|
 |ANSI0 |Black       |<span class='ANSI0'>█</span> |
@@ -148,6 +159,8 @@ function updatePaletteLinks() {
     var paletteFileName = getComputedStyle(paletteLink).getPropertyValue('--paletteFileName');
     const paletteBy = getComputedStyle(paletteLink).getPropertyValue('--by');    
 
+    const paletteRef = ``/palettes/`${paletteFileName}/`${paletteFileName}.css``
+
     for (const byline of [...document.querySelectorAll('.palette-by-line')]) {
         byline.style.display = 'none'
     }
@@ -164,6 +177,13 @@ function updatePaletteLinks() {
 
     for (const nameElement of [...document.querySelectorAll('.palette-name')]) {
         nameElement.innerText = paletteName
+    }
+        
+
+    for (const nameElement of [...document.querySelectorAll('.palette-html-link')]) {
+        nameElement.innerText = ``
+<link rel='stylesheet' id='palette' href='`${paletteRef}' />
+``
     }
 
     for (const linkElement of [...document.querySelectorAll('.palette-css-link')]) {
