@@ -18,7 +18,7 @@ function clipElement(element) {
 document.querySelectorAll('pre > code').forEach(element => {
     const copyCodeButton = document.createElement('div')
     copyCodeButton.classList.add('copy-button')
-    copyCodeButton.onclick = clipElement
+    copyCodeButton.onclick = clipElement(element);
     copyCodeButton.innerHTML = ``$(
         /_includes/featherIcon -Icon 'clipboard'
     )``
