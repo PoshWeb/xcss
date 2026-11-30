@@ -8,11 +8,17 @@
 param()
 "<style>.copy-button { float: right; }</style>"
 "
-<script>
+<script type='module'>
+function clipElement(element) {
+    if (element.innerText) {
+        navigator.clipboard.writeText(element.innerText)
+    }    
+}
+    
 document.querySelectorAll('pre > code').forEach(element => {
     const copyCodeButton = document.createElement('div')
     copyCodeButton.classList.add('copy-button')
-    copyCodeButton.onclick = () => navigator.clipboard.writeText(element.innerText)
+    copyCodeButton.onclick = clipElement
     copyCodeButton.innerHTML = ``$(
         /_includes/featherIcon -Icon 'clipboard'
     )``
