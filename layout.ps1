@@ -525,6 +525,7 @@ $bodyElements = @(
     if ($Site.Footer) { $site.Footer -join [Environment]::NewLine } 
     "</footer>"
     if ($site.HighlightJS -or $page.HighlightJS) { "<script>hljs.highlightAll();</script>" }
+    /_includes/copyCode
 )
 
 "<html>
