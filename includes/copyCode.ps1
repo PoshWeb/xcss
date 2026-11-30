@@ -12,9 +12,7 @@ param()
 document.querySelectorAll('pre > code').forEach(element => {
     const copyCodeButton = document.createElement('div')
     copyCodeButton.classList.add('copy-button')    
-    copyCodeButton.onclick = () => 
-        navigator.clipboard.writeText(element.innerText)
-        
+    copyCodeButton.onclick = () => navigator.clipboard.writeText(element.innerText)
     copyCodeButton.innerHTML = ``$(
         /_includes/featherIcon -Icon 'clipboard'
     )``
