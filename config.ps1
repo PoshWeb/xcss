@@ -122,6 +122,7 @@ foreach ($include in $includeFiles) {
     $site.Includes[$includeName] = $includeScript
 
     Set-Alias "/includes/$includeName" $includeScript.Source 
+    Set-Alias "/_includes/$includeName" $includeScript.Source 
 }
 
 #region Site Icons
