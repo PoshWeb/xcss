@@ -71,6 +71,11 @@ filter viewPalette {
         place-content: center;
         justify-content: space-evenly;
     }    
+
+    .field-sizing-content {
+        field-sizing: content;
+    }
+        
     </style>"    
     "<h1>"
     "<a class='palette-link' href='/palettes/$($palette.FileName)'>"
@@ -112,22 +117,18 @@ filter viewPalette {
             "</div>"        
         )
         Link = @"
-<pre>
-<code class='palette-html-link'>$(
+<textarea readonly class='palette-html-link field-sizing-content'>$(
 [Web.HttpUtility]::HtmlEncode(
 "<link rel='stylesheet' id='palette' href='https://xcss.org/palettes/$($palette.FileName)' />"    
 )
-)</code>
-</pre>
+)</textarea>
 "@
         Terminal = @"
-<pre>
-<code class='palette-terminal-demo-link'>$(
+<textarea readonly class='palette-terminal-demo-link field-sizing-content'>$(
 [Web.HttpUtility]::HtmlEncode(
 "Invoke-RestMethod https://xcss.org/palettes/$($palette.FileName)/$($palette.FileName).ansi.demo.txt"    
 )
-)</code>
-</pre>
+)</textarea>
 "@
         Table = @"
 |ANSI  |Color       |Sample                       |
