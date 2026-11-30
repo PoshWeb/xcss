@@ -113,13 +113,11 @@ filter viewPalette {
         )
         Link = @"
 <pre>
-<code class='palette-html-link'>
-$(
+<code class='palette-html-link'>$(
 [Web.HttpUtility]::HtmlEncode(
 "<link rel='stylesheet' id='palette' href='https://xcss.org/palettes/$($palette.FileName)' />"    
 )
-)
-</code>
+)</code>
 </pre>
 "@
         Terminal = @"
@@ -186,6 +184,10 @@ function updatePaletteLinks() {
 
     for (const nameElement of [...document.querySelectorAll('.palette-name')]) {
         nameElement.innerText = paletteName
+    }
+
+    for (const linkElement of [...document.querySelectorAll('.palette-link')]) {
+        linkElement.href = ``https://xcss.org/palettes/`${paletteFileName}``
     }
         
 
