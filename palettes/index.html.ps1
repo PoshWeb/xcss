@@ -211,7 +211,7 @@ function updatePaletteLinks() {
     }
     
     window.history.replaceState({}, "", ``/palettes/`${paletteFileName}``);
-    document.title = ``xcss palettes | `${paletteName}``;
+    document.title = ```${paletteName} | xcss palettes``;
 }
 
 paletteLink.addEventListener('load', updatePaletteLinks)
@@ -275,7 +275,7 @@ foreach ($paletteName in $palettes.Keys) {
             $paletteLayout += $layoutParameters
         }
     )
-    $paletteLayout.title = "xcss palettes | $paletteName"
+    $paletteLayout.title = "$paletteName | xcss palettes"
     $paletteLayout.PaletteName = $palettes[$paletteName].FileName 
     $paletteHtml = $paletteHtml | . $layout @paletteLayout
     foreach ($destination in 'index.html', "$($palettes[$paletteName].FileName).html") {
