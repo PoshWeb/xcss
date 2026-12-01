@@ -94,12 +94,12 @@ filter viewPalette {
         }
         "</section>"
         "<section class='palette-luma'>"        
-            "Luma: <span class='palette-luma'>$(
+            "Luma: <span class='palette-luma-level'>$(
                 $palette.luma   
             )</span>"        
         "</section>"
         "<section class='palette-contrast'>"        
-            "Contrast: <span class='palette-contrast'>$(
+            "Contrast: <span class='palette-contrast-level'>$(
                 $palette.contrast   
             )</span>"        
         "</section>"
@@ -229,13 +229,13 @@ function updatePaletteLinks() {
 
     // update luma
     const paletteLumaLevel = getComputedStyle(paletteLink).getPropertyValue('--luma')
-    for (const lumaElement of [...document.querySelectorAll('.palette-luma')]) {
+    for (const lumaElement of [...document.querySelectorAll('.palette-luma-level')]) {
         lumaElement.innerText = paletteLumaLevel;
     }
 
     // update contrast
     const paletteContrastLevel = getComputedStyle(paletteLink).getPropertyValue('--contrast')
-    for (const contrastElement of [...document.querySelectorAll('.palette-contrast')]) {
+    for (const contrastElement of [...document.querySelectorAll('.palette-contrast-level')]) {
         contrastElement.innerText = paletteContrastLevel;
     }
     
