@@ -70,6 +70,11 @@ filter viewPalette {
         display: grid;
         place-content: center;
         justify-content: space-evenly;
+    }
+    .palette-info-pair {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        place-items: center;
     }    
 
     .field-sizing-content {
@@ -93,15 +98,17 @@ filter viewPalette {
             )</a>"
         }
         "</section>"
-        "<section class='palette-luma'>"        
-            "Luma: <span class='palette-luma-level'>$(
+        "<section class='palette-info-pair'>"        
+            "<span>Luma</span>"
+            "<span class='palette-luma-level'>$(
                 $palette.luma   
             )</span>"        
         "</section>"
-        "<section class='palette-contrast'>"        
-            "Contrast: <span class='palette-contrast-level'>$(
+        "<section class='palette-info-pair'>"        
+            "<span>Contrast</span>"
+            "<span class='palette-contrast-level'>$(
                 $palette.contrast   
-            )</span>"        
+            )</span>"
         "</section>"
     "</section>"    
 
