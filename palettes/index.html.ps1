@@ -143,7 +143,7 @@ filter viewPalette {
 )
 )</textarea>
 <button onclick="navigator.clipboard.writeText(
-    document.querySelector('palette-terminal-demo-link').innerText
+    document.querySelector('.palette-terminal-demo-link').innerText
 )">Copy</button>
 "@        
         Table = @"
