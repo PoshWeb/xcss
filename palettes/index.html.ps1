@@ -50,7 +50,7 @@ function paletteInstructions([string]$Summary, [switch]$Open) {
 }
 
 filter viewPalette {
-    $palette = $palettes[$_]
+    $palette = $_
     if (-not $palette) { return }
     "<style>
     
@@ -93,7 +93,17 @@ filter viewPalette {
             )</a>"
         }
         "</section>"
-    "</section>"
+        "<section class='palette-luma'>"        
+            "Luma: <span class='palette-luma'>$(
+                $palette.luma   
+            )</span>"        
+        "</section>"
+        "<section class='palette-contrast'>"        
+            "Contrast: <span class='palette-contrast'>$(
+                $palette.contrast   
+            )</span>"        
+        "</section>"
+    "</section>"    
 
     "<section class='palette-links'>"        
         "<a class='palette-css-link' href='/palettes/$($palette.FileName)/$($palette.FileName).css'>$(
@@ -117,19 +127,19 @@ filter viewPalette {
             "</div>"        
         )
         Link = @"
-<textarea readonly class='palette-html-link field-sizing-content'>$(
+<textarea class='palette-html-link field-sizing-content'>$(
 [Web.HttpUtility]::HtmlEncode(
 "<link rel='stylesheet' id='palette' href='https://xcss.org/palettes/$($palette.FileName)' />"    
 )
 )</textarea>
 "@
         Terminal = @"
-<textarea readonly class='palette-terminal-demo-link field-sizing-content'>$(
+<textarea class='palette-terminal-demo-link field-sizing-content'>$(
 [Web.HttpUtility]::HtmlEncode(
 "Invoke-RestMethod https://xcss.org/palettes/$($palette.FileName)/$($palette.FileName).ansi.demo.txt"    
 )
 )</textarea>
-"@
+"@        
         Table = @"
 |ANSI  |Color       |Sample                       |
 |------|------------|-----------------------------|
@@ -165,14 +175,15 @@ const paletteLink = document.getElementById("palette");
 function updatePaletteLinks() {
     var paletteName = getComputedStyle(paletteLink).getPropertyValue('--name');
     var paletteFileName = getComputedStyle(paletteLink).getPropertyValue('--paletteFileName');
-    const paletteBy = getComputedStyle(paletteLink).getPropertyValue('--by');    
-
+    const paletteBy = getComputedStyle(paletteLink).getPropertyValue('--by');
     const paletteRef = ``/palettes/`${paletteFileName}/`${paletteFileName}.css``
 
+    // Hide byline
     for (const byline of [...document.querySelectorAll('.palette-by-line')]) {
         byline.style.display = 'none'
     }
                 
+    // Show byline if present
     if (paletteBy.length > 0) {
         for (const byline of [...document.querySelectorAll('.palette-by-line')]) {
             byline.style.display = 'block'
@@ -183,39 +194,60 @@ function updatePaletteLinks() {
         }
     }
 
+    // Update name
     for (const nameElement of [...document.querySelectorAll('.palette-name')]) {
         nameElement.innerText = paletteName
     }
 
+    // Update links
     for (const linkElement of [...document.querySelectorAll('.palette-link')]) {
         linkElement.href = ``https://xcss.org/palettes/`${paletteFileName}``
     }
         
-
+    // update html links
     for (const htmlLink of [...document.querySelectorAll('.palette-html-link')]) {
         htmlLink.innerText = ``<link rel='stylesheet' id='palette' href='`${paletteRef}' />``
     }
 
+    // update terminal links
     for (const terminalDemoLink of [...document.querySelectorAll('.palette-terminal-demo-link')]) {
         terminalDemoLink.innerText =
             ``Invoke-RestMethod https://xcss.org/palettes/`${paletteFileName}/`${paletteFileName}.ansi.demo.txt``
     }
 
+    // update css links
     for (const linkElement of [...document.querySelectorAll('.palette-css-link')]) {
         linkElement.href = ``/palettes/`${paletteFileName}/`${paletteFileName}.css``
         linkElement.innerText = ```${paletteFileName}.css``
     }
 
+    // update cdn links
     for (const linkElement of [...document.querySelectorAll('.palette-css-cdn-link')]) {
         linkElement.href = 
             ``https://cdn.jsdelivr.net/gh/PoshWeb/xcss@latest/palettes/`${paletteFileName}/`${paletteFileName}.css``
     }
+
+    // update luma
+    const paletteLumaLevel = getComputedStyle(paletteLink).getPropertyValue('--luma')
+    for (const lumaElement of [...document.querySelectorAll('.palette-luma')]) {
+        lumaElement.innerText = paletteLumaLevel;
+    }
+
+    // update contrast
+    const paletteContrastLevel = getComputedStyle(paletteLink).getPropertyValue('--contrast')
+    for (const contrastElement of [...document.querySelectorAll('.palette-contrast')]) {
+        contrastElement.innerText = paletteContrastLevel;
+    }
     
+    // Swap out history without reloading
     window.history.replaceState({}, "", ``/palettes/`${paletteFileName}``);
+    // Update the title
     document.title = ```${paletteName} | xcss palettes``;
 }
 
+// Update the palette links when we load
 paletteLink.addEventListener('load', updatePaletteLinks)
+// Create an observer to update when the palette changes
 const paletteObserver = new MutationObserver(function(mutations) {
     mutations.forEach(function(mutationRecord) {
         console.log('palette changing');        
@@ -225,7 +257,7 @@ const paletteObserver = new MutationObserver(function(mutations) {
     });
 });
 
-
+// observe the palette link.
 paletteObserver.observe(paletteLink, { attributes : true, attributeFilter : ['href'] })
 "@
     "</script>"    
@@ -241,9 +273,9 @@ foreach ($property in $allPalettes.psobject.Properties) {
 }
 
 if ($site.Palette) {
-    $site.Palette | viewPalette
+    $palettes[$site.Palette] | viewPalette
 } else {
-    "Konsolas" | viewPalette
+    $palettes["Konsolas"] | viewPalette
 }
 
 $layout = if ($site.Layout) {
@@ -269,7 +301,7 @@ foreach ($paletteName in $palettes.Keys) {
     $progress.Activity = $paletteName
     $progress.PercentComplete = (++$counter*100)/$total
     Write-Progress @progress
-    $paletteHtml = $paletteName | viewPalette
+    $paletteHtml = $palettes[$paletteName] | viewPalette
     $paletteLayout = [Ordered]@{}
     $(
         if ($layoutParameters -is [Collections.IDictionary]) {
