@@ -304,7 +304,7 @@ foreach ($paletteName in $palettes.Keys) {
     $progress.Activity = $paletteName
     $progress.PercentComplete = (++$counter*100)/$total
     Write-Progress @progress
-    $paletteHtml = $palettes[$paletteName] | viewPalette
+    $paletteHtml = $paletteName | viewPalette
     $paletteLayout = [Ordered]@{}
     $(
         if ($layoutParameters -is [Collections.IDictionary]) {
@@ -313,7 +313,7 @@ foreach ($paletteName in $palettes.Keys) {
     )
     $paletteLayout.title = "$paletteName | xcss palettes"
     $paletteLayout.PaletteName = $palettes[$paletteName].FileName 
-    $paletteHtml = $paletteHtml | . $layout @paletteLayout
+    $paletteHtml = $paletteHtml | & $layout @paletteLayout
     foreach ($destination in 'index.html', "$($palettes[$paletteName].FileName).html") {
         $paletteIndex = Join-Path $paletteDirectory.FullName index.html
         $paletteHtml > "$paletteIndex"
