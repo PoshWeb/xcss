@@ -50,7 +50,7 @@ function paletteInstructions([string]$Summary, [switch]$Open) {
 }
 
 filter viewPalette {
-    $palette = $_
+    $palette = $palettes[$_]
     if (-not $palette) { return }
     "<style>
     
@@ -142,9 +142,6 @@ filter viewPalette {
 "Invoke-RestMethod https://xcss.org/palettes/$($palette.FileName)/$($palette.FileName).ansi.demo.txt"    
 )
 )</textarea>
-<button onclick="navigator.clipboard.writeText(
-    document.querySelector('.palette-terminal-demo-link').innerText
-)">Copy</button>
 "@        
         Table = @"
 |ANSI  |Color       |Sample                       |
@@ -279,9 +276,9 @@ foreach ($property in $allPalettes.psobject.Properties) {
 }
 
 if ($site.Palette) {
-    $palettes[$site.Palette] | viewPalette
+    $site.Palette | viewPalette
 } else {
-    $palettes["Konsolas"] | viewPalette
+    'Konsolas' | viewPalette
 }
 
 $layout = if ($site.Layout) {
