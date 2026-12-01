@@ -100,15 +100,11 @@ filter viewPalette {
         "</section>"
         "<section class='palette-info-pair'>"        
             "<span>Luma</span>"
-            "<span class='palette-luma-level'>$(
-                $palette.luma   
-            )</span>"        
+            "<span class='palette-luma-level'>$($palette.luma)</span>"        
         "</section>"
         "<section class='palette-info-pair'>"        
             "<span>Contrast</span>"
-            "<span class='palette-contrast-level'>$(
-                $palette.contrast   
-            )</span>"
+            "<span class='palette-contrast-level'>$($palette.contrast)</span>"
         "</section>"
     "</section>"    
 
@@ -146,6 +142,9 @@ filter viewPalette {
 "Invoke-RestMethod https://xcss.org/palettes/$($palette.FileName)/$($palette.FileName).ansi.demo.txt"    
 )
 )</textarea>
+<button onclick="navigator.clipboard.writeText(
+    document.querySelector('palette-terminal-demo-link').innerText
+)">Copy</button>
 "@        
         Table = @"
 |ANSI  |Color       |Sample                       |
