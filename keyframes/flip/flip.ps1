@@ -72,7 +72,7 @@ foreach ($keyframe in $keyframes) {
     $keyframe | Get-CssKeyframe > "./$animationName.css"
     $allKeyframes[$animationName] = $keyframe
 }
-Get-CssKeyframe -Keyframe $allKeyframes -OutputType json > "./$myName.json"
+$keyframes | Get-CssKeyframe -OutputType json > "./$myName.json"
 #endregion Export Keyframes
 "<style>$cssKeyframes</style>"
 
