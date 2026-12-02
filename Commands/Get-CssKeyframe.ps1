@@ -126,11 +126,11 @@ function Get-CssKeyframe {
             }
         }
 
-        function keyframe.json {
+        function keyframe.animate {
             param([Collections.IDictionary]$keyframe)
-            $json = [Ordered]@{}            
-            # To turn our keyframes into json
-            # we need to convert the key format.
+            $animate = [Ordered]@{}            
+            # To turn our keyframes into `animate` format
+            # we need to convert the keys.
             foreach ($keyframeName in $keyframe.Keys) {
                 # We will duplicate the values into an unsorted hashtable
                 $unsorted = @{}                
@@ -153,7 +153,7 @@ function Get-CssKeyframe {
                 $sortedKeys = @($unsorted.Keys | Sort-Object)
                 
                 # and put them in the animate keyframe in the correct order
-                $json[$keyframeName] = @(
+                $animate[$keyframeName] = @(
                     foreach ($sortedKey in $sortedKeys) {
                         # Get the step at this point in the animation.
                         $keyStep = 
@@ -169,6 +169,12 @@ function Get-CssKeyframe {
                     }
                 )
             }
+            $animate
+        }
+
+        function keyframe.json {
+            param([Collections.IDictionary]$keyframe)
+            $json = keyframe.animate $keyframe            
             # If only one keyframe was provided
             if ($json.Count -eq 1) {
                 # output just those keyframes
@@ -181,10 +187,21 @@ function Get-CssKeyframe {
     }
 
     process {
-        if ($outputType -in 'json', 'javascript') {
-            keyframe.json $Keyframe
+        if ($keyframe.Keys -notmatch '^(?>from|to|\d+\.?\d+%)' -and 
+            ($OutputType -ne 'css')
+        ) {
+            $allKeyframes = [Ordered]@{}
+            foreach ($key in $keyframe.Keys) {
+                $animation = keyframe.animate $Keyframe[$key]
+                $allKeyFrames[$key] = $animation[0]
+            }
+            $allKeyframes | ConvertTo-Json -depth 5
         } else {
-            keyframe.css $Keyframe
-        }
+            if ($outputType -in 'json', 'javascript') {            
+                keyframe.json $Keyframe
+            } else {
+                keyframe.css $Keyframe
+            }
+        }        
     }
 }
