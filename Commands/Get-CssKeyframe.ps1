@@ -174,7 +174,7 @@ function Get-CssKeyframe {
 
         function keyframe.json {
             param([Collections.IDictionary]$keyframe)
-            $json = keyframe.animate $keyframe            
+            $json = keyframe.animate $keyframe
             # If only one keyframe was provided
             if ($json.Count -eq 1) {
                 # output just those keyframes
@@ -184,24 +184,31 @@ function Get-CssKeyframe {
                 ConvertTo-Json -InputObject $json -Depth 4
             }            
         }
+
+        $accumulate = [Collections.Queue]::new()
     }
 
     process {
-        if ($keyframe.Keys -notmatch '^(?>from|to|\d+\.?\d+%)' -and 
-            ($OutputType -ne 'css')
-        ) {
-            $allKeyframes = [Ordered]@{}
-            foreach ($key in $keyframe.Keys) {
-                $animation = keyframe.animate $Keyframe[$key]
-                $allKeyFrames[$key] = $animation[0]
-            }
-            $allKeyframes | ConvertTo-Json -depth 5
-        } else {
-            if ($outputType -in 'json', 'javascript') {            
+        $accumulate.Enqueue($Keyframe)                
+    }
+
+    end {
+        if ($outputType -in 'json', 'javascript') {            
+            if ($accumulate.Count -eq 1) {
                 keyframe.json $Keyframe
             } else {
-                keyframe.css $Keyframe
+                $allKeysframes = [Ordered]@{}
+                foreach ($keyframe in $accumulate.ToArray()) {
+                    $keyFrameName = $($Keyframe.Keys) -as [string]
+                    $allKeysframes += keyframe.animate $keyframe                     
+                }
+                $allKeysframes
             }
-        }        
+            
+        } else {
+            foreach ($keyframe in $accumulate.ToArray()) {
+                keyframe.css $Keyframe
+            }            
+        }
     }
 }
