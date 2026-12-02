@@ -202,7 +202,7 @@ function Get-CssKeyframe {
                     $keyFrameName = $($Keyframe.Keys) -as [string]
                     $allKeysframes += keyframe.animate $keyframe                     
                 }
-                $allKeysframes
+                ConvertTo-Json -InputObject $allKeysframes -Depth 5
             }
             
         } else {
