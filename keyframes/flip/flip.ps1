@@ -35,16 +35,13 @@ $myHelp.alertSet.alert.text |
 
 
 #region Generate Keyframes
-
-$keyframes = [Ordered]@{}
-
-foreach ($direction in '', 'back') {
+$keyframes = @(foreach ($direction in '', 'back') {
     foreach ($axis in 'x', 'y', 'z', 'xy', 'xyz') {
         $keyframeName = "${direction}flip", $axis -join ''
         $sign = if ($direction -eq 'back') { '-'} else {''}
-        $flip = [Ordered]@{
-            $keyframeName = [Ordered]@{
-                "to" = [Ordered]@{
+        @{
+            $keyframeName = @{
+                "to" = @{
                     "transform" = @(
                         if ($axis -match 'x') {
                             "rotateX(${sign}180deg)"
@@ -55,35 +52,32 @@ foreach ($direction in '', 'back') {
                         if ($axis -match 'z') {
                             "rotateZ(${sign}180deg)"
                         }
-                    )                
+                    ) -join ' '                
                 }
             }
-        }
-                            
-        $keyframes[$keyframeName] = $flip[$keyframeName]
+        }                                
     }
-}
-
+})
 #endregion Generate Keyframes
 
 #region Export Keyframes
-#Now that we have all of our keyframes calculated, let's make them into CSS and JSON.
-$jsonKeyframes = $keyframes | ConvertTo-Json -Depth 5
-$jsonKeyframes > "./$myName.json"
-$cssKeyframes = Get-CssKeyframe -Keyframe $keyframes 
+# Now that we have all of our keyframes calculated,
+# let's make them into CSS and JSON.
+$cssKeyframes = $keyframes | Get-CssKeyframe 
 $cssKeyframes > "./$myName.css"
-
-foreach ($animationName in $keyframes.Keys) {
-    $keyframe = [Ordered]@{$animationName=$keyframes[$animationName]}
-    $keyframe | ConvertTo-Json -Depth 5 > "./$animationName.json"
+$allKeyframes = [Ordered]@{}
+foreach ($keyframe in $keyframes) {
+    $animationName = @($keyframe.Keys)[0]
+    $keyframe | Get-CssKeyframe -OutputType json > "./$animationName.json"
     $keyframe | Get-CssKeyframe > "./$animationName.css"
+    $allKeyframes[$animationName] = $keyframe
 }
+Get-CssKeyframe -Keyframe $allKeyframes -OutputType json > "./$myName.json"
 #endregion Export Keyframes
-
 "<style>$cssKeyframes</style>"
 
 if (Test-Path ../../keyframes/show.ps1) {
-    ../../keyframes/show.ps1 -KeyframeDefinition $keyframes -SelectType Both
+    ../../keyframes/show.ps1 -KeyframeDefinition $allKeyframes -SelectType Both
 }
 
 #region View Source
