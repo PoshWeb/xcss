@@ -1,0 +1,636 @@
+@layer ancient-greek-numbers {
+:root {
+--greek-acrophonic-attic-fifty:'\10144';
+--greek-acrophonic-attic-fifty-staters:'\10151';
+--greek-acrophonic-attic-fifty-talents:'\1014A';
+--greek-acrophonic-attic-fifty-thousand:'\10147';
+--greek-acrophonic-attic-fifty-thousand-staters:'\10156';
+--greek-acrophonic-attic-five:'\10143';
+--greek-acrophonic-attic-five-hundred:'\10145';
+--greek-acrophonic-attic-five-hundred-staters:'\10153';
+--greek-acrophonic-attic-five-hundred-talents:'\1014C';
+--greek-acrophonic-attic-five-staters:'\1014F';
+--greek-acrophonic-attic-five-talents:'\10148';
+--greek-acrophonic-attic-five-thousand:'\10146';
+--greek-acrophonic-attic-five-thousand-talents:'\1014E';
+--greek-acrophonic-attic-one-drachma:'\10142';
+--greek-acrophonic-attic-one-half:'\10141';
+--greek-acrophonic-attic-one-hundred-staters:'\10152';
+--greek-acrophonic-attic-one-hundred-talents:'\1014B';
+--greek-acrophonic-attic-one-quarter:'\10140';
+--greek-acrophonic-attic-one-thousand-staters:'\10154';
+--greek-acrophonic-attic-one-thousand-talents:'\1014D';
+--greek-acrophonic-attic-ten-mnas:'\10157';
+--greek-acrophonic-attic-ten-staters:'\10150';
+--greek-acrophonic-attic-ten-talents:'\10149';
+--greek-acrophonic-attic-ten-thousand-staters:'\10155';
+--greek-acrophonic-carystian-five-hundred:'\1016F';
+--greek-acrophonic-cyrenaic-two-drachmas:'\1015D';
+--greek-acrophonic-delphic-five-mnas:'\10173';
+--greek-acrophonic-epidaurean-five-hundred:'\1016C';
+--greek-acrophonic-epidaurean-two:'\1015B';
+--greek-acrophonic-epidaurean-two-drachmas:'\1015E';
+--greek-acrophonic-heraeum-one-plethron:'\10158';
+--greek-acrophonic-hermionian-fifty:'\10168';
+--greek-acrophonic-hermionian-one:'\1015A';
+--greek-acrophonic-hermionian-ten:'\10162';
+--greek-acrophonic-messenian-ten:'\10163';
+--greek-acrophonic-naxian-five-hundred:'\10170';
+--greek-acrophonic-stratian-fifty-mnas:'\10174';
+--greek-acrophonic-thespian-fifty:'\10169';
+--greek-acrophonic-thespian-five-hundred:'\1016E';
+--greek-acrophonic-thespian-five-thousand:'\10172';
+--greek-acrophonic-thespian-one:'\10159';
+--greek-acrophonic-thespian-one-hundred:'\1016A';
+--greek-acrophonic-thespian-one-thousand:'\10171';
+--greek-acrophonic-thespian-ten:'\10164';
+--greek-acrophonic-thespian-thirty:'\10165';
+--greek-acrophonic-thespian-three-hundred:'\1016B';
+--greek-acrophonic-thespian-two:'\1015C';
+--greek-acrophonic-troezenian-fifty:'\10166';
+--greek-acrophonic-troezenian-fifty-alternate-form:'\10167';
+--greek-acrophonic-troezenian-five:'\1015F';
+--greek-acrophonic-troezenian-five-hundred:'\1016D';
+--greek-acrophonic-troezenian-ten:'\10160';
+--greek-acrophonic-troezenian-ten-alternate-form:'\10161';
+--greek-aroura-sign:'\10187';
+--greek-artabe-sign:'\10186';
+--greek-drachma-sign:'\1017B';
+--greek-five-obols-sign:'\10180';
+--greek-four-obols-sign:'\1017F';
+--greek-gramma-sign:'\10188';
+--greek-indiction-sign:'\1018D';
+--greek-kyathos-base-sign:'\10182';
+--greek-litra-sign:'\10183';
+--greek-metretes-sign:'\10181';
+--greek-obol-sign:'\1017C';
+--greek-one-half-sign:'\10175';
+--greek-one-half-sign-alternate-form:'\10176';
+--greek-one-quarter-sign:'\1018B';
+--greek-ounkia-sign:'\10184';
+--greek-sinusoid-sign:'\1018C';
+--greek-talent-sign:'\1017A';
+--greek-three-obols-sign:'\1017E';
+--greek-three-quarters-sign:'\10178';
+--greek-tryblion-base-sign:'\10189';
+--greek-two-obols-sign:'\1017D';
+--greek-two-thirds-sign:'\10177';
+--greek-xestes-sign:'\10185';
+--greek-year-sign:'\10179';
+--greek-zero-sign:'\1018A';
+--nomisma-sign:'\1018E';
+}
+
+
+
+.greek-acrophonic-attic-fifty::before, .greek-acrophonic-attic-fifty-before::before{ content:var(--greek-acrophonic-attic-fifty)}
+.greek-acrophonic-attic-fifty-after::after{content:var(--greek-acrophonic-attic-fifty)}
+.greek-acrophonic-attic-fifty-both::after, .greek-acrophonic-attic-fifty-both::before {content:var(--greek-acrophonic-attic-fifty)}
+.greek-acrophonic-attic-fifty-list { list-style: var(--greek-acrophonic-attic-fifty)}
+
+
+
+.greek-acrophonic-attic-fifty-staters::before, .greek-acrophonic-attic-fifty-staters-before::before{ content:var(--greek-acrophonic-attic-fifty-staters)}
+.greek-acrophonic-attic-fifty-staters-after::after{content:var(--greek-acrophonic-attic-fifty-staters)}
+.greek-acrophonic-attic-fifty-staters-both::after, .greek-acrophonic-attic-fifty-staters-both::before {content:var(--greek-acrophonic-attic-fifty-staters)}
+.greek-acrophonic-attic-fifty-staters-list { list-style: var(--greek-acrophonic-attic-fifty-staters)}
+
+
+
+.greek-acrophonic-attic-fifty-talents::before, .greek-acrophonic-attic-fifty-talents-before::before{ content:var(--greek-acrophonic-attic-fifty-talents)}
+.greek-acrophonic-attic-fifty-talents-after::after{content:var(--greek-acrophonic-attic-fifty-talents)}
+.greek-acrophonic-attic-fifty-talents-both::after, .greek-acrophonic-attic-fifty-talents-both::before {content:var(--greek-acrophonic-attic-fifty-talents)}
+.greek-acrophonic-attic-fifty-talents-list { list-style: var(--greek-acrophonic-attic-fifty-talents)}
+
+
+
+.greek-acrophonic-attic-fifty-thousand::before, .greek-acrophonic-attic-fifty-thousand-before::before{ content:var(--greek-acrophonic-attic-fifty-thousand)}
+.greek-acrophonic-attic-fifty-thousand-after::after{content:var(--greek-acrophonic-attic-fifty-thousand)}
+.greek-acrophonic-attic-fifty-thousand-both::after, .greek-acrophonic-attic-fifty-thousand-both::before {content:var(--greek-acrophonic-attic-fifty-thousand)}
+.greek-acrophonic-attic-fifty-thousand-list { list-style: var(--greek-acrophonic-attic-fifty-thousand)}
+
+
+
+.greek-acrophonic-attic-fifty-thousand-staters::before, .greek-acrophonic-attic-fifty-thousand-staters-before::before{ content:var(--greek-acrophonic-attic-fifty-thousand-staters)}
+.greek-acrophonic-attic-fifty-thousand-staters-after::after{content:var(--greek-acrophonic-attic-fifty-thousand-staters)}
+.greek-acrophonic-attic-fifty-thousand-staters-both::after, .greek-acrophonic-attic-fifty-thousand-staters-both::before {content:var(--greek-acrophonic-attic-fifty-thousand-staters)}
+.greek-acrophonic-attic-fifty-thousand-staters-list { list-style: var(--greek-acrophonic-attic-fifty-thousand-staters)}
+
+
+
+.greek-acrophonic-attic-five::before, .greek-acrophonic-attic-five-before::before{ content:var(--greek-acrophonic-attic-five)}
+.greek-acrophonic-attic-five-after::after{content:var(--greek-acrophonic-attic-five)}
+.greek-acrophonic-attic-five-both::after, .greek-acrophonic-attic-five-both::before {content:var(--greek-acrophonic-attic-five)}
+.greek-acrophonic-attic-five-list { list-style: var(--greek-acrophonic-attic-five)}
+
+
+
+.greek-acrophonic-attic-five-hundred::before, .greek-acrophonic-attic-five-hundred-before::before{ content:var(--greek-acrophonic-attic-five-hundred)}
+.greek-acrophonic-attic-five-hundred-after::after{content:var(--greek-acrophonic-attic-five-hundred)}
+.greek-acrophonic-attic-five-hundred-both::after, .greek-acrophonic-attic-five-hundred-both::before {content:var(--greek-acrophonic-attic-five-hundred)}
+.greek-acrophonic-attic-five-hundred-list { list-style: var(--greek-acrophonic-attic-five-hundred)}
+
+
+
+.greek-acrophonic-attic-five-hundred-staters::before, .greek-acrophonic-attic-five-hundred-staters-before::before{ content:var(--greek-acrophonic-attic-five-hundred-staters)}
+.greek-acrophonic-attic-five-hundred-staters-after::after{content:var(--greek-acrophonic-attic-five-hundred-staters)}
+.greek-acrophonic-attic-five-hundred-staters-both::after, .greek-acrophonic-attic-five-hundred-staters-both::before {content:var(--greek-acrophonic-attic-five-hundred-staters)}
+.greek-acrophonic-attic-five-hundred-staters-list { list-style: var(--greek-acrophonic-attic-five-hundred-staters)}
+
+
+
+.greek-acrophonic-attic-five-hundred-talents::before, .greek-acrophonic-attic-five-hundred-talents-before::before{ content:var(--greek-acrophonic-attic-five-hundred-talents)}
+.greek-acrophonic-attic-five-hundred-talents-after::after{content:var(--greek-acrophonic-attic-five-hundred-talents)}
+.greek-acrophonic-attic-five-hundred-talents-both::after, .greek-acrophonic-attic-five-hundred-talents-both::before {content:var(--greek-acrophonic-attic-five-hundred-talents)}
+.greek-acrophonic-attic-five-hundred-talents-list { list-style: var(--greek-acrophonic-attic-five-hundred-talents)}
+
+
+
+.greek-acrophonic-attic-five-staters::before, .greek-acrophonic-attic-five-staters-before::before{ content:var(--greek-acrophonic-attic-five-staters)}
+.greek-acrophonic-attic-five-staters-after::after{content:var(--greek-acrophonic-attic-five-staters)}
+.greek-acrophonic-attic-five-staters-both::after, .greek-acrophonic-attic-five-staters-both::before {content:var(--greek-acrophonic-attic-five-staters)}
+.greek-acrophonic-attic-five-staters-list { list-style: var(--greek-acrophonic-attic-five-staters)}
+
+
+
+.greek-acrophonic-attic-five-talents::before, .greek-acrophonic-attic-five-talents-before::before{ content:var(--greek-acrophonic-attic-five-talents)}
+.greek-acrophonic-attic-five-talents-after::after{content:var(--greek-acrophonic-attic-five-talents)}
+.greek-acrophonic-attic-five-talents-both::after, .greek-acrophonic-attic-five-talents-both::before {content:var(--greek-acrophonic-attic-five-talents)}
+.greek-acrophonic-attic-five-talents-list { list-style: var(--greek-acrophonic-attic-five-talents)}
+
+
+
+.greek-acrophonic-attic-five-thousand::before, .greek-acrophonic-attic-five-thousand-before::before{ content:var(--greek-acrophonic-attic-five-thousand)}
+.greek-acrophonic-attic-five-thousand-after::after{content:var(--greek-acrophonic-attic-five-thousand)}
+.greek-acrophonic-attic-five-thousand-both::after, .greek-acrophonic-attic-five-thousand-both::before {content:var(--greek-acrophonic-attic-five-thousand)}
+.greek-acrophonic-attic-five-thousand-list { list-style: var(--greek-acrophonic-attic-five-thousand)}
+
+
+
+.greek-acrophonic-attic-five-thousand-talents::before, .greek-acrophonic-attic-five-thousand-talents-before::before{ content:var(--greek-acrophonic-attic-five-thousand-talents)}
+.greek-acrophonic-attic-five-thousand-talents-after::after{content:var(--greek-acrophonic-attic-five-thousand-talents)}
+.greek-acrophonic-attic-five-thousand-talents-both::after, .greek-acrophonic-attic-five-thousand-talents-both::before {content:var(--greek-acrophonic-attic-five-thousand-talents)}
+.greek-acrophonic-attic-five-thousand-talents-list { list-style: var(--greek-acrophonic-attic-five-thousand-talents)}
+
+
+
+.greek-acrophonic-attic-one-drachma::before, .greek-acrophonic-attic-one-drachma-before::before{ content:var(--greek-acrophonic-attic-one-drachma)}
+.greek-acrophonic-attic-one-drachma-after::after{content:var(--greek-acrophonic-attic-one-drachma)}
+.greek-acrophonic-attic-one-drachma-both::after, .greek-acrophonic-attic-one-drachma-both::before {content:var(--greek-acrophonic-attic-one-drachma)}
+.greek-acrophonic-attic-one-drachma-list { list-style: var(--greek-acrophonic-attic-one-drachma)}
+
+
+
+.greek-acrophonic-attic-one-half::before, .greek-acrophonic-attic-one-half-before::before{ content:var(--greek-acrophonic-attic-one-half)}
+.greek-acrophonic-attic-one-half-after::after{content:var(--greek-acrophonic-attic-one-half)}
+.greek-acrophonic-attic-one-half-both::after, .greek-acrophonic-attic-one-half-both::before {content:var(--greek-acrophonic-attic-one-half)}
+.greek-acrophonic-attic-one-half-list { list-style: var(--greek-acrophonic-attic-one-half)}
+
+
+
+.greek-acrophonic-attic-one-hundred-staters::before, .greek-acrophonic-attic-one-hundred-staters-before::before{ content:var(--greek-acrophonic-attic-one-hundred-staters)}
+.greek-acrophonic-attic-one-hundred-staters-after::after{content:var(--greek-acrophonic-attic-one-hundred-staters)}
+.greek-acrophonic-attic-one-hundred-staters-both::after, .greek-acrophonic-attic-one-hundred-staters-both::before {content:var(--greek-acrophonic-attic-one-hundred-staters)}
+.greek-acrophonic-attic-one-hundred-staters-list { list-style: var(--greek-acrophonic-attic-one-hundred-staters)}
+
+
+
+.greek-acrophonic-attic-one-hundred-talents::before, .greek-acrophonic-attic-one-hundred-talents-before::before{ content:var(--greek-acrophonic-attic-one-hundred-talents)}
+.greek-acrophonic-attic-one-hundred-talents-after::after{content:var(--greek-acrophonic-attic-one-hundred-talents)}
+.greek-acrophonic-attic-one-hundred-talents-both::after, .greek-acrophonic-attic-one-hundred-talents-both::before {content:var(--greek-acrophonic-attic-one-hundred-talents)}
+.greek-acrophonic-attic-one-hundred-talents-list { list-style: var(--greek-acrophonic-attic-one-hundred-talents)}
+
+
+
+.greek-acrophonic-attic-one-quarter::before, .greek-acrophonic-attic-one-quarter-before::before{ content:var(--greek-acrophonic-attic-one-quarter)}
+.greek-acrophonic-attic-one-quarter-after::after{content:var(--greek-acrophonic-attic-one-quarter)}
+.greek-acrophonic-attic-one-quarter-both::after, .greek-acrophonic-attic-one-quarter-both::before {content:var(--greek-acrophonic-attic-one-quarter)}
+.greek-acrophonic-attic-one-quarter-list { list-style: var(--greek-acrophonic-attic-one-quarter)}
+
+
+
+.greek-acrophonic-attic-one-thousand-staters::before, .greek-acrophonic-attic-one-thousand-staters-before::before{ content:var(--greek-acrophonic-attic-one-thousand-staters)}
+.greek-acrophonic-attic-one-thousand-staters-after::after{content:var(--greek-acrophonic-attic-one-thousand-staters)}
+.greek-acrophonic-attic-one-thousand-staters-both::after, .greek-acrophonic-attic-one-thousand-staters-both::before {content:var(--greek-acrophonic-attic-one-thousand-staters)}
+.greek-acrophonic-attic-one-thousand-staters-list { list-style: var(--greek-acrophonic-attic-one-thousand-staters)}
+
+
+
+.greek-acrophonic-attic-one-thousand-talents::before, .greek-acrophonic-attic-one-thousand-talents-before::before{ content:var(--greek-acrophonic-attic-one-thousand-talents)}
+.greek-acrophonic-attic-one-thousand-talents-after::after{content:var(--greek-acrophonic-attic-one-thousand-talents)}
+.greek-acrophonic-attic-one-thousand-talents-both::after, .greek-acrophonic-attic-one-thousand-talents-both::before {content:var(--greek-acrophonic-attic-one-thousand-talents)}
+.greek-acrophonic-attic-one-thousand-talents-list { list-style: var(--greek-acrophonic-attic-one-thousand-talents)}
+
+
+
+.greek-acrophonic-attic-ten-mnas::before, .greek-acrophonic-attic-ten-mnas-before::before{ content:var(--greek-acrophonic-attic-ten-mnas)}
+.greek-acrophonic-attic-ten-mnas-after::after{content:var(--greek-acrophonic-attic-ten-mnas)}
+.greek-acrophonic-attic-ten-mnas-both::after, .greek-acrophonic-attic-ten-mnas-both::before {content:var(--greek-acrophonic-attic-ten-mnas)}
+.greek-acrophonic-attic-ten-mnas-list { list-style: var(--greek-acrophonic-attic-ten-mnas)}
+
+
+
+.greek-acrophonic-attic-ten-staters::before, .greek-acrophonic-attic-ten-staters-before::before{ content:var(--greek-acrophonic-attic-ten-staters)}
+.greek-acrophonic-attic-ten-staters-after::after{content:var(--greek-acrophonic-attic-ten-staters)}
+.greek-acrophonic-attic-ten-staters-both::after, .greek-acrophonic-attic-ten-staters-both::before {content:var(--greek-acrophonic-attic-ten-staters)}
+.greek-acrophonic-attic-ten-staters-list { list-style: var(--greek-acrophonic-attic-ten-staters)}
+
+
+
+.greek-acrophonic-attic-ten-talents::before, .greek-acrophonic-attic-ten-talents-before::before{ content:var(--greek-acrophonic-attic-ten-talents)}
+.greek-acrophonic-attic-ten-talents-after::after{content:var(--greek-acrophonic-attic-ten-talents)}
+.greek-acrophonic-attic-ten-talents-both::after, .greek-acrophonic-attic-ten-talents-both::before {content:var(--greek-acrophonic-attic-ten-talents)}
+.greek-acrophonic-attic-ten-talents-list { list-style: var(--greek-acrophonic-attic-ten-talents)}
+
+
+
+.greek-acrophonic-attic-ten-thousand-staters::before, .greek-acrophonic-attic-ten-thousand-staters-before::before{ content:var(--greek-acrophonic-attic-ten-thousand-staters)}
+.greek-acrophonic-attic-ten-thousand-staters-after::after{content:var(--greek-acrophonic-attic-ten-thousand-staters)}
+.greek-acrophonic-attic-ten-thousand-staters-both::after, .greek-acrophonic-attic-ten-thousand-staters-both::before {content:var(--greek-acrophonic-attic-ten-thousand-staters)}
+.greek-acrophonic-attic-ten-thousand-staters-list { list-style: var(--greek-acrophonic-attic-ten-thousand-staters)}
+
+
+
+.greek-acrophonic-carystian-five-hundred::before, .greek-acrophonic-carystian-five-hundred-before::before{ content:var(--greek-acrophonic-carystian-five-hundred)}
+.greek-acrophonic-carystian-five-hundred-after::after{content:var(--greek-acrophonic-carystian-five-hundred)}
+.greek-acrophonic-carystian-five-hundred-both::after, .greek-acrophonic-carystian-five-hundred-both::before {content:var(--greek-acrophonic-carystian-five-hundred)}
+.greek-acrophonic-carystian-five-hundred-list { list-style: var(--greek-acrophonic-carystian-five-hundred)}
+
+
+
+.greek-acrophonic-cyrenaic-two-drachmas::before, .greek-acrophonic-cyrenaic-two-drachmas-before::before{ content:var(--greek-acrophonic-cyrenaic-two-drachmas)}
+.greek-acrophonic-cyrenaic-two-drachmas-after::after{content:var(--greek-acrophonic-cyrenaic-two-drachmas)}
+.greek-acrophonic-cyrenaic-two-drachmas-both::after, .greek-acrophonic-cyrenaic-two-drachmas-both::before {content:var(--greek-acrophonic-cyrenaic-two-drachmas)}
+.greek-acrophonic-cyrenaic-two-drachmas-list { list-style: var(--greek-acrophonic-cyrenaic-two-drachmas)}
+
+
+
+.greek-acrophonic-delphic-five-mnas::before, .greek-acrophonic-delphic-five-mnas-before::before{ content:var(--greek-acrophonic-delphic-five-mnas)}
+.greek-acrophonic-delphic-five-mnas-after::after{content:var(--greek-acrophonic-delphic-five-mnas)}
+.greek-acrophonic-delphic-five-mnas-both::after, .greek-acrophonic-delphic-five-mnas-both::before {content:var(--greek-acrophonic-delphic-five-mnas)}
+.greek-acrophonic-delphic-five-mnas-list { list-style: var(--greek-acrophonic-delphic-five-mnas)}
+
+
+
+.greek-acrophonic-epidaurean-five-hundred::before, .greek-acrophonic-epidaurean-five-hundred-before::before{ content:var(--greek-acrophonic-epidaurean-five-hundred)}
+.greek-acrophonic-epidaurean-five-hundred-after::after{content:var(--greek-acrophonic-epidaurean-five-hundred)}
+.greek-acrophonic-epidaurean-five-hundred-both::after, .greek-acrophonic-epidaurean-five-hundred-both::before {content:var(--greek-acrophonic-epidaurean-five-hundred)}
+.greek-acrophonic-epidaurean-five-hundred-list { list-style: var(--greek-acrophonic-epidaurean-five-hundred)}
+
+
+
+.greek-acrophonic-epidaurean-two::before, .greek-acrophonic-epidaurean-two-before::before{ content:var(--greek-acrophonic-epidaurean-two)}
+.greek-acrophonic-epidaurean-two-after::after{content:var(--greek-acrophonic-epidaurean-two)}
+.greek-acrophonic-epidaurean-two-both::after, .greek-acrophonic-epidaurean-two-both::before {content:var(--greek-acrophonic-epidaurean-two)}
+.greek-acrophonic-epidaurean-two-list { list-style: var(--greek-acrophonic-epidaurean-two)}
+
+
+
+.greek-acrophonic-epidaurean-two-drachmas::before, .greek-acrophonic-epidaurean-two-drachmas-before::before{ content:var(--greek-acrophonic-epidaurean-two-drachmas)}
+.greek-acrophonic-epidaurean-two-drachmas-after::after{content:var(--greek-acrophonic-epidaurean-two-drachmas)}
+.greek-acrophonic-epidaurean-two-drachmas-both::after, .greek-acrophonic-epidaurean-two-drachmas-both::before {content:var(--greek-acrophonic-epidaurean-two-drachmas)}
+.greek-acrophonic-epidaurean-two-drachmas-list { list-style: var(--greek-acrophonic-epidaurean-two-drachmas)}
+
+
+
+.greek-acrophonic-heraeum-one-plethron::before, .greek-acrophonic-heraeum-one-plethron-before::before{ content:var(--greek-acrophonic-heraeum-one-plethron)}
+.greek-acrophonic-heraeum-one-plethron-after::after{content:var(--greek-acrophonic-heraeum-one-plethron)}
+.greek-acrophonic-heraeum-one-plethron-both::after, .greek-acrophonic-heraeum-one-plethron-both::before {content:var(--greek-acrophonic-heraeum-one-plethron)}
+.greek-acrophonic-heraeum-one-plethron-list { list-style: var(--greek-acrophonic-heraeum-one-plethron)}
+
+
+
+.greek-acrophonic-hermionian-fifty::before, .greek-acrophonic-hermionian-fifty-before::before{ content:var(--greek-acrophonic-hermionian-fifty)}
+.greek-acrophonic-hermionian-fifty-after::after{content:var(--greek-acrophonic-hermionian-fifty)}
+.greek-acrophonic-hermionian-fifty-both::after, .greek-acrophonic-hermionian-fifty-both::before {content:var(--greek-acrophonic-hermionian-fifty)}
+.greek-acrophonic-hermionian-fifty-list { list-style: var(--greek-acrophonic-hermionian-fifty)}
+
+
+
+.greek-acrophonic-hermionian-one::before, .greek-acrophonic-hermionian-one-before::before{ content:var(--greek-acrophonic-hermionian-one)}
+.greek-acrophonic-hermionian-one-after::after{content:var(--greek-acrophonic-hermionian-one)}
+.greek-acrophonic-hermionian-one-both::after, .greek-acrophonic-hermionian-one-both::before {content:var(--greek-acrophonic-hermionian-one)}
+.greek-acrophonic-hermionian-one-list { list-style: var(--greek-acrophonic-hermionian-one)}
+
+
+
+.greek-acrophonic-hermionian-ten::before, .greek-acrophonic-hermionian-ten-before::before{ content:var(--greek-acrophonic-hermionian-ten)}
+.greek-acrophonic-hermionian-ten-after::after{content:var(--greek-acrophonic-hermionian-ten)}
+.greek-acrophonic-hermionian-ten-both::after, .greek-acrophonic-hermionian-ten-both::before {content:var(--greek-acrophonic-hermionian-ten)}
+.greek-acrophonic-hermionian-ten-list { list-style: var(--greek-acrophonic-hermionian-ten)}
+
+
+
+.greek-acrophonic-messenian-ten::before, .greek-acrophonic-messenian-ten-before::before{ content:var(--greek-acrophonic-messenian-ten)}
+.greek-acrophonic-messenian-ten-after::after{content:var(--greek-acrophonic-messenian-ten)}
+.greek-acrophonic-messenian-ten-both::after, .greek-acrophonic-messenian-ten-both::before {content:var(--greek-acrophonic-messenian-ten)}
+.greek-acrophonic-messenian-ten-list { list-style: var(--greek-acrophonic-messenian-ten)}
+
+
+
+.greek-acrophonic-naxian-five-hundred::before, .greek-acrophonic-naxian-five-hundred-before::before{ content:var(--greek-acrophonic-naxian-five-hundred)}
+.greek-acrophonic-naxian-five-hundred-after::after{content:var(--greek-acrophonic-naxian-five-hundred)}
+.greek-acrophonic-naxian-five-hundred-both::after, .greek-acrophonic-naxian-five-hundred-both::before {content:var(--greek-acrophonic-naxian-five-hundred)}
+.greek-acrophonic-naxian-five-hundred-list { list-style: var(--greek-acrophonic-naxian-five-hundred)}
+
+
+
+.greek-acrophonic-stratian-fifty-mnas::before, .greek-acrophonic-stratian-fifty-mnas-before::before{ content:var(--greek-acrophonic-stratian-fifty-mnas)}
+.greek-acrophonic-stratian-fifty-mnas-after::after{content:var(--greek-acrophonic-stratian-fifty-mnas)}
+.greek-acrophonic-stratian-fifty-mnas-both::after, .greek-acrophonic-stratian-fifty-mnas-both::before {content:var(--greek-acrophonic-stratian-fifty-mnas)}
+.greek-acrophonic-stratian-fifty-mnas-list { list-style: var(--greek-acrophonic-stratian-fifty-mnas)}
+
+
+
+.greek-acrophonic-thespian-fifty::before, .greek-acrophonic-thespian-fifty-before::before{ content:var(--greek-acrophonic-thespian-fifty)}
+.greek-acrophonic-thespian-fifty-after::after{content:var(--greek-acrophonic-thespian-fifty)}
+.greek-acrophonic-thespian-fifty-both::after, .greek-acrophonic-thespian-fifty-both::before {content:var(--greek-acrophonic-thespian-fifty)}
+.greek-acrophonic-thespian-fifty-list { list-style: var(--greek-acrophonic-thespian-fifty)}
+
+
+
+.greek-acrophonic-thespian-five-hundred::before, .greek-acrophonic-thespian-five-hundred-before::before{ content:var(--greek-acrophonic-thespian-five-hundred)}
+.greek-acrophonic-thespian-five-hundred-after::after{content:var(--greek-acrophonic-thespian-five-hundred)}
+.greek-acrophonic-thespian-five-hundred-both::after, .greek-acrophonic-thespian-five-hundred-both::before {content:var(--greek-acrophonic-thespian-five-hundred)}
+.greek-acrophonic-thespian-five-hundred-list { list-style: var(--greek-acrophonic-thespian-five-hundred)}
+
+
+
+.greek-acrophonic-thespian-five-thousand::before, .greek-acrophonic-thespian-five-thousand-before::before{ content:var(--greek-acrophonic-thespian-five-thousand)}
+.greek-acrophonic-thespian-five-thousand-after::after{content:var(--greek-acrophonic-thespian-five-thousand)}
+.greek-acrophonic-thespian-five-thousand-both::after, .greek-acrophonic-thespian-five-thousand-both::before {content:var(--greek-acrophonic-thespian-five-thousand)}
+.greek-acrophonic-thespian-five-thousand-list { list-style: var(--greek-acrophonic-thespian-five-thousand)}
+
+
+
+.greek-acrophonic-thespian-one::before, .greek-acrophonic-thespian-one-before::before{ content:var(--greek-acrophonic-thespian-one)}
+.greek-acrophonic-thespian-one-after::after{content:var(--greek-acrophonic-thespian-one)}
+.greek-acrophonic-thespian-one-both::after, .greek-acrophonic-thespian-one-both::before {content:var(--greek-acrophonic-thespian-one)}
+.greek-acrophonic-thespian-one-list { list-style: var(--greek-acrophonic-thespian-one)}
+
+
+
+.greek-acrophonic-thespian-one-hundred::before, .greek-acrophonic-thespian-one-hundred-before::before{ content:var(--greek-acrophonic-thespian-one-hundred)}
+.greek-acrophonic-thespian-one-hundred-after::after{content:var(--greek-acrophonic-thespian-one-hundred)}
+.greek-acrophonic-thespian-one-hundred-both::after, .greek-acrophonic-thespian-one-hundred-both::before {content:var(--greek-acrophonic-thespian-one-hundred)}
+.greek-acrophonic-thespian-one-hundred-list { list-style: var(--greek-acrophonic-thespian-one-hundred)}
+
+
+
+.greek-acrophonic-thespian-one-thousand::before, .greek-acrophonic-thespian-one-thousand-before::before{ content:var(--greek-acrophonic-thespian-one-thousand)}
+.greek-acrophonic-thespian-one-thousand-after::after{content:var(--greek-acrophonic-thespian-one-thousand)}
+.greek-acrophonic-thespian-one-thousand-both::after, .greek-acrophonic-thespian-one-thousand-both::before {content:var(--greek-acrophonic-thespian-one-thousand)}
+.greek-acrophonic-thespian-one-thousand-list { list-style: var(--greek-acrophonic-thespian-one-thousand)}
+
+
+
+.greek-acrophonic-thespian-ten::before, .greek-acrophonic-thespian-ten-before::before{ content:var(--greek-acrophonic-thespian-ten)}
+.greek-acrophonic-thespian-ten-after::after{content:var(--greek-acrophonic-thespian-ten)}
+.greek-acrophonic-thespian-ten-both::after, .greek-acrophonic-thespian-ten-both::before {content:var(--greek-acrophonic-thespian-ten)}
+.greek-acrophonic-thespian-ten-list { list-style: var(--greek-acrophonic-thespian-ten)}
+
+
+
+.greek-acrophonic-thespian-thirty::before, .greek-acrophonic-thespian-thirty-before::before{ content:var(--greek-acrophonic-thespian-thirty)}
+.greek-acrophonic-thespian-thirty-after::after{content:var(--greek-acrophonic-thespian-thirty)}
+.greek-acrophonic-thespian-thirty-both::after, .greek-acrophonic-thespian-thirty-both::before {content:var(--greek-acrophonic-thespian-thirty)}
+.greek-acrophonic-thespian-thirty-list { list-style: var(--greek-acrophonic-thespian-thirty)}
+
+
+
+.greek-acrophonic-thespian-three-hundred::before, .greek-acrophonic-thespian-three-hundred-before::before{ content:var(--greek-acrophonic-thespian-three-hundred)}
+.greek-acrophonic-thespian-three-hundred-after::after{content:var(--greek-acrophonic-thespian-three-hundred)}
+.greek-acrophonic-thespian-three-hundred-both::after, .greek-acrophonic-thespian-three-hundred-both::before {content:var(--greek-acrophonic-thespian-three-hundred)}
+.greek-acrophonic-thespian-three-hundred-list { list-style: var(--greek-acrophonic-thespian-three-hundred)}
+
+
+
+.greek-acrophonic-thespian-two::before, .greek-acrophonic-thespian-two-before::before{ content:var(--greek-acrophonic-thespian-two)}
+.greek-acrophonic-thespian-two-after::after{content:var(--greek-acrophonic-thespian-two)}
+.greek-acrophonic-thespian-two-both::after, .greek-acrophonic-thespian-two-both::before {content:var(--greek-acrophonic-thespian-two)}
+.greek-acrophonic-thespian-two-list { list-style: var(--greek-acrophonic-thespian-two)}
+
+
+
+.greek-acrophonic-troezenian-fifty::before, .greek-acrophonic-troezenian-fifty-before::before{ content:var(--greek-acrophonic-troezenian-fifty)}
+.greek-acrophonic-troezenian-fifty-after::after{content:var(--greek-acrophonic-troezenian-fifty)}
+.greek-acrophonic-troezenian-fifty-both::after, .greek-acrophonic-troezenian-fifty-both::before {content:var(--greek-acrophonic-troezenian-fifty)}
+.greek-acrophonic-troezenian-fifty-list { list-style: var(--greek-acrophonic-troezenian-fifty)}
+
+
+
+.greek-acrophonic-troezenian-fifty-alternate-form::before, .greek-acrophonic-troezenian-fifty-alternate-form-before::before{ content:var(--greek-acrophonic-troezenian-fifty-alternate-form)}
+.greek-acrophonic-troezenian-fifty-alternate-form-after::after{content:var(--greek-acrophonic-troezenian-fifty-alternate-form)}
+.greek-acrophonic-troezenian-fifty-alternate-form-both::after, .greek-acrophonic-troezenian-fifty-alternate-form-both::before {content:var(--greek-acrophonic-troezenian-fifty-alternate-form)}
+.greek-acrophonic-troezenian-fifty-alternate-form-list { list-style: var(--greek-acrophonic-troezenian-fifty-alternate-form)}
+
+
+
+.greek-acrophonic-troezenian-five::before, .greek-acrophonic-troezenian-five-before::before{ content:var(--greek-acrophonic-troezenian-five)}
+.greek-acrophonic-troezenian-five-after::after{content:var(--greek-acrophonic-troezenian-five)}
+.greek-acrophonic-troezenian-five-both::after, .greek-acrophonic-troezenian-five-both::before {content:var(--greek-acrophonic-troezenian-five)}
+.greek-acrophonic-troezenian-five-list { list-style: var(--greek-acrophonic-troezenian-five)}
+
+
+
+.greek-acrophonic-troezenian-five-hundred::before, .greek-acrophonic-troezenian-five-hundred-before::before{ content:var(--greek-acrophonic-troezenian-five-hundred)}
+.greek-acrophonic-troezenian-five-hundred-after::after{content:var(--greek-acrophonic-troezenian-five-hundred)}
+.greek-acrophonic-troezenian-five-hundred-both::after, .greek-acrophonic-troezenian-five-hundred-both::before {content:var(--greek-acrophonic-troezenian-five-hundred)}
+.greek-acrophonic-troezenian-five-hundred-list { list-style: var(--greek-acrophonic-troezenian-five-hundred)}
+
+
+
+.greek-acrophonic-troezenian-ten::before, .greek-acrophonic-troezenian-ten-before::before{ content:var(--greek-acrophonic-troezenian-ten)}
+.greek-acrophonic-troezenian-ten-after::after{content:var(--greek-acrophonic-troezenian-ten)}
+.greek-acrophonic-troezenian-ten-both::after, .greek-acrophonic-troezenian-ten-both::before {content:var(--greek-acrophonic-troezenian-ten)}
+.greek-acrophonic-troezenian-ten-list { list-style: var(--greek-acrophonic-troezenian-ten)}
+
+
+
+.greek-acrophonic-troezenian-ten-alternate-form::before, .greek-acrophonic-troezenian-ten-alternate-form-before::before{ content:var(--greek-acrophonic-troezenian-ten-alternate-form)}
+.greek-acrophonic-troezenian-ten-alternate-form-after::after{content:var(--greek-acrophonic-troezenian-ten-alternate-form)}
+.greek-acrophonic-troezenian-ten-alternate-form-both::after, .greek-acrophonic-troezenian-ten-alternate-form-both::before {content:var(--greek-acrophonic-troezenian-ten-alternate-form)}
+.greek-acrophonic-troezenian-ten-alternate-form-list { list-style: var(--greek-acrophonic-troezenian-ten-alternate-form)}
+
+
+
+.greek-aroura-sign::before, .greek-aroura-sign-before::before{ content:var(--greek-aroura-sign)}
+.greek-aroura-sign-after::after{content:var(--greek-aroura-sign)}
+.greek-aroura-sign-both::after, .greek-aroura-sign-both::before {content:var(--greek-aroura-sign)}
+.greek-aroura-sign-list { list-style: var(--greek-aroura-sign)}
+
+
+
+.greek-artabe-sign::before, .greek-artabe-sign-before::before{ content:var(--greek-artabe-sign)}
+.greek-artabe-sign-after::after{content:var(--greek-artabe-sign)}
+.greek-artabe-sign-both::after, .greek-artabe-sign-both::before {content:var(--greek-artabe-sign)}
+.greek-artabe-sign-list { list-style: var(--greek-artabe-sign)}
+
+
+
+.greek-drachma-sign::before, .greek-drachma-sign-before::before{ content:var(--greek-drachma-sign)}
+.greek-drachma-sign-after::after{content:var(--greek-drachma-sign)}
+.greek-drachma-sign-both::after, .greek-drachma-sign-both::before {content:var(--greek-drachma-sign)}
+.greek-drachma-sign-list { list-style: var(--greek-drachma-sign)}
+
+
+
+.greek-five-obols-sign::before, .greek-five-obols-sign-before::before{ content:var(--greek-five-obols-sign)}
+.greek-five-obols-sign-after::after{content:var(--greek-five-obols-sign)}
+.greek-five-obols-sign-both::after, .greek-five-obols-sign-both::before {content:var(--greek-five-obols-sign)}
+.greek-five-obols-sign-list { list-style: var(--greek-five-obols-sign)}
+
+
+
+.greek-four-obols-sign::before, .greek-four-obols-sign-before::before{ content:var(--greek-four-obols-sign)}
+.greek-four-obols-sign-after::after{content:var(--greek-four-obols-sign)}
+.greek-four-obols-sign-both::after, .greek-four-obols-sign-both::before {content:var(--greek-four-obols-sign)}
+.greek-four-obols-sign-list { list-style: var(--greek-four-obols-sign)}
+
+
+
+.greek-gramma-sign::before, .greek-gramma-sign-before::before{ content:var(--greek-gramma-sign)}
+.greek-gramma-sign-after::after{content:var(--greek-gramma-sign)}
+.greek-gramma-sign-both::after, .greek-gramma-sign-both::before {content:var(--greek-gramma-sign)}
+.greek-gramma-sign-list { list-style: var(--greek-gramma-sign)}
+
+
+
+.greek-indiction-sign::before, .greek-indiction-sign-before::before{ content:var(--greek-indiction-sign)}
+.greek-indiction-sign-after::after{content:var(--greek-indiction-sign)}
+.greek-indiction-sign-both::after, .greek-indiction-sign-both::before {content:var(--greek-indiction-sign)}
+.greek-indiction-sign-list { list-style: var(--greek-indiction-sign)}
+
+
+
+.greek-kyathos-base-sign::before, .greek-kyathos-base-sign-before::before{ content:var(--greek-kyathos-base-sign)}
+.greek-kyathos-base-sign-after::after{content:var(--greek-kyathos-base-sign)}
+.greek-kyathos-base-sign-both::after, .greek-kyathos-base-sign-both::before {content:var(--greek-kyathos-base-sign)}
+.greek-kyathos-base-sign-list { list-style: var(--greek-kyathos-base-sign)}
+
+
+
+.greek-litra-sign::before, .greek-litra-sign-before::before{ content:var(--greek-litra-sign)}
+.greek-litra-sign-after::after{content:var(--greek-litra-sign)}
+.greek-litra-sign-both::after, .greek-litra-sign-both::before {content:var(--greek-litra-sign)}
+.greek-litra-sign-list { list-style: var(--greek-litra-sign)}
+
+
+
+.greek-metretes-sign::before, .greek-metretes-sign-before::before{ content:var(--greek-metretes-sign)}
+.greek-metretes-sign-after::after{content:var(--greek-metretes-sign)}
+.greek-metretes-sign-both::after, .greek-metretes-sign-both::before {content:var(--greek-metretes-sign)}
+.greek-metretes-sign-list { list-style: var(--greek-metretes-sign)}
+
+
+
+.greek-obol-sign::before, .greek-obol-sign-before::before{ content:var(--greek-obol-sign)}
+.greek-obol-sign-after::after{content:var(--greek-obol-sign)}
+.greek-obol-sign-both::after, .greek-obol-sign-both::before {content:var(--greek-obol-sign)}
+.greek-obol-sign-list { list-style: var(--greek-obol-sign)}
+
+
+
+.greek-one-half-sign::before, .greek-one-half-sign-before::before{ content:var(--greek-one-half-sign)}
+.greek-one-half-sign-after::after{content:var(--greek-one-half-sign)}
+.greek-one-half-sign-both::after, .greek-one-half-sign-both::before {content:var(--greek-one-half-sign)}
+.greek-one-half-sign-list { list-style: var(--greek-one-half-sign)}
+
+
+
+.greek-one-half-sign-alternate-form::before, .greek-one-half-sign-alternate-form-before::before{ content:var(--greek-one-half-sign-alternate-form)}
+.greek-one-half-sign-alternate-form-after::after{content:var(--greek-one-half-sign-alternate-form)}
+.greek-one-half-sign-alternate-form-both::after, .greek-one-half-sign-alternate-form-both::before {content:var(--greek-one-half-sign-alternate-form)}
+.greek-one-half-sign-alternate-form-list { list-style: var(--greek-one-half-sign-alternate-form)}
+
+
+
+.greek-one-quarter-sign::before, .greek-one-quarter-sign-before::before{ content:var(--greek-one-quarter-sign)}
+.greek-one-quarter-sign-after::after{content:var(--greek-one-quarter-sign)}
+.greek-one-quarter-sign-both::after, .greek-one-quarter-sign-both::before {content:var(--greek-one-quarter-sign)}
+.greek-one-quarter-sign-list { list-style: var(--greek-one-quarter-sign)}
+
+
+
+.greek-ounkia-sign::before, .greek-ounkia-sign-before::before{ content:var(--greek-ounkia-sign)}
+.greek-ounkia-sign-after::after{content:var(--greek-ounkia-sign)}
+.greek-ounkia-sign-both::after, .greek-ounkia-sign-both::before {content:var(--greek-ounkia-sign)}
+.greek-ounkia-sign-list { list-style: var(--greek-ounkia-sign)}
+
+
+
+.greek-sinusoid-sign::before, .greek-sinusoid-sign-before::before{ content:var(--greek-sinusoid-sign)}
+.greek-sinusoid-sign-after::after{content:var(--greek-sinusoid-sign)}
+.greek-sinusoid-sign-both::after, .greek-sinusoid-sign-both::before {content:var(--greek-sinusoid-sign)}
+.greek-sinusoid-sign-list { list-style: var(--greek-sinusoid-sign)}
+
+
+
+.greek-talent-sign::before, .greek-talent-sign-before::before{ content:var(--greek-talent-sign)}
+.greek-talent-sign-after::after{content:var(--greek-talent-sign)}
+.greek-talent-sign-both::after, .greek-talent-sign-both::before {content:var(--greek-talent-sign)}
+.greek-talent-sign-list { list-style: var(--greek-talent-sign)}
+
+
+
+.greek-three-obols-sign::before, .greek-three-obols-sign-before::before{ content:var(--greek-three-obols-sign)}
+.greek-three-obols-sign-after::after{content:var(--greek-three-obols-sign)}
+.greek-three-obols-sign-both::after, .greek-three-obols-sign-both::before {content:var(--greek-three-obols-sign)}
+.greek-three-obols-sign-list { list-style: var(--greek-three-obols-sign)}
+
+
+
+.greek-three-quarters-sign::before, .greek-three-quarters-sign-before::before{ content:var(--greek-three-quarters-sign)}
+.greek-three-quarters-sign-after::after{content:var(--greek-three-quarters-sign)}
+.greek-three-quarters-sign-both::after, .greek-three-quarters-sign-both::before {content:var(--greek-three-quarters-sign)}
+.greek-three-quarters-sign-list { list-style: var(--greek-three-quarters-sign)}
+
+
+
+.greek-tryblion-base-sign::before, .greek-tryblion-base-sign-before::before{ content:var(--greek-tryblion-base-sign)}
+.greek-tryblion-base-sign-after::after{content:var(--greek-tryblion-base-sign)}
+.greek-tryblion-base-sign-both::after, .greek-tryblion-base-sign-both::before {content:var(--greek-tryblion-base-sign)}
+.greek-tryblion-base-sign-list { list-style: var(--greek-tryblion-base-sign)}
+
+
+
+.greek-two-obols-sign::before, .greek-two-obols-sign-before::before{ content:var(--greek-two-obols-sign)}
+.greek-two-obols-sign-after::after{content:var(--greek-two-obols-sign)}
+.greek-two-obols-sign-both::after, .greek-two-obols-sign-both::before {content:var(--greek-two-obols-sign)}
+.greek-two-obols-sign-list { list-style: var(--greek-two-obols-sign)}
+
+
+
+.greek-two-thirds-sign::before, .greek-two-thirds-sign-before::before{ content:var(--greek-two-thirds-sign)}
+.greek-two-thirds-sign-after::after{content:var(--greek-two-thirds-sign)}
+.greek-two-thirds-sign-both::after, .greek-two-thirds-sign-both::before {content:var(--greek-two-thirds-sign)}
+.greek-two-thirds-sign-list { list-style: var(--greek-two-thirds-sign)}
+
+
+
+.greek-xestes-sign::before, .greek-xestes-sign-before::before{ content:var(--greek-xestes-sign)}
+.greek-xestes-sign-after::after{content:var(--greek-xestes-sign)}
+.greek-xestes-sign-both::after, .greek-xestes-sign-both::before {content:var(--greek-xestes-sign)}
+.greek-xestes-sign-list { list-style: var(--greek-xestes-sign)}
+
+
+
+.greek-year-sign::before, .greek-year-sign-before::before{ content:var(--greek-year-sign)}
+.greek-year-sign-after::after{content:var(--greek-year-sign)}
+.greek-year-sign-both::after, .greek-year-sign-both::before {content:var(--greek-year-sign)}
+.greek-year-sign-list { list-style: var(--greek-year-sign)}
+
+
+
+.greek-zero-sign::before, .greek-zero-sign-before::before{ content:var(--greek-zero-sign)}
+.greek-zero-sign-after::after{content:var(--greek-zero-sign)}
+.greek-zero-sign-both::after, .greek-zero-sign-both::before {content:var(--greek-zero-sign)}
+.greek-zero-sign-list { list-style: var(--greek-zero-sign)}
+
+
+
+.nomisma-sign::before, .nomisma-sign-before::before{ content:var(--nomisma-sign)}
+.nomisma-sign-after::after{content:var(--nomisma-sign)}
+.nomisma-sign-both::after, .nomisma-sign-both::before {content:var(--nomisma-sign)}
+.nomisma-sign-list { list-style: var(--nomisma-sign)}
+}

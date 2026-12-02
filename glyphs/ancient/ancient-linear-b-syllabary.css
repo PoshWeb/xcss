@@ -1,0 +1,708 @@
+@layer linear-b-syllabary {
+:root {
+--linear-b-syllable-b001-da:'\10005';
+--linear-b-syllable-b002-ro:'\1002B';
+--linear-b-syllable-b003-pa:'\1001E';
+--linear-b-syllable-b004-te:'\10033';
+--linear-b-syllable-b005-to:'\10035';
+--linear-b-syllable-b006-na:'\10019';
+--linear-b-syllable-b007-di:'\10007';
+--linear-b-syllable-b008-a:'\10000';
+--linear-b-syllable-b009-se:'\1002E';
+--linear-b-syllable-b010-u:'\10004';
+--linear-b-syllable-b011-po:'\10021';
+--linear-b-syllable-b012-so:'\10030';
+--linear-b-syllable-b013-me:'\10015';
+--linear-b-syllable-b014-do:'\10008';
+--linear-b-syllable-b015-mo:'\10017';
+--linear-b-syllable-b016-qa:'\10023';
+--linear-b-syllable-b017-za:'\1003C';
+--linear-b-syllable-b020-zo:'\1003F';
+--linear-b-syllable-b021-qi:'\10025';
+--linear-b-syllable-b023-mu:'\10018';
+--linear-b-syllable-b024-ne:'\1001A';
+--linear-b-syllable-b025-a2:'\10040';
+--linear-b-syllable-b026-ru:'\1002C';
+--linear-b-syllable-b027-re:'\10029';
+--linear-b-syllable-b028-i:'\10002';
+--linear-b-syllable-b029-pu2:'\10046';
+--linear-b-syllable-b030-ni:'\1001B';
+--linear-b-syllable-b031-sa:'\1002D';
+--linear-b-syllable-b032-qo:'\10026';
+--linear-b-syllable-b033-ra3:'\10049';
+--linear-b-syllable-b036-jo:'\1000D';
+--linear-b-syllable-b037-ti:'\10034';
+--linear-b-syllable-b038-e:'\10001';
+--linear-b-syllable-b039-pi:'\10020';
+--linear-b-syllable-b040-wi:'\10039';
+--linear-b-syllable-b041-si:'\1002F';
+--linear-b-syllable-b042-wo:'\1003A';
+--linear-b-syllable-b043-a3:'\10041';
+--linear-b-syllable-b044-ke:'\10010';
+--linear-b-syllable-b045-de:'\10006';
+--linear-b-syllable-b046-je:'\1000B';
+--linear-b-syllable-b048-nwa:'\10045';
+--linear-b-syllable-b050-pu:'\10022';
+--linear-b-syllable-b051-du:'\10009';
+--linear-b-syllable-b052-no:'\1001C';
+--linear-b-syllable-b053-ri:'\1002A';
+--linear-b-syllable-b054-wa:'\10037';
+--linear-b-syllable-b055-nu:'\1001D';
+--linear-b-syllable-b057-ja:'\1000A';
+--linear-b-syllable-b058-su:'\10031';
+--linear-b-syllable-b059-ta:'\10032';
+--linear-b-syllable-b060-ra:'\10028';
+--linear-b-syllable-b061-o:'\10003';
+--linear-b-syllable-b062-pte:'\10047';
+--linear-b-syllable-b065-ju:'\1000E';
+--linear-b-syllable-b066-ta2:'\1004B';
+--linear-b-syllable-b067-ki:'\10011';
+--linear-b-syllable-b068-ro2:'\1004A';
+--linear-b-syllable-b069-tu:'\10036';
+--linear-b-syllable-b070-ko:'\10012';
+--linear-b-syllable-b071-dwe:'\10043';
+--linear-b-syllable-b072-pe:'\1001F';
+--linear-b-syllable-b073-mi:'\10016';
+--linear-b-syllable-b074-ze:'\1003D';
+--linear-b-syllable-b075-we:'\10038';
+--linear-b-syllable-b076-ra2:'\10048';
+--linear-b-syllable-b077-ka:'\1000F';
+--linear-b-syllable-b078-qe:'\10024';
+--linear-b-syllable-b080-ma:'\10014';
+--linear-b-syllable-b081-ku:'\10013';
+--linear-b-syllable-b085-au:'\10042';
+--linear-b-syllable-b087-twe:'\1004C';
+--linear-b-syllable-b090-dwo:'\10044';
+--linear-b-syllable-b091-two:'\1004D';
+--linear-b-symbol-b018:'\10050';
+--linear-b-symbol-b019:'\10051';
+--linear-b-symbol-b022:'\10052';
+--linear-b-symbol-b034:'\10053';
+--linear-b-symbol-b047:'\10054';
+--linear-b-symbol-b049:'\10055';
+--linear-b-symbol-b056:'\10056';
+--linear-b-symbol-b063:'\10057';
+--linear-b-symbol-b064:'\10058';
+--linear-b-symbol-b079:'\10059';
+--linear-b-symbol-b082:'\1005A';
+--linear-b-symbol-b083:'\1005B';
+--linear-b-symbol-b086:'\1005C';
+--linear-b-symbol-b089:'\1005D';
+}
+
+
+
+.linear-b-syllable-b001-da::before, .linear-b-syllable-b001-da-before::before{ content:var(--linear-b-syllable-b001-da)}
+.linear-b-syllable-b001-da-after::after{content:var(--linear-b-syllable-b001-da)}
+.linear-b-syllable-b001-da-both::after, .linear-b-syllable-b001-da-both::before {content:var(--linear-b-syllable-b001-da)}
+.linear-b-syllable-b001-da-list { list-style: var(--linear-b-syllable-b001-da)}
+
+
+
+.linear-b-syllable-b002-ro::before, .linear-b-syllable-b002-ro-before::before{ content:var(--linear-b-syllable-b002-ro)}
+.linear-b-syllable-b002-ro-after::after{content:var(--linear-b-syllable-b002-ro)}
+.linear-b-syllable-b002-ro-both::after, .linear-b-syllable-b002-ro-both::before {content:var(--linear-b-syllable-b002-ro)}
+.linear-b-syllable-b002-ro-list { list-style: var(--linear-b-syllable-b002-ro)}
+
+
+
+.linear-b-syllable-b003-pa::before, .linear-b-syllable-b003-pa-before::before{ content:var(--linear-b-syllable-b003-pa)}
+.linear-b-syllable-b003-pa-after::after{content:var(--linear-b-syllable-b003-pa)}
+.linear-b-syllable-b003-pa-both::after, .linear-b-syllable-b003-pa-both::before {content:var(--linear-b-syllable-b003-pa)}
+.linear-b-syllable-b003-pa-list { list-style: var(--linear-b-syllable-b003-pa)}
+
+
+
+.linear-b-syllable-b004-te::before, .linear-b-syllable-b004-te-before::before{ content:var(--linear-b-syllable-b004-te)}
+.linear-b-syllable-b004-te-after::after{content:var(--linear-b-syllable-b004-te)}
+.linear-b-syllable-b004-te-both::after, .linear-b-syllable-b004-te-both::before {content:var(--linear-b-syllable-b004-te)}
+.linear-b-syllable-b004-te-list { list-style: var(--linear-b-syllable-b004-te)}
+
+
+
+.linear-b-syllable-b005-to::before, .linear-b-syllable-b005-to-before::before{ content:var(--linear-b-syllable-b005-to)}
+.linear-b-syllable-b005-to-after::after{content:var(--linear-b-syllable-b005-to)}
+.linear-b-syllable-b005-to-both::after, .linear-b-syllable-b005-to-both::before {content:var(--linear-b-syllable-b005-to)}
+.linear-b-syllable-b005-to-list { list-style: var(--linear-b-syllable-b005-to)}
+
+
+
+.linear-b-syllable-b006-na::before, .linear-b-syllable-b006-na-before::before{ content:var(--linear-b-syllable-b006-na)}
+.linear-b-syllable-b006-na-after::after{content:var(--linear-b-syllable-b006-na)}
+.linear-b-syllable-b006-na-both::after, .linear-b-syllable-b006-na-both::before {content:var(--linear-b-syllable-b006-na)}
+.linear-b-syllable-b006-na-list { list-style: var(--linear-b-syllable-b006-na)}
+
+
+
+.linear-b-syllable-b007-di::before, .linear-b-syllable-b007-di-before::before{ content:var(--linear-b-syllable-b007-di)}
+.linear-b-syllable-b007-di-after::after{content:var(--linear-b-syllable-b007-di)}
+.linear-b-syllable-b007-di-both::after, .linear-b-syllable-b007-di-both::before {content:var(--linear-b-syllable-b007-di)}
+.linear-b-syllable-b007-di-list { list-style: var(--linear-b-syllable-b007-di)}
+
+
+
+.linear-b-syllable-b008-a::before, .linear-b-syllable-b008-a-before::before{ content:var(--linear-b-syllable-b008-a)}
+.linear-b-syllable-b008-a-after::after{content:var(--linear-b-syllable-b008-a)}
+.linear-b-syllable-b008-a-both::after, .linear-b-syllable-b008-a-both::before {content:var(--linear-b-syllable-b008-a)}
+.linear-b-syllable-b008-a-list { list-style: var(--linear-b-syllable-b008-a)}
+
+
+
+.linear-b-syllable-b009-se::before, .linear-b-syllable-b009-se-before::before{ content:var(--linear-b-syllable-b009-se)}
+.linear-b-syllable-b009-se-after::after{content:var(--linear-b-syllable-b009-se)}
+.linear-b-syllable-b009-se-both::after, .linear-b-syllable-b009-se-both::before {content:var(--linear-b-syllable-b009-se)}
+.linear-b-syllable-b009-se-list { list-style: var(--linear-b-syllable-b009-se)}
+
+
+
+.linear-b-syllable-b010-u::before, .linear-b-syllable-b010-u-before::before{ content:var(--linear-b-syllable-b010-u)}
+.linear-b-syllable-b010-u-after::after{content:var(--linear-b-syllable-b010-u)}
+.linear-b-syllable-b010-u-both::after, .linear-b-syllable-b010-u-both::before {content:var(--linear-b-syllable-b010-u)}
+.linear-b-syllable-b010-u-list { list-style: var(--linear-b-syllable-b010-u)}
+
+
+
+.linear-b-syllable-b011-po::before, .linear-b-syllable-b011-po-before::before{ content:var(--linear-b-syllable-b011-po)}
+.linear-b-syllable-b011-po-after::after{content:var(--linear-b-syllable-b011-po)}
+.linear-b-syllable-b011-po-both::after, .linear-b-syllable-b011-po-both::before {content:var(--linear-b-syllable-b011-po)}
+.linear-b-syllable-b011-po-list { list-style: var(--linear-b-syllable-b011-po)}
+
+
+
+.linear-b-syllable-b012-so::before, .linear-b-syllable-b012-so-before::before{ content:var(--linear-b-syllable-b012-so)}
+.linear-b-syllable-b012-so-after::after{content:var(--linear-b-syllable-b012-so)}
+.linear-b-syllable-b012-so-both::after, .linear-b-syllable-b012-so-both::before {content:var(--linear-b-syllable-b012-so)}
+.linear-b-syllable-b012-so-list { list-style: var(--linear-b-syllable-b012-so)}
+
+
+
+.linear-b-syllable-b013-me::before, .linear-b-syllable-b013-me-before::before{ content:var(--linear-b-syllable-b013-me)}
+.linear-b-syllable-b013-me-after::after{content:var(--linear-b-syllable-b013-me)}
+.linear-b-syllable-b013-me-both::after, .linear-b-syllable-b013-me-both::before {content:var(--linear-b-syllable-b013-me)}
+.linear-b-syllable-b013-me-list { list-style: var(--linear-b-syllable-b013-me)}
+
+
+
+.linear-b-syllable-b014-do::before, .linear-b-syllable-b014-do-before::before{ content:var(--linear-b-syllable-b014-do)}
+.linear-b-syllable-b014-do-after::after{content:var(--linear-b-syllable-b014-do)}
+.linear-b-syllable-b014-do-both::after, .linear-b-syllable-b014-do-both::before {content:var(--linear-b-syllable-b014-do)}
+.linear-b-syllable-b014-do-list { list-style: var(--linear-b-syllable-b014-do)}
+
+
+
+.linear-b-syllable-b015-mo::before, .linear-b-syllable-b015-mo-before::before{ content:var(--linear-b-syllable-b015-mo)}
+.linear-b-syllable-b015-mo-after::after{content:var(--linear-b-syllable-b015-mo)}
+.linear-b-syllable-b015-mo-both::after, .linear-b-syllable-b015-mo-both::before {content:var(--linear-b-syllable-b015-mo)}
+.linear-b-syllable-b015-mo-list { list-style: var(--linear-b-syllable-b015-mo)}
+
+
+
+.linear-b-syllable-b016-qa::before, .linear-b-syllable-b016-qa-before::before{ content:var(--linear-b-syllable-b016-qa)}
+.linear-b-syllable-b016-qa-after::after{content:var(--linear-b-syllable-b016-qa)}
+.linear-b-syllable-b016-qa-both::after, .linear-b-syllable-b016-qa-both::before {content:var(--linear-b-syllable-b016-qa)}
+.linear-b-syllable-b016-qa-list { list-style: var(--linear-b-syllable-b016-qa)}
+
+
+
+.linear-b-syllable-b017-za::before, .linear-b-syllable-b017-za-before::before{ content:var(--linear-b-syllable-b017-za)}
+.linear-b-syllable-b017-za-after::after{content:var(--linear-b-syllable-b017-za)}
+.linear-b-syllable-b017-za-both::after, .linear-b-syllable-b017-za-both::before {content:var(--linear-b-syllable-b017-za)}
+.linear-b-syllable-b017-za-list { list-style: var(--linear-b-syllable-b017-za)}
+
+
+
+.linear-b-syllable-b020-zo::before, .linear-b-syllable-b020-zo-before::before{ content:var(--linear-b-syllable-b020-zo)}
+.linear-b-syllable-b020-zo-after::after{content:var(--linear-b-syllable-b020-zo)}
+.linear-b-syllable-b020-zo-both::after, .linear-b-syllable-b020-zo-both::before {content:var(--linear-b-syllable-b020-zo)}
+.linear-b-syllable-b020-zo-list { list-style: var(--linear-b-syllable-b020-zo)}
+
+
+
+.linear-b-syllable-b021-qi::before, .linear-b-syllable-b021-qi-before::before{ content:var(--linear-b-syllable-b021-qi)}
+.linear-b-syllable-b021-qi-after::after{content:var(--linear-b-syllable-b021-qi)}
+.linear-b-syllable-b021-qi-both::after, .linear-b-syllable-b021-qi-both::before {content:var(--linear-b-syllable-b021-qi)}
+.linear-b-syllable-b021-qi-list { list-style: var(--linear-b-syllable-b021-qi)}
+
+
+
+.linear-b-syllable-b023-mu::before, .linear-b-syllable-b023-mu-before::before{ content:var(--linear-b-syllable-b023-mu)}
+.linear-b-syllable-b023-mu-after::after{content:var(--linear-b-syllable-b023-mu)}
+.linear-b-syllable-b023-mu-both::after, .linear-b-syllable-b023-mu-both::before {content:var(--linear-b-syllable-b023-mu)}
+.linear-b-syllable-b023-mu-list { list-style: var(--linear-b-syllable-b023-mu)}
+
+
+
+.linear-b-syllable-b024-ne::before, .linear-b-syllable-b024-ne-before::before{ content:var(--linear-b-syllable-b024-ne)}
+.linear-b-syllable-b024-ne-after::after{content:var(--linear-b-syllable-b024-ne)}
+.linear-b-syllable-b024-ne-both::after, .linear-b-syllable-b024-ne-both::before {content:var(--linear-b-syllable-b024-ne)}
+.linear-b-syllable-b024-ne-list { list-style: var(--linear-b-syllable-b024-ne)}
+
+
+
+.linear-b-syllable-b025-a2::before, .linear-b-syllable-b025-a2-before::before{ content:var(--linear-b-syllable-b025-a2)}
+.linear-b-syllable-b025-a2-after::after{content:var(--linear-b-syllable-b025-a2)}
+.linear-b-syllable-b025-a2-both::after, .linear-b-syllable-b025-a2-both::before {content:var(--linear-b-syllable-b025-a2)}
+.linear-b-syllable-b025-a2-list { list-style: var(--linear-b-syllable-b025-a2)}
+
+
+
+.linear-b-syllable-b026-ru::before, .linear-b-syllable-b026-ru-before::before{ content:var(--linear-b-syllable-b026-ru)}
+.linear-b-syllable-b026-ru-after::after{content:var(--linear-b-syllable-b026-ru)}
+.linear-b-syllable-b026-ru-both::after, .linear-b-syllable-b026-ru-both::before {content:var(--linear-b-syllable-b026-ru)}
+.linear-b-syllable-b026-ru-list { list-style: var(--linear-b-syllable-b026-ru)}
+
+
+
+.linear-b-syllable-b027-re::before, .linear-b-syllable-b027-re-before::before{ content:var(--linear-b-syllable-b027-re)}
+.linear-b-syllable-b027-re-after::after{content:var(--linear-b-syllable-b027-re)}
+.linear-b-syllable-b027-re-both::after, .linear-b-syllable-b027-re-both::before {content:var(--linear-b-syllable-b027-re)}
+.linear-b-syllable-b027-re-list { list-style: var(--linear-b-syllable-b027-re)}
+
+
+
+.linear-b-syllable-b028-i::before, .linear-b-syllable-b028-i-before::before{ content:var(--linear-b-syllable-b028-i)}
+.linear-b-syllable-b028-i-after::after{content:var(--linear-b-syllable-b028-i)}
+.linear-b-syllable-b028-i-both::after, .linear-b-syllable-b028-i-both::before {content:var(--linear-b-syllable-b028-i)}
+.linear-b-syllable-b028-i-list { list-style: var(--linear-b-syllable-b028-i)}
+
+
+
+.linear-b-syllable-b029-pu2::before, .linear-b-syllable-b029-pu2-before::before{ content:var(--linear-b-syllable-b029-pu2)}
+.linear-b-syllable-b029-pu2-after::after{content:var(--linear-b-syllable-b029-pu2)}
+.linear-b-syllable-b029-pu2-both::after, .linear-b-syllable-b029-pu2-both::before {content:var(--linear-b-syllable-b029-pu2)}
+.linear-b-syllable-b029-pu2-list { list-style: var(--linear-b-syllable-b029-pu2)}
+
+
+
+.linear-b-syllable-b030-ni::before, .linear-b-syllable-b030-ni-before::before{ content:var(--linear-b-syllable-b030-ni)}
+.linear-b-syllable-b030-ni-after::after{content:var(--linear-b-syllable-b030-ni)}
+.linear-b-syllable-b030-ni-both::after, .linear-b-syllable-b030-ni-both::before {content:var(--linear-b-syllable-b030-ni)}
+.linear-b-syllable-b030-ni-list { list-style: var(--linear-b-syllable-b030-ni)}
+
+
+
+.linear-b-syllable-b031-sa::before, .linear-b-syllable-b031-sa-before::before{ content:var(--linear-b-syllable-b031-sa)}
+.linear-b-syllable-b031-sa-after::after{content:var(--linear-b-syllable-b031-sa)}
+.linear-b-syllable-b031-sa-both::after, .linear-b-syllable-b031-sa-both::before {content:var(--linear-b-syllable-b031-sa)}
+.linear-b-syllable-b031-sa-list { list-style: var(--linear-b-syllable-b031-sa)}
+
+
+
+.linear-b-syllable-b032-qo::before, .linear-b-syllable-b032-qo-before::before{ content:var(--linear-b-syllable-b032-qo)}
+.linear-b-syllable-b032-qo-after::after{content:var(--linear-b-syllable-b032-qo)}
+.linear-b-syllable-b032-qo-both::after, .linear-b-syllable-b032-qo-both::before {content:var(--linear-b-syllable-b032-qo)}
+.linear-b-syllable-b032-qo-list { list-style: var(--linear-b-syllable-b032-qo)}
+
+
+
+.linear-b-syllable-b033-ra3::before, .linear-b-syllable-b033-ra3-before::before{ content:var(--linear-b-syllable-b033-ra3)}
+.linear-b-syllable-b033-ra3-after::after{content:var(--linear-b-syllable-b033-ra3)}
+.linear-b-syllable-b033-ra3-both::after, .linear-b-syllable-b033-ra3-both::before {content:var(--linear-b-syllable-b033-ra3)}
+.linear-b-syllable-b033-ra3-list { list-style: var(--linear-b-syllable-b033-ra3)}
+
+
+
+.linear-b-syllable-b036-jo::before, .linear-b-syllable-b036-jo-before::before{ content:var(--linear-b-syllable-b036-jo)}
+.linear-b-syllable-b036-jo-after::after{content:var(--linear-b-syllable-b036-jo)}
+.linear-b-syllable-b036-jo-both::after, .linear-b-syllable-b036-jo-both::before {content:var(--linear-b-syllable-b036-jo)}
+.linear-b-syllable-b036-jo-list { list-style: var(--linear-b-syllable-b036-jo)}
+
+
+
+.linear-b-syllable-b037-ti::before, .linear-b-syllable-b037-ti-before::before{ content:var(--linear-b-syllable-b037-ti)}
+.linear-b-syllable-b037-ti-after::after{content:var(--linear-b-syllable-b037-ti)}
+.linear-b-syllable-b037-ti-both::after, .linear-b-syllable-b037-ti-both::before {content:var(--linear-b-syllable-b037-ti)}
+.linear-b-syllable-b037-ti-list { list-style: var(--linear-b-syllable-b037-ti)}
+
+
+
+.linear-b-syllable-b038-e::before, .linear-b-syllable-b038-e-before::before{ content:var(--linear-b-syllable-b038-e)}
+.linear-b-syllable-b038-e-after::after{content:var(--linear-b-syllable-b038-e)}
+.linear-b-syllable-b038-e-both::after, .linear-b-syllable-b038-e-both::before {content:var(--linear-b-syllable-b038-e)}
+.linear-b-syllable-b038-e-list { list-style: var(--linear-b-syllable-b038-e)}
+
+
+
+.linear-b-syllable-b039-pi::before, .linear-b-syllable-b039-pi-before::before{ content:var(--linear-b-syllable-b039-pi)}
+.linear-b-syllable-b039-pi-after::after{content:var(--linear-b-syllable-b039-pi)}
+.linear-b-syllable-b039-pi-both::after, .linear-b-syllable-b039-pi-both::before {content:var(--linear-b-syllable-b039-pi)}
+.linear-b-syllable-b039-pi-list { list-style: var(--linear-b-syllable-b039-pi)}
+
+
+
+.linear-b-syllable-b040-wi::before, .linear-b-syllable-b040-wi-before::before{ content:var(--linear-b-syllable-b040-wi)}
+.linear-b-syllable-b040-wi-after::after{content:var(--linear-b-syllable-b040-wi)}
+.linear-b-syllable-b040-wi-both::after, .linear-b-syllable-b040-wi-both::before {content:var(--linear-b-syllable-b040-wi)}
+.linear-b-syllable-b040-wi-list { list-style: var(--linear-b-syllable-b040-wi)}
+
+
+
+.linear-b-syllable-b041-si::before, .linear-b-syllable-b041-si-before::before{ content:var(--linear-b-syllable-b041-si)}
+.linear-b-syllable-b041-si-after::after{content:var(--linear-b-syllable-b041-si)}
+.linear-b-syllable-b041-si-both::after, .linear-b-syllable-b041-si-both::before {content:var(--linear-b-syllable-b041-si)}
+.linear-b-syllable-b041-si-list { list-style: var(--linear-b-syllable-b041-si)}
+
+
+
+.linear-b-syllable-b042-wo::before, .linear-b-syllable-b042-wo-before::before{ content:var(--linear-b-syllable-b042-wo)}
+.linear-b-syllable-b042-wo-after::after{content:var(--linear-b-syllable-b042-wo)}
+.linear-b-syllable-b042-wo-both::after, .linear-b-syllable-b042-wo-both::before {content:var(--linear-b-syllable-b042-wo)}
+.linear-b-syllable-b042-wo-list { list-style: var(--linear-b-syllable-b042-wo)}
+
+
+
+.linear-b-syllable-b043-a3::before, .linear-b-syllable-b043-a3-before::before{ content:var(--linear-b-syllable-b043-a3)}
+.linear-b-syllable-b043-a3-after::after{content:var(--linear-b-syllable-b043-a3)}
+.linear-b-syllable-b043-a3-both::after, .linear-b-syllable-b043-a3-both::before {content:var(--linear-b-syllable-b043-a3)}
+.linear-b-syllable-b043-a3-list { list-style: var(--linear-b-syllable-b043-a3)}
+
+
+
+.linear-b-syllable-b044-ke::before, .linear-b-syllable-b044-ke-before::before{ content:var(--linear-b-syllable-b044-ke)}
+.linear-b-syllable-b044-ke-after::after{content:var(--linear-b-syllable-b044-ke)}
+.linear-b-syllable-b044-ke-both::after, .linear-b-syllable-b044-ke-both::before {content:var(--linear-b-syllable-b044-ke)}
+.linear-b-syllable-b044-ke-list { list-style: var(--linear-b-syllable-b044-ke)}
+
+
+
+.linear-b-syllable-b045-de::before, .linear-b-syllable-b045-de-before::before{ content:var(--linear-b-syllable-b045-de)}
+.linear-b-syllable-b045-de-after::after{content:var(--linear-b-syllable-b045-de)}
+.linear-b-syllable-b045-de-both::after, .linear-b-syllable-b045-de-both::before {content:var(--linear-b-syllable-b045-de)}
+.linear-b-syllable-b045-de-list { list-style: var(--linear-b-syllable-b045-de)}
+
+
+
+.linear-b-syllable-b046-je::before, .linear-b-syllable-b046-je-before::before{ content:var(--linear-b-syllable-b046-je)}
+.linear-b-syllable-b046-je-after::after{content:var(--linear-b-syllable-b046-je)}
+.linear-b-syllable-b046-je-both::after, .linear-b-syllable-b046-je-both::before {content:var(--linear-b-syllable-b046-je)}
+.linear-b-syllable-b046-je-list { list-style: var(--linear-b-syllable-b046-je)}
+
+
+
+.linear-b-syllable-b048-nwa::before, .linear-b-syllable-b048-nwa-before::before{ content:var(--linear-b-syllable-b048-nwa)}
+.linear-b-syllable-b048-nwa-after::after{content:var(--linear-b-syllable-b048-nwa)}
+.linear-b-syllable-b048-nwa-both::after, .linear-b-syllable-b048-nwa-both::before {content:var(--linear-b-syllable-b048-nwa)}
+.linear-b-syllable-b048-nwa-list { list-style: var(--linear-b-syllable-b048-nwa)}
+
+
+
+.linear-b-syllable-b050-pu::before, .linear-b-syllable-b050-pu-before::before{ content:var(--linear-b-syllable-b050-pu)}
+.linear-b-syllable-b050-pu-after::after{content:var(--linear-b-syllable-b050-pu)}
+.linear-b-syllable-b050-pu-both::after, .linear-b-syllable-b050-pu-both::before {content:var(--linear-b-syllable-b050-pu)}
+.linear-b-syllable-b050-pu-list { list-style: var(--linear-b-syllable-b050-pu)}
+
+
+
+.linear-b-syllable-b051-du::before, .linear-b-syllable-b051-du-before::before{ content:var(--linear-b-syllable-b051-du)}
+.linear-b-syllable-b051-du-after::after{content:var(--linear-b-syllable-b051-du)}
+.linear-b-syllable-b051-du-both::after, .linear-b-syllable-b051-du-both::before {content:var(--linear-b-syllable-b051-du)}
+.linear-b-syllable-b051-du-list { list-style: var(--linear-b-syllable-b051-du)}
+
+
+
+.linear-b-syllable-b052-no::before, .linear-b-syllable-b052-no-before::before{ content:var(--linear-b-syllable-b052-no)}
+.linear-b-syllable-b052-no-after::after{content:var(--linear-b-syllable-b052-no)}
+.linear-b-syllable-b052-no-both::after, .linear-b-syllable-b052-no-both::before {content:var(--linear-b-syllable-b052-no)}
+.linear-b-syllable-b052-no-list { list-style: var(--linear-b-syllable-b052-no)}
+
+
+
+.linear-b-syllable-b053-ri::before, .linear-b-syllable-b053-ri-before::before{ content:var(--linear-b-syllable-b053-ri)}
+.linear-b-syllable-b053-ri-after::after{content:var(--linear-b-syllable-b053-ri)}
+.linear-b-syllable-b053-ri-both::after, .linear-b-syllable-b053-ri-both::before {content:var(--linear-b-syllable-b053-ri)}
+.linear-b-syllable-b053-ri-list { list-style: var(--linear-b-syllable-b053-ri)}
+
+
+
+.linear-b-syllable-b054-wa::before, .linear-b-syllable-b054-wa-before::before{ content:var(--linear-b-syllable-b054-wa)}
+.linear-b-syllable-b054-wa-after::after{content:var(--linear-b-syllable-b054-wa)}
+.linear-b-syllable-b054-wa-both::after, .linear-b-syllable-b054-wa-both::before {content:var(--linear-b-syllable-b054-wa)}
+.linear-b-syllable-b054-wa-list { list-style: var(--linear-b-syllable-b054-wa)}
+
+
+
+.linear-b-syllable-b055-nu::before, .linear-b-syllable-b055-nu-before::before{ content:var(--linear-b-syllable-b055-nu)}
+.linear-b-syllable-b055-nu-after::after{content:var(--linear-b-syllable-b055-nu)}
+.linear-b-syllable-b055-nu-both::after, .linear-b-syllable-b055-nu-both::before {content:var(--linear-b-syllable-b055-nu)}
+.linear-b-syllable-b055-nu-list { list-style: var(--linear-b-syllable-b055-nu)}
+
+
+
+.linear-b-syllable-b057-ja::before, .linear-b-syllable-b057-ja-before::before{ content:var(--linear-b-syllable-b057-ja)}
+.linear-b-syllable-b057-ja-after::after{content:var(--linear-b-syllable-b057-ja)}
+.linear-b-syllable-b057-ja-both::after, .linear-b-syllable-b057-ja-both::before {content:var(--linear-b-syllable-b057-ja)}
+.linear-b-syllable-b057-ja-list { list-style: var(--linear-b-syllable-b057-ja)}
+
+
+
+.linear-b-syllable-b058-su::before, .linear-b-syllable-b058-su-before::before{ content:var(--linear-b-syllable-b058-su)}
+.linear-b-syllable-b058-su-after::after{content:var(--linear-b-syllable-b058-su)}
+.linear-b-syllable-b058-su-both::after, .linear-b-syllable-b058-su-both::before {content:var(--linear-b-syllable-b058-su)}
+.linear-b-syllable-b058-su-list { list-style: var(--linear-b-syllable-b058-su)}
+
+
+
+.linear-b-syllable-b059-ta::before, .linear-b-syllable-b059-ta-before::before{ content:var(--linear-b-syllable-b059-ta)}
+.linear-b-syllable-b059-ta-after::after{content:var(--linear-b-syllable-b059-ta)}
+.linear-b-syllable-b059-ta-both::after, .linear-b-syllable-b059-ta-both::before {content:var(--linear-b-syllable-b059-ta)}
+.linear-b-syllable-b059-ta-list { list-style: var(--linear-b-syllable-b059-ta)}
+
+
+
+.linear-b-syllable-b060-ra::before, .linear-b-syllable-b060-ra-before::before{ content:var(--linear-b-syllable-b060-ra)}
+.linear-b-syllable-b060-ra-after::after{content:var(--linear-b-syllable-b060-ra)}
+.linear-b-syllable-b060-ra-both::after, .linear-b-syllable-b060-ra-both::before {content:var(--linear-b-syllable-b060-ra)}
+.linear-b-syllable-b060-ra-list { list-style: var(--linear-b-syllable-b060-ra)}
+
+
+
+.linear-b-syllable-b061-o::before, .linear-b-syllable-b061-o-before::before{ content:var(--linear-b-syllable-b061-o)}
+.linear-b-syllable-b061-o-after::after{content:var(--linear-b-syllable-b061-o)}
+.linear-b-syllable-b061-o-both::after, .linear-b-syllable-b061-o-both::before {content:var(--linear-b-syllable-b061-o)}
+.linear-b-syllable-b061-o-list { list-style: var(--linear-b-syllable-b061-o)}
+
+
+
+.linear-b-syllable-b062-pte::before, .linear-b-syllable-b062-pte-before::before{ content:var(--linear-b-syllable-b062-pte)}
+.linear-b-syllable-b062-pte-after::after{content:var(--linear-b-syllable-b062-pte)}
+.linear-b-syllable-b062-pte-both::after, .linear-b-syllable-b062-pte-both::before {content:var(--linear-b-syllable-b062-pte)}
+.linear-b-syllable-b062-pte-list { list-style: var(--linear-b-syllable-b062-pte)}
+
+
+
+.linear-b-syllable-b065-ju::before, .linear-b-syllable-b065-ju-before::before{ content:var(--linear-b-syllable-b065-ju)}
+.linear-b-syllable-b065-ju-after::after{content:var(--linear-b-syllable-b065-ju)}
+.linear-b-syllable-b065-ju-both::after, .linear-b-syllable-b065-ju-both::before {content:var(--linear-b-syllable-b065-ju)}
+.linear-b-syllable-b065-ju-list { list-style: var(--linear-b-syllable-b065-ju)}
+
+
+
+.linear-b-syllable-b066-ta2::before, .linear-b-syllable-b066-ta2-before::before{ content:var(--linear-b-syllable-b066-ta2)}
+.linear-b-syllable-b066-ta2-after::after{content:var(--linear-b-syllable-b066-ta2)}
+.linear-b-syllable-b066-ta2-both::after, .linear-b-syllable-b066-ta2-both::before {content:var(--linear-b-syllable-b066-ta2)}
+.linear-b-syllable-b066-ta2-list { list-style: var(--linear-b-syllable-b066-ta2)}
+
+
+
+.linear-b-syllable-b067-ki::before, .linear-b-syllable-b067-ki-before::before{ content:var(--linear-b-syllable-b067-ki)}
+.linear-b-syllable-b067-ki-after::after{content:var(--linear-b-syllable-b067-ki)}
+.linear-b-syllable-b067-ki-both::after, .linear-b-syllable-b067-ki-both::before {content:var(--linear-b-syllable-b067-ki)}
+.linear-b-syllable-b067-ki-list { list-style: var(--linear-b-syllable-b067-ki)}
+
+
+
+.linear-b-syllable-b068-ro2::before, .linear-b-syllable-b068-ro2-before::before{ content:var(--linear-b-syllable-b068-ro2)}
+.linear-b-syllable-b068-ro2-after::after{content:var(--linear-b-syllable-b068-ro2)}
+.linear-b-syllable-b068-ro2-both::after, .linear-b-syllable-b068-ro2-both::before {content:var(--linear-b-syllable-b068-ro2)}
+.linear-b-syllable-b068-ro2-list { list-style: var(--linear-b-syllable-b068-ro2)}
+
+
+
+.linear-b-syllable-b069-tu::before, .linear-b-syllable-b069-tu-before::before{ content:var(--linear-b-syllable-b069-tu)}
+.linear-b-syllable-b069-tu-after::after{content:var(--linear-b-syllable-b069-tu)}
+.linear-b-syllable-b069-tu-both::after, .linear-b-syllable-b069-tu-both::before {content:var(--linear-b-syllable-b069-tu)}
+.linear-b-syllable-b069-tu-list { list-style: var(--linear-b-syllable-b069-tu)}
+
+
+
+.linear-b-syllable-b070-ko::before, .linear-b-syllable-b070-ko-before::before{ content:var(--linear-b-syllable-b070-ko)}
+.linear-b-syllable-b070-ko-after::after{content:var(--linear-b-syllable-b070-ko)}
+.linear-b-syllable-b070-ko-both::after, .linear-b-syllable-b070-ko-both::before {content:var(--linear-b-syllable-b070-ko)}
+.linear-b-syllable-b070-ko-list { list-style: var(--linear-b-syllable-b070-ko)}
+
+
+
+.linear-b-syllable-b071-dwe::before, .linear-b-syllable-b071-dwe-before::before{ content:var(--linear-b-syllable-b071-dwe)}
+.linear-b-syllable-b071-dwe-after::after{content:var(--linear-b-syllable-b071-dwe)}
+.linear-b-syllable-b071-dwe-both::after, .linear-b-syllable-b071-dwe-both::before {content:var(--linear-b-syllable-b071-dwe)}
+.linear-b-syllable-b071-dwe-list { list-style: var(--linear-b-syllable-b071-dwe)}
+
+
+
+.linear-b-syllable-b072-pe::before, .linear-b-syllable-b072-pe-before::before{ content:var(--linear-b-syllable-b072-pe)}
+.linear-b-syllable-b072-pe-after::after{content:var(--linear-b-syllable-b072-pe)}
+.linear-b-syllable-b072-pe-both::after, .linear-b-syllable-b072-pe-both::before {content:var(--linear-b-syllable-b072-pe)}
+.linear-b-syllable-b072-pe-list { list-style: var(--linear-b-syllable-b072-pe)}
+
+
+
+.linear-b-syllable-b073-mi::before, .linear-b-syllable-b073-mi-before::before{ content:var(--linear-b-syllable-b073-mi)}
+.linear-b-syllable-b073-mi-after::after{content:var(--linear-b-syllable-b073-mi)}
+.linear-b-syllable-b073-mi-both::after, .linear-b-syllable-b073-mi-both::before {content:var(--linear-b-syllable-b073-mi)}
+.linear-b-syllable-b073-mi-list { list-style: var(--linear-b-syllable-b073-mi)}
+
+
+
+.linear-b-syllable-b074-ze::before, .linear-b-syllable-b074-ze-before::before{ content:var(--linear-b-syllable-b074-ze)}
+.linear-b-syllable-b074-ze-after::after{content:var(--linear-b-syllable-b074-ze)}
+.linear-b-syllable-b074-ze-both::after, .linear-b-syllable-b074-ze-both::before {content:var(--linear-b-syllable-b074-ze)}
+.linear-b-syllable-b074-ze-list { list-style: var(--linear-b-syllable-b074-ze)}
+
+
+
+.linear-b-syllable-b075-we::before, .linear-b-syllable-b075-we-before::before{ content:var(--linear-b-syllable-b075-we)}
+.linear-b-syllable-b075-we-after::after{content:var(--linear-b-syllable-b075-we)}
+.linear-b-syllable-b075-we-both::after, .linear-b-syllable-b075-we-both::before {content:var(--linear-b-syllable-b075-we)}
+.linear-b-syllable-b075-we-list { list-style: var(--linear-b-syllable-b075-we)}
+
+
+
+.linear-b-syllable-b076-ra2::before, .linear-b-syllable-b076-ra2-before::before{ content:var(--linear-b-syllable-b076-ra2)}
+.linear-b-syllable-b076-ra2-after::after{content:var(--linear-b-syllable-b076-ra2)}
+.linear-b-syllable-b076-ra2-both::after, .linear-b-syllable-b076-ra2-both::before {content:var(--linear-b-syllable-b076-ra2)}
+.linear-b-syllable-b076-ra2-list { list-style: var(--linear-b-syllable-b076-ra2)}
+
+
+
+.linear-b-syllable-b077-ka::before, .linear-b-syllable-b077-ka-before::before{ content:var(--linear-b-syllable-b077-ka)}
+.linear-b-syllable-b077-ka-after::after{content:var(--linear-b-syllable-b077-ka)}
+.linear-b-syllable-b077-ka-both::after, .linear-b-syllable-b077-ka-both::before {content:var(--linear-b-syllable-b077-ka)}
+.linear-b-syllable-b077-ka-list { list-style: var(--linear-b-syllable-b077-ka)}
+
+
+
+.linear-b-syllable-b078-qe::before, .linear-b-syllable-b078-qe-before::before{ content:var(--linear-b-syllable-b078-qe)}
+.linear-b-syllable-b078-qe-after::after{content:var(--linear-b-syllable-b078-qe)}
+.linear-b-syllable-b078-qe-both::after, .linear-b-syllable-b078-qe-both::before {content:var(--linear-b-syllable-b078-qe)}
+.linear-b-syllable-b078-qe-list { list-style: var(--linear-b-syllable-b078-qe)}
+
+
+
+.linear-b-syllable-b080-ma::before, .linear-b-syllable-b080-ma-before::before{ content:var(--linear-b-syllable-b080-ma)}
+.linear-b-syllable-b080-ma-after::after{content:var(--linear-b-syllable-b080-ma)}
+.linear-b-syllable-b080-ma-both::after, .linear-b-syllable-b080-ma-both::before {content:var(--linear-b-syllable-b080-ma)}
+.linear-b-syllable-b080-ma-list { list-style: var(--linear-b-syllable-b080-ma)}
+
+
+
+.linear-b-syllable-b081-ku::before, .linear-b-syllable-b081-ku-before::before{ content:var(--linear-b-syllable-b081-ku)}
+.linear-b-syllable-b081-ku-after::after{content:var(--linear-b-syllable-b081-ku)}
+.linear-b-syllable-b081-ku-both::after, .linear-b-syllable-b081-ku-both::before {content:var(--linear-b-syllable-b081-ku)}
+.linear-b-syllable-b081-ku-list { list-style: var(--linear-b-syllable-b081-ku)}
+
+
+
+.linear-b-syllable-b085-au::before, .linear-b-syllable-b085-au-before::before{ content:var(--linear-b-syllable-b085-au)}
+.linear-b-syllable-b085-au-after::after{content:var(--linear-b-syllable-b085-au)}
+.linear-b-syllable-b085-au-both::after, .linear-b-syllable-b085-au-both::before {content:var(--linear-b-syllable-b085-au)}
+.linear-b-syllable-b085-au-list { list-style: var(--linear-b-syllable-b085-au)}
+
+
+
+.linear-b-syllable-b087-twe::before, .linear-b-syllable-b087-twe-before::before{ content:var(--linear-b-syllable-b087-twe)}
+.linear-b-syllable-b087-twe-after::after{content:var(--linear-b-syllable-b087-twe)}
+.linear-b-syllable-b087-twe-both::after, .linear-b-syllable-b087-twe-both::before {content:var(--linear-b-syllable-b087-twe)}
+.linear-b-syllable-b087-twe-list { list-style: var(--linear-b-syllable-b087-twe)}
+
+
+
+.linear-b-syllable-b090-dwo::before, .linear-b-syllable-b090-dwo-before::before{ content:var(--linear-b-syllable-b090-dwo)}
+.linear-b-syllable-b090-dwo-after::after{content:var(--linear-b-syllable-b090-dwo)}
+.linear-b-syllable-b090-dwo-both::after, .linear-b-syllable-b090-dwo-both::before {content:var(--linear-b-syllable-b090-dwo)}
+.linear-b-syllable-b090-dwo-list { list-style: var(--linear-b-syllable-b090-dwo)}
+
+
+
+.linear-b-syllable-b091-two::before, .linear-b-syllable-b091-two-before::before{ content:var(--linear-b-syllable-b091-two)}
+.linear-b-syllable-b091-two-after::after{content:var(--linear-b-syllable-b091-two)}
+.linear-b-syllable-b091-two-both::after, .linear-b-syllable-b091-two-both::before {content:var(--linear-b-syllable-b091-two)}
+.linear-b-syllable-b091-two-list { list-style: var(--linear-b-syllable-b091-two)}
+
+
+
+.linear-b-symbol-b018::before, .linear-b-symbol-b018-before::before{ content:var(--linear-b-symbol-b018)}
+.linear-b-symbol-b018-after::after{content:var(--linear-b-symbol-b018)}
+.linear-b-symbol-b018-both::after, .linear-b-symbol-b018-both::before {content:var(--linear-b-symbol-b018)}
+.linear-b-symbol-b018-list { list-style: var(--linear-b-symbol-b018)}
+
+
+
+.linear-b-symbol-b019::before, .linear-b-symbol-b019-before::before{ content:var(--linear-b-symbol-b019)}
+.linear-b-symbol-b019-after::after{content:var(--linear-b-symbol-b019)}
+.linear-b-symbol-b019-both::after, .linear-b-symbol-b019-both::before {content:var(--linear-b-symbol-b019)}
+.linear-b-symbol-b019-list { list-style: var(--linear-b-symbol-b019)}
+
+
+
+.linear-b-symbol-b022::before, .linear-b-symbol-b022-before::before{ content:var(--linear-b-symbol-b022)}
+.linear-b-symbol-b022-after::after{content:var(--linear-b-symbol-b022)}
+.linear-b-symbol-b022-both::after, .linear-b-symbol-b022-both::before {content:var(--linear-b-symbol-b022)}
+.linear-b-symbol-b022-list { list-style: var(--linear-b-symbol-b022)}
+
+
+
+.linear-b-symbol-b034::before, .linear-b-symbol-b034-before::before{ content:var(--linear-b-symbol-b034)}
+.linear-b-symbol-b034-after::after{content:var(--linear-b-symbol-b034)}
+.linear-b-symbol-b034-both::after, .linear-b-symbol-b034-both::before {content:var(--linear-b-symbol-b034)}
+.linear-b-symbol-b034-list { list-style: var(--linear-b-symbol-b034)}
+
+
+
+.linear-b-symbol-b047::before, .linear-b-symbol-b047-before::before{ content:var(--linear-b-symbol-b047)}
+.linear-b-symbol-b047-after::after{content:var(--linear-b-symbol-b047)}
+.linear-b-symbol-b047-both::after, .linear-b-symbol-b047-both::before {content:var(--linear-b-symbol-b047)}
+.linear-b-symbol-b047-list { list-style: var(--linear-b-symbol-b047)}
+
+
+
+.linear-b-symbol-b049::before, .linear-b-symbol-b049-before::before{ content:var(--linear-b-symbol-b049)}
+.linear-b-symbol-b049-after::after{content:var(--linear-b-symbol-b049)}
+.linear-b-symbol-b049-both::after, .linear-b-symbol-b049-both::before {content:var(--linear-b-symbol-b049)}
+.linear-b-symbol-b049-list { list-style: var(--linear-b-symbol-b049)}
+
+
+
+.linear-b-symbol-b056::before, .linear-b-symbol-b056-before::before{ content:var(--linear-b-symbol-b056)}
+.linear-b-symbol-b056-after::after{content:var(--linear-b-symbol-b056)}
+.linear-b-symbol-b056-both::after, .linear-b-symbol-b056-both::before {content:var(--linear-b-symbol-b056)}
+.linear-b-symbol-b056-list { list-style: var(--linear-b-symbol-b056)}
+
+
+
+.linear-b-symbol-b063::before, .linear-b-symbol-b063-before::before{ content:var(--linear-b-symbol-b063)}
+.linear-b-symbol-b063-after::after{content:var(--linear-b-symbol-b063)}
+.linear-b-symbol-b063-both::after, .linear-b-symbol-b063-both::before {content:var(--linear-b-symbol-b063)}
+.linear-b-symbol-b063-list { list-style: var(--linear-b-symbol-b063)}
+
+
+
+.linear-b-symbol-b064::before, .linear-b-symbol-b064-before::before{ content:var(--linear-b-symbol-b064)}
+.linear-b-symbol-b064-after::after{content:var(--linear-b-symbol-b064)}
+.linear-b-symbol-b064-both::after, .linear-b-symbol-b064-both::before {content:var(--linear-b-symbol-b064)}
+.linear-b-symbol-b064-list { list-style: var(--linear-b-symbol-b064)}
+
+
+
+.linear-b-symbol-b079::before, .linear-b-symbol-b079-before::before{ content:var(--linear-b-symbol-b079)}
+.linear-b-symbol-b079-after::after{content:var(--linear-b-symbol-b079)}
+.linear-b-symbol-b079-both::after, .linear-b-symbol-b079-both::before {content:var(--linear-b-symbol-b079)}
+.linear-b-symbol-b079-list { list-style: var(--linear-b-symbol-b079)}
+
+
+
+.linear-b-symbol-b082::before, .linear-b-symbol-b082-before::before{ content:var(--linear-b-symbol-b082)}
+.linear-b-symbol-b082-after::after{content:var(--linear-b-symbol-b082)}
+.linear-b-symbol-b082-both::after, .linear-b-symbol-b082-both::before {content:var(--linear-b-symbol-b082)}
+.linear-b-symbol-b082-list { list-style: var(--linear-b-symbol-b082)}
+
+
+
+.linear-b-symbol-b083::before, .linear-b-symbol-b083-before::before{ content:var(--linear-b-symbol-b083)}
+.linear-b-symbol-b083-after::after{content:var(--linear-b-symbol-b083)}
+.linear-b-symbol-b083-both::after, .linear-b-symbol-b083-both::before {content:var(--linear-b-symbol-b083)}
+.linear-b-symbol-b083-list { list-style: var(--linear-b-symbol-b083)}
+
+
+
+.linear-b-symbol-b086::before, .linear-b-symbol-b086-before::before{ content:var(--linear-b-symbol-b086)}
+.linear-b-symbol-b086-after::after{content:var(--linear-b-symbol-b086)}
+.linear-b-symbol-b086-both::after, .linear-b-symbol-b086-both::before {content:var(--linear-b-symbol-b086)}
+.linear-b-symbol-b086-list { list-style: var(--linear-b-symbol-b086)}
+
+
+
+.linear-b-symbol-b089::before, .linear-b-symbol-b089-before::before{ content:var(--linear-b-symbol-b089)}
+.linear-b-symbol-b089-after::after{content:var(--linear-b-symbol-b089)}
+.linear-b-symbol-b089-both::after, .linear-b-symbol-b089-both::before {content:var(--linear-b-symbol-b089)}
+.linear-b-symbol-b089-list { list-style: var(--linear-b-symbol-b089)}
+}

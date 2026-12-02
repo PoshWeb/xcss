@@ -1,0 +1,252 @@
+@layer imperial-aramaic {
+:root {
+--imperial-aramaic-letter-aleph:'\10840';
+--imperial-aramaic-letter-ayin:'\1084F';
+--imperial-aramaic-letter-beth:'\10841';
+--imperial-aramaic-letter-daleth:'\10843';
+--imperial-aramaic-letter-gimel:'\10842';
+--imperial-aramaic-letter-he:'\10844';
+--imperial-aramaic-letter-heth:'\10847';
+--imperial-aramaic-letter-kaph:'\1084A';
+--imperial-aramaic-letter-lamedh:'\1084B';
+--imperial-aramaic-letter-mem:'\1084C';
+--imperial-aramaic-letter-nun:'\1084D';
+--imperial-aramaic-letter-pe:'\10850';
+--imperial-aramaic-letter-qoph:'\10852';
+--imperial-aramaic-letter-resh:'\10853';
+--imperial-aramaic-letter-sadhe:'\10851';
+--imperial-aramaic-letter-samekh:'\1084E';
+--imperial-aramaic-letter-shin:'\10854';
+--imperial-aramaic-letter-taw:'\10855';
+--imperial-aramaic-letter-teth:'\10848';
+--imperial-aramaic-letter-waw:'\10845';
+--imperial-aramaic-letter-yodh:'\10849';
+--imperial-aramaic-letter-zayin:'\10846';
+--imperial-aramaic-number-one:'\10858';
+--imperial-aramaic-number-one-hundred:'\1085D';
+--imperial-aramaic-number-one-thousand:'\1085E';
+--imperial-aramaic-number-ten:'\1085B';
+--imperial-aramaic-number-ten-thousand:'\1085F';
+--imperial-aramaic-number-three:'\1085A';
+--imperial-aramaic-number-twenty:'\1085C';
+--imperial-aramaic-number-two:'\10859';
+--imperial-aramaic-section-sign:'\10857';
+}
+
+
+
+.imperial-aramaic-letter-aleph::before, .imperial-aramaic-letter-aleph-before::before{ content:var(--imperial-aramaic-letter-aleph)}
+.imperial-aramaic-letter-aleph-after::after{content:var(--imperial-aramaic-letter-aleph)}
+.imperial-aramaic-letter-aleph-both::after, .imperial-aramaic-letter-aleph-both::before {content:var(--imperial-aramaic-letter-aleph)}
+.imperial-aramaic-letter-aleph-list { list-style: var(--imperial-aramaic-letter-aleph)}
+
+
+
+.imperial-aramaic-letter-ayin::before, .imperial-aramaic-letter-ayin-before::before{ content:var(--imperial-aramaic-letter-ayin)}
+.imperial-aramaic-letter-ayin-after::after{content:var(--imperial-aramaic-letter-ayin)}
+.imperial-aramaic-letter-ayin-both::after, .imperial-aramaic-letter-ayin-both::before {content:var(--imperial-aramaic-letter-ayin)}
+.imperial-aramaic-letter-ayin-list { list-style: var(--imperial-aramaic-letter-ayin)}
+
+
+
+.imperial-aramaic-letter-beth::before, .imperial-aramaic-letter-beth-before::before{ content:var(--imperial-aramaic-letter-beth)}
+.imperial-aramaic-letter-beth-after::after{content:var(--imperial-aramaic-letter-beth)}
+.imperial-aramaic-letter-beth-both::after, .imperial-aramaic-letter-beth-both::before {content:var(--imperial-aramaic-letter-beth)}
+.imperial-aramaic-letter-beth-list { list-style: var(--imperial-aramaic-letter-beth)}
+
+
+
+.imperial-aramaic-letter-daleth::before, .imperial-aramaic-letter-daleth-before::before{ content:var(--imperial-aramaic-letter-daleth)}
+.imperial-aramaic-letter-daleth-after::after{content:var(--imperial-aramaic-letter-daleth)}
+.imperial-aramaic-letter-daleth-both::after, .imperial-aramaic-letter-daleth-both::before {content:var(--imperial-aramaic-letter-daleth)}
+.imperial-aramaic-letter-daleth-list { list-style: var(--imperial-aramaic-letter-daleth)}
+
+
+
+.imperial-aramaic-letter-gimel::before, .imperial-aramaic-letter-gimel-before::before{ content:var(--imperial-aramaic-letter-gimel)}
+.imperial-aramaic-letter-gimel-after::after{content:var(--imperial-aramaic-letter-gimel)}
+.imperial-aramaic-letter-gimel-both::after, .imperial-aramaic-letter-gimel-both::before {content:var(--imperial-aramaic-letter-gimel)}
+.imperial-aramaic-letter-gimel-list { list-style: var(--imperial-aramaic-letter-gimel)}
+
+
+
+.imperial-aramaic-letter-he::before, .imperial-aramaic-letter-he-before::before{ content:var(--imperial-aramaic-letter-he)}
+.imperial-aramaic-letter-he-after::after{content:var(--imperial-aramaic-letter-he)}
+.imperial-aramaic-letter-he-both::after, .imperial-aramaic-letter-he-both::before {content:var(--imperial-aramaic-letter-he)}
+.imperial-aramaic-letter-he-list { list-style: var(--imperial-aramaic-letter-he)}
+
+
+
+.imperial-aramaic-letter-heth::before, .imperial-aramaic-letter-heth-before::before{ content:var(--imperial-aramaic-letter-heth)}
+.imperial-aramaic-letter-heth-after::after{content:var(--imperial-aramaic-letter-heth)}
+.imperial-aramaic-letter-heth-both::after, .imperial-aramaic-letter-heth-both::before {content:var(--imperial-aramaic-letter-heth)}
+.imperial-aramaic-letter-heth-list { list-style: var(--imperial-aramaic-letter-heth)}
+
+
+
+.imperial-aramaic-letter-kaph::before, .imperial-aramaic-letter-kaph-before::before{ content:var(--imperial-aramaic-letter-kaph)}
+.imperial-aramaic-letter-kaph-after::after{content:var(--imperial-aramaic-letter-kaph)}
+.imperial-aramaic-letter-kaph-both::after, .imperial-aramaic-letter-kaph-both::before {content:var(--imperial-aramaic-letter-kaph)}
+.imperial-aramaic-letter-kaph-list { list-style: var(--imperial-aramaic-letter-kaph)}
+
+
+
+.imperial-aramaic-letter-lamedh::before, .imperial-aramaic-letter-lamedh-before::before{ content:var(--imperial-aramaic-letter-lamedh)}
+.imperial-aramaic-letter-lamedh-after::after{content:var(--imperial-aramaic-letter-lamedh)}
+.imperial-aramaic-letter-lamedh-both::after, .imperial-aramaic-letter-lamedh-both::before {content:var(--imperial-aramaic-letter-lamedh)}
+.imperial-aramaic-letter-lamedh-list { list-style: var(--imperial-aramaic-letter-lamedh)}
+
+
+
+.imperial-aramaic-letter-mem::before, .imperial-aramaic-letter-mem-before::before{ content:var(--imperial-aramaic-letter-mem)}
+.imperial-aramaic-letter-mem-after::after{content:var(--imperial-aramaic-letter-mem)}
+.imperial-aramaic-letter-mem-both::after, .imperial-aramaic-letter-mem-both::before {content:var(--imperial-aramaic-letter-mem)}
+.imperial-aramaic-letter-mem-list { list-style: var(--imperial-aramaic-letter-mem)}
+
+
+
+.imperial-aramaic-letter-nun::before, .imperial-aramaic-letter-nun-before::before{ content:var(--imperial-aramaic-letter-nun)}
+.imperial-aramaic-letter-nun-after::after{content:var(--imperial-aramaic-letter-nun)}
+.imperial-aramaic-letter-nun-both::after, .imperial-aramaic-letter-nun-both::before {content:var(--imperial-aramaic-letter-nun)}
+.imperial-aramaic-letter-nun-list { list-style: var(--imperial-aramaic-letter-nun)}
+
+
+
+.imperial-aramaic-letter-pe::before, .imperial-aramaic-letter-pe-before::before{ content:var(--imperial-aramaic-letter-pe)}
+.imperial-aramaic-letter-pe-after::after{content:var(--imperial-aramaic-letter-pe)}
+.imperial-aramaic-letter-pe-both::after, .imperial-aramaic-letter-pe-both::before {content:var(--imperial-aramaic-letter-pe)}
+.imperial-aramaic-letter-pe-list { list-style: var(--imperial-aramaic-letter-pe)}
+
+
+
+.imperial-aramaic-letter-qoph::before, .imperial-aramaic-letter-qoph-before::before{ content:var(--imperial-aramaic-letter-qoph)}
+.imperial-aramaic-letter-qoph-after::after{content:var(--imperial-aramaic-letter-qoph)}
+.imperial-aramaic-letter-qoph-both::after, .imperial-aramaic-letter-qoph-both::before {content:var(--imperial-aramaic-letter-qoph)}
+.imperial-aramaic-letter-qoph-list { list-style: var(--imperial-aramaic-letter-qoph)}
+
+
+
+.imperial-aramaic-letter-resh::before, .imperial-aramaic-letter-resh-before::before{ content:var(--imperial-aramaic-letter-resh)}
+.imperial-aramaic-letter-resh-after::after{content:var(--imperial-aramaic-letter-resh)}
+.imperial-aramaic-letter-resh-both::after, .imperial-aramaic-letter-resh-both::before {content:var(--imperial-aramaic-letter-resh)}
+.imperial-aramaic-letter-resh-list { list-style: var(--imperial-aramaic-letter-resh)}
+
+
+
+.imperial-aramaic-letter-sadhe::before, .imperial-aramaic-letter-sadhe-before::before{ content:var(--imperial-aramaic-letter-sadhe)}
+.imperial-aramaic-letter-sadhe-after::after{content:var(--imperial-aramaic-letter-sadhe)}
+.imperial-aramaic-letter-sadhe-both::after, .imperial-aramaic-letter-sadhe-both::before {content:var(--imperial-aramaic-letter-sadhe)}
+.imperial-aramaic-letter-sadhe-list { list-style: var(--imperial-aramaic-letter-sadhe)}
+
+
+
+.imperial-aramaic-letter-samekh::before, .imperial-aramaic-letter-samekh-before::before{ content:var(--imperial-aramaic-letter-samekh)}
+.imperial-aramaic-letter-samekh-after::after{content:var(--imperial-aramaic-letter-samekh)}
+.imperial-aramaic-letter-samekh-both::after, .imperial-aramaic-letter-samekh-both::before {content:var(--imperial-aramaic-letter-samekh)}
+.imperial-aramaic-letter-samekh-list { list-style: var(--imperial-aramaic-letter-samekh)}
+
+
+
+.imperial-aramaic-letter-shin::before, .imperial-aramaic-letter-shin-before::before{ content:var(--imperial-aramaic-letter-shin)}
+.imperial-aramaic-letter-shin-after::after{content:var(--imperial-aramaic-letter-shin)}
+.imperial-aramaic-letter-shin-both::after, .imperial-aramaic-letter-shin-both::before {content:var(--imperial-aramaic-letter-shin)}
+.imperial-aramaic-letter-shin-list { list-style: var(--imperial-aramaic-letter-shin)}
+
+
+
+.imperial-aramaic-letter-taw::before, .imperial-aramaic-letter-taw-before::before{ content:var(--imperial-aramaic-letter-taw)}
+.imperial-aramaic-letter-taw-after::after{content:var(--imperial-aramaic-letter-taw)}
+.imperial-aramaic-letter-taw-both::after, .imperial-aramaic-letter-taw-both::before {content:var(--imperial-aramaic-letter-taw)}
+.imperial-aramaic-letter-taw-list { list-style: var(--imperial-aramaic-letter-taw)}
+
+
+
+.imperial-aramaic-letter-teth::before, .imperial-aramaic-letter-teth-before::before{ content:var(--imperial-aramaic-letter-teth)}
+.imperial-aramaic-letter-teth-after::after{content:var(--imperial-aramaic-letter-teth)}
+.imperial-aramaic-letter-teth-both::after, .imperial-aramaic-letter-teth-both::before {content:var(--imperial-aramaic-letter-teth)}
+.imperial-aramaic-letter-teth-list { list-style: var(--imperial-aramaic-letter-teth)}
+
+
+
+.imperial-aramaic-letter-waw::before, .imperial-aramaic-letter-waw-before::before{ content:var(--imperial-aramaic-letter-waw)}
+.imperial-aramaic-letter-waw-after::after{content:var(--imperial-aramaic-letter-waw)}
+.imperial-aramaic-letter-waw-both::after, .imperial-aramaic-letter-waw-both::before {content:var(--imperial-aramaic-letter-waw)}
+.imperial-aramaic-letter-waw-list { list-style: var(--imperial-aramaic-letter-waw)}
+
+
+
+.imperial-aramaic-letter-yodh::before, .imperial-aramaic-letter-yodh-before::before{ content:var(--imperial-aramaic-letter-yodh)}
+.imperial-aramaic-letter-yodh-after::after{content:var(--imperial-aramaic-letter-yodh)}
+.imperial-aramaic-letter-yodh-both::after, .imperial-aramaic-letter-yodh-both::before {content:var(--imperial-aramaic-letter-yodh)}
+.imperial-aramaic-letter-yodh-list { list-style: var(--imperial-aramaic-letter-yodh)}
+
+
+
+.imperial-aramaic-letter-zayin::before, .imperial-aramaic-letter-zayin-before::before{ content:var(--imperial-aramaic-letter-zayin)}
+.imperial-aramaic-letter-zayin-after::after{content:var(--imperial-aramaic-letter-zayin)}
+.imperial-aramaic-letter-zayin-both::after, .imperial-aramaic-letter-zayin-both::before {content:var(--imperial-aramaic-letter-zayin)}
+.imperial-aramaic-letter-zayin-list { list-style: var(--imperial-aramaic-letter-zayin)}
+
+
+
+.imperial-aramaic-number-one::before, .imperial-aramaic-number-one-before::before{ content:var(--imperial-aramaic-number-one)}
+.imperial-aramaic-number-one-after::after{content:var(--imperial-aramaic-number-one)}
+.imperial-aramaic-number-one-both::after, .imperial-aramaic-number-one-both::before {content:var(--imperial-aramaic-number-one)}
+.imperial-aramaic-number-one-list { list-style: var(--imperial-aramaic-number-one)}
+
+
+
+.imperial-aramaic-number-one-hundred::before, .imperial-aramaic-number-one-hundred-before::before{ content:var(--imperial-aramaic-number-one-hundred)}
+.imperial-aramaic-number-one-hundred-after::after{content:var(--imperial-aramaic-number-one-hundred)}
+.imperial-aramaic-number-one-hundred-both::after, .imperial-aramaic-number-one-hundred-both::before {content:var(--imperial-aramaic-number-one-hundred)}
+.imperial-aramaic-number-one-hundred-list { list-style: var(--imperial-aramaic-number-one-hundred)}
+
+
+
+.imperial-aramaic-number-one-thousand::before, .imperial-aramaic-number-one-thousand-before::before{ content:var(--imperial-aramaic-number-one-thousand)}
+.imperial-aramaic-number-one-thousand-after::after{content:var(--imperial-aramaic-number-one-thousand)}
+.imperial-aramaic-number-one-thousand-both::after, .imperial-aramaic-number-one-thousand-both::before {content:var(--imperial-aramaic-number-one-thousand)}
+.imperial-aramaic-number-one-thousand-list { list-style: var(--imperial-aramaic-number-one-thousand)}
+
+
+
+.imperial-aramaic-number-ten::before, .imperial-aramaic-number-ten-before::before{ content:var(--imperial-aramaic-number-ten)}
+.imperial-aramaic-number-ten-after::after{content:var(--imperial-aramaic-number-ten)}
+.imperial-aramaic-number-ten-both::after, .imperial-aramaic-number-ten-both::before {content:var(--imperial-aramaic-number-ten)}
+.imperial-aramaic-number-ten-list { list-style: var(--imperial-aramaic-number-ten)}
+
+
+
+.imperial-aramaic-number-ten-thousand::before, .imperial-aramaic-number-ten-thousand-before::before{ content:var(--imperial-aramaic-number-ten-thousand)}
+.imperial-aramaic-number-ten-thousand-after::after{content:var(--imperial-aramaic-number-ten-thousand)}
+.imperial-aramaic-number-ten-thousand-both::after, .imperial-aramaic-number-ten-thousand-both::before {content:var(--imperial-aramaic-number-ten-thousand)}
+.imperial-aramaic-number-ten-thousand-list { list-style: var(--imperial-aramaic-number-ten-thousand)}
+
+
+
+.imperial-aramaic-number-three::before, .imperial-aramaic-number-three-before::before{ content:var(--imperial-aramaic-number-three)}
+.imperial-aramaic-number-three-after::after{content:var(--imperial-aramaic-number-three)}
+.imperial-aramaic-number-three-both::after, .imperial-aramaic-number-three-both::before {content:var(--imperial-aramaic-number-three)}
+.imperial-aramaic-number-three-list { list-style: var(--imperial-aramaic-number-three)}
+
+
+
+.imperial-aramaic-number-twenty::before, .imperial-aramaic-number-twenty-before::before{ content:var(--imperial-aramaic-number-twenty)}
+.imperial-aramaic-number-twenty-after::after{content:var(--imperial-aramaic-number-twenty)}
+.imperial-aramaic-number-twenty-both::after, .imperial-aramaic-number-twenty-both::before {content:var(--imperial-aramaic-number-twenty)}
+.imperial-aramaic-number-twenty-list { list-style: var(--imperial-aramaic-number-twenty)}
+
+
+
+.imperial-aramaic-number-two::before, .imperial-aramaic-number-two-before::before{ content:var(--imperial-aramaic-number-two)}
+.imperial-aramaic-number-two-after::after{content:var(--imperial-aramaic-number-two)}
+.imperial-aramaic-number-two-both::after, .imperial-aramaic-number-two-both::before {content:var(--imperial-aramaic-number-two)}
+.imperial-aramaic-number-two-list { list-style: var(--imperial-aramaic-number-two)}
+
+
+
+.imperial-aramaic-section-sign::before, .imperial-aramaic-section-sign-before::before{ content:var(--imperial-aramaic-section-sign)}
+.imperial-aramaic-section-sign-after::after{content:var(--imperial-aramaic-section-sign)}
+.imperial-aramaic-section-sign-both::after, .imperial-aramaic-section-sign-both::before {content:var(--imperial-aramaic-section-sign)}
+.imperial-aramaic-section-sign-list { list-style: var(--imperial-aramaic-section-sign)}
+}

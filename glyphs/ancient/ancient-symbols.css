@@ -1,0 +1,116 @@
+@layer ancient-symbols {
+:root {
+--ascia-symbol:'\1019C';
+--greek-symbol-tau-rho:'\101A0';
+--roman-as-sign:'\1019A';
+--roman-centurial-sign:'\1019B';
+--roman-denarius-sign:'\10196';
+--roman-dimidia-sextula-sign:'\10194';
+--roman-dupondius-sign:'\10199';
+--roman-quinarius-sign:'\10197';
+--roman-semuncia-sign:'\10192';
+--roman-sestertius-sign:'\10198';
+--roman-sextans-sign:'\10190';
+--roman-sextula-sign:'\10193';
+--roman-siliqua-sign:'\10195';
+--roman-uncia-sign:'\10191';
+}
+
+
+
+.ascia-symbol::before, .ascia-symbol-before::before{ content:var(--ascia-symbol)}
+.ascia-symbol-after::after{content:var(--ascia-symbol)}
+.ascia-symbol-both::after, .ascia-symbol-both::before {content:var(--ascia-symbol)}
+.ascia-symbol-list { list-style: var(--ascia-symbol)}
+
+
+
+.greek-symbol-tau-rho::before, .greek-symbol-tau-rho-before::before{ content:var(--greek-symbol-tau-rho)}
+.greek-symbol-tau-rho-after::after{content:var(--greek-symbol-tau-rho)}
+.greek-symbol-tau-rho-both::after, .greek-symbol-tau-rho-both::before {content:var(--greek-symbol-tau-rho)}
+.greek-symbol-tau-rho-list { list-style: var(--greek-symbol-tau-rho)}
+
+
+
+.roman-as-sign::before, .roman-as-sign-before::before{ content:var(--roman-as-sign)}
+.roman-as-sign-after::after{content:var(--roman-as-sign)}
+.roman-as-sign-both::after, .roman-as-sign-both::before {content:var(--roman-as-sign)}
+.roman-as-sign-list { list-style: var(--roman-as-sign)}
+
+
+
+.roman-centurial-sign::before, .roman-centurial-sign-before::before{ content:var(--roman-centurial-sign)}
+.roman-centurial-sign-after::after{content:var(--roman-centurial-sign)}
+.roman-centurial-sign-both::after, .roman-centurial-sign-both::before {content:var(--roman-centurial-sign)}
+.roman-centurial-sign-list { list-style: var(--roman-centurial-sign)}
+
+
+
+.roman-denarius-sign::before, .roman-denarius-sign-before::before{ content:var(--roman-denarius-sign)}
+.roman-denarius-sign-after::after{content:var(--roman-denarius-sign)}
+.roman-denarius-sign-both::after, .roman-denarius-sign-both::before {content:var(--roman-denarius-sign)}
+.roman-denarius-sign-list { list-style: var(--roman-denarius-sign)}
+
+
+
+.roman-dimidia-sextula-sign::before, .roman-dimidia-sextula-sign-before::before{ content:var(--roman-dimidia-sextula-sign)}
+.roman-dimidia-sextula-sign-after::after{content:var(--roman-dimidia-sextula-sign)}
+.roman-dimidia-sextula-sign-both::after, .roman-dimidia-sextula-sign-both::before {content:var(--roman-dimidia-sextula-sign)}
+.roman-dimidia-sextula-sign-list { list-style: var(--roman-dimidia-sextula-sign)}
+
+
+
+.roman-dupondius-sign::before, .roman-dupondius-sign-before::before{ content:var(--roman-dupondius-sign)}
+.roman-dupondius-sign-after::after{content:var(--roman-dupondius-sign)}
+.roman-dupondius-sign-both::after, .roman-dupondius-sign-both::before {content:var(--roman-dupondius-sign)}
+.roman-dupondius-sign-list { list-style: var(--roman-dupondius-sign)}
+
+
+
+.roman-quinarius-sign::before, .roman-quinarius-sign-before::before{ content:var(--roman-quinarius-sign)}
+.roman-quinarius-sign-after::after{content:var(--roman-quinarius-sign)}
+.roman-quinarius-sign-both::after, .roman-quinarius-sign-both::before {content:var(--roman-quinarius-sign)}
+.roman-quinarius-sign-list { list-style: var(--roman-quinarius-sign)}
+
+
+
+.roman-semuncia-sign::before, .roman-semuncia-sign-before::before{ content:var(--roman-semuncia-sign)}
+.roman-semuncia-sign-after::after{content:var(--roman-semuncia-sign)}
+.roman-semuncia-sign-both::after, .roman-semuncia-sign-both::before {content:var(--roman-semuncia-sign)}
+.roman-semuncia-sign-list { list-style: var(--roman-semuncia-sign)}
+
+
+
+.roman-sestertius-sign::before, .roman-sestertius-sign-before::before{ content:var(--roman-sestertius-sign)}
+.roman-sestertius-sign-after::after{content:var(--roman-sestertius-sign)}
+.roman-sestertius-sign-both::after, .roman-sestertius-sign-both::before {content:var(--roman-sestertius-sign)}
+.roman-sestertius-sign-list { list-style: var(--roman-sestertius-sign)}
+
+
+
+.roman-sextans-sign::before, .roman-sextans-sign-before::before{ content:var(--roman-sextans-sign)}
+.roman-sextans-sign-after::after{content:var(--roman-sextans-sign)}
+.roman-sextans-sign-both::after, .roman-sextans-sign-both::before {content:var(--roman-sextans-sign)}
+.roman-sextans-sign-list { list-style: var(--roman-sextans-sign)}
+
+
+
+.roman-sextula-sign::before, .roman-sextula-sign-before::before{ content:var(--roman-sextula-sign)}
+.roman-sextula-sign-after::after{content:var(--roman-sextula-sign)}
+.roman-sextula-sign-both::after, .roman-sextula-sign-both::before {content:var(--roman-sextula-sign)}
+.roman-sextula-sign-list { list-style: var(--roman-sextula-sign)}
+
+
+
+.roman-siliqua-sign::before, .roman-siliqua-sign-before::before{ content:var(--roman-siliqua-sign)}
+.roman-siliqua-sign-after::after{content:var(--roman-siliqua-sign)}
+.roman-siliqua-sign-both::after, .roman-siliqua-sign-both::before {content:var(--roman-siliqua-sign)}
+.roman-siliqua-sign-list { list-style: var(--roman-siliqua-sign)}
+
+
+
+.roman-uncia-sign::before, .roman-uncia-sign-before::before{ content:var(--roman-uncia-sign)}
+.roman-uncia-sign-after::after{content:var(--roman-uncia-sign)}
+.roman-uncia-sign-both::after, .roman-uncia-sign-both::before {content:var(--roman-uncia-sign)}
+.roman-uncia-sign-list { list-style: var(--roman-uncia-sign)}
+}

@@ -1,0 +1,1572 @@
+@layer early-dynastic-cuneiform {
+:root {
+--cuneiform-sign-ab-times-nun-tenu:'\12480';
+--cuneiform-sign-ab-times-shu2:'\12481';
+--cuneiform-sign-ad-times-esh2:'\12482';
+--cuneiform-sign-bad-times-dish-tenu:'\12483';
+--cuneiform-sign-bahar2-times-ab2:'\12484';
+--cuneiform-sign-bahar2-times-ni:'\12485';
+--cuneiform-sign-bahar2-times-za:'\12486';
+--cuneiform-sign-bu-over-bu-times-na2:'\12487';
+--cuneiform-sign-da-times-tak4:'\12488';
+--cuneiform-sign-dag-times-kur:'\12489';
+--cuneiform-sign-dim-times-igi:'\1248A';
+--cuneiform-sign-dim-times-u-u-u:'\1248B';
+--cuneiform-sign-dim2-times-ud:'\1248C';
+--cuneiform-sign-dug-times-anshe:'\1248D';
+--cuneiform-sign-dug-times-ash:'\1248E';
+--cuneiform-sign-dug-times-ash-at-left:'\1248F';
+--cuneiform-sign-dug-times-din:'\12490';
+--cuneiform-sign-dug-times-dun:'\12491';
+--cuneiform-sign-dug-times-erin2:'\12492';
+--cuneiform-sign-dug-times-ga:'\12493';
+--cuneiform-sign-dug-times-gi:'\12494';
+--cuneiform-sign-dug-times-gir2-gunu:'\12495';
+--cuneiform-sign-dug-times-gish:'\12496';
+--cuneiform-sign-dug-times-ha:'\12497';
+--cuneiform-sign-dug-times-hi:'\12498';
+--cuneiform-sign-dug-times-igi-gunu:'\12499';
+--cuneiform-sign-dug-times-kaskal:'\1249A';
+--cuneiform-sign-dug-times-kur:'\1249B';
+--cuneiform-sign-dug-times-kushu2:'\1249C';
+--cuneiform-sign-dug-times-kushu2-plus-kaskal:'\1249D';
+--cuneiform-sign-dug-times-lak-020:'\1249E';
+--cuneiform-sign-dug-times-lam:'\1249F';
+--cuneiform-sign-dug-times-lam-times-kur:'\124A0';
+--cuneiform-sign-dug-times-luh-plus-gish:'\124A1';
+--cuneiform-sign-dug-times-mash:'\124A2';
+--cuneiform-sign-dug-times-mes:'\124A3';
+--cuneiform-sign-dug-times-mi:'\124A4';
+--cuneiform-sign-dug-times-ni:'\124A5';
+--cuneiform-sign-dug-times-pi:'\124A6';
+--cuneiform-sign-dug-times-she:'\124A7';
+--cuneiform-sign-dug-times-si-gunu:'\124A8';
+--cuneiform-sign-e2-times-kur:'\124A9';
+--cuneiform-sign-e2-times-pap:'\124AA';
+--cuneiform-sign-erin2-x:'\124AB';
+--cuneiform-sign-esh2-crossing-esh2:'\124AC';
+--cuneiform-sign-ezen-sheshig-times-ash:'\124AD';
+--cuneiform-sign-ezen-sheshig-times-hi:'\124AE';
+--cuneiform-sign-ezen-sheshig-times-igi-gunu:'\124AF';
+--cuneiform-sign-ezen-sheshig-times-la:'\124B0';
+--cuneiform-sign-ezen-sheshig-times-lal:'\124B1';
+--cuneiform-sign-ezen-sheshig-times-me:'\124B2';
+--cuneiform-sign-ezen-sheshig-times-mes:'\124B3';
+--cuneiform-sign-ezen-sheshig-times-su:'\124B4';
+--cuneiform-sign-ezen-times-su:'\124B5';
+--cuneiform-sign-ga2-times-bahar2:'\124B6';
+--cuneiform-sign-ga2-times-dim-gunu:'\124B7';
+--cuneiform-sign-ga2-times-dug-times-igi-gunu:'\124B8';
+--cuneiform-sign-ga2-times-dug-times-kaskal:'\124B9';
+--cuneiform-sign-ga2-times-eren:'\124BA';
+--cuneiform-sign-ga2-times-ga:'\124BB';
+--cuneiform-sign-ga2-times-gar-plus-di:'\124BC';
+--cuneiform-sign-ga2-times-gar-plus-ne:'\124BD';
+--cuneiform-sign-ga2-times-ha-plus-a:'\124BE';
+--cuneiform-sign-ga2-times-kushu2-plus-kaskal:'\124BF';
+--cuneiform-sign-ga2-times-lam:'\124C0';
+--cuneiform-sign-ga2-times-lam-times-kur:'\124C1';
+--cuneiform-sign-ga2-times-luh:'\124C2';
+--cuneiform-sign-ga2-times-mush:'\124C3';
+--cuneiform-sign-ga2-times-ne:'\124C4';
+--cuneiform-sign-ga2-times-ne-plus-e2:'\124C5';
+--cuneiform-sign-ga2-times-ne-plus-gi:'\124C6';
+--cuneiform-sign-ga2-times-shim:'\124C7';
+--cuneiform-sign-ga2-times-ziz2:'\124C8';
+--cuneiform-sign-gaba-rotated-ninety-degrees:'\124C9';
+--cuneiform-sign-geshtin-times-u:'\124CA';
+--cuneiform-sign-gish-times-gish-crossing-gish:'\124CB';
+--cuneiform-sign-gu2-times-igi-gunu:'\124CC';
+--cuneiform-sign-gud-plus-gish-times-tak4:'\124CD';
+--cuneiform-sign-ha-tenu-gunu:'\124CE';
+--cuneiform-sign-hi-times-ash-over-hi-times-ash:'\124CF';
+--cuneiform-sign-ka-times-bu:'\124D0';
+--cuneiform-sign-ka-times-ka:'\124D1';
+--cuneiform-sign-ka-times-u-u-u:'\124D2';
+--cuneiform-sign-ka-times-ur:'\124D3';
+--cuneiform-sign-lagab-times-zu-over-zu:'\124D4';
+--cuneiform-sign-lak-003:'\124D5';
+--cuneiform-sign-lak-021:'\124D6';
+--cuneiform-sign-lak-025:'\124D7';
+--cuneiform-sign-lak-030:'\124D8';
+--cuneiform-sign-lak-050:'\124D9';
+--cuneiform-sign-lak-051:'\124DA';
+--cuneiform-sign-lak-062:'\124DB';
+--cuneiform-sign-lak-079-over-lak-079-gunu:'\124DC';
+--cuneiform-sign-lak-080:'\124DD';
+--cuneiform-sign-lak-081-over-lak-081:'\124DE';
+--cuneiform-sign-lak-092:'\124DF';
+--cuneiform-sign-lak-130:'\124E0';
+--cuneiform-sign-lak-142:'\124E1';
+--cuneiform-sign-lak-210:'\124E2';
+--cuneiform-sign-lak-219:'\124E3';
+--cuneiform-sign-lak-220:'\124E4';
+--cuneiform-sign-lak-225:'\124E5';
+--cuneiform-sign-lak-228:'\124E6';
+--cuneiform-sign-lak-238:'\124E7';
+--cuneiform-sign-lak-265:'\124E8';
+--cuneiform-sign-lak-266:'\124E9';
+--cuneiform-sign-lak-343:'\124EA';
+--cuneiform-sign-lak-347:'\124EB';
+--cuneiform-sign-lak-348:'\124EC';
+--cuneiform-sign-lak-383:'\124ED';
+--cuneiform-sign-lak-384:'\124EE';
+--cuneiform-sign-lak-390:'\124EF';
+--cuneiform-sign-lak-441:'\124F0';
+--cuneiform-sign-lak-449:'\124F1';
+--cuneiform-sign-lak-449-times-gu:'\124F2';
+--cuneiform-sign-lak-449-times-igi:'\124F3';
+--cuneiform-sign-lak-449-times-pap-plus-lu3:'\124F4';
+--cuneiform-sign-lak-449-times-pap-plus-pap-plus-lu3:'\124F5';
+--cuneiform-sign-lak-449-times-u2-plus-ba:'\124F6';
+--cuneiform-sign-lak-450:'\124F7';
+--cuneiform-sign-lak-457:'\124F8';
+--cuneiform-sign-lak-470:'\124F9';
+--cuneiform-sign-lak-483:'\124FA';
+--cuneiform-sign-lak-490:'\124FB';
+--cuneiform-sign-lak-492:'\124FC';
+--cuneiform-sign-lak-493:'\124FD';
+--cuneiform-sign-lak-495:'\124FE';
+--cuneiform-sign-lak-550:'\124FF';
+--cuneiform-sign-lak-608:'\12500';
+--cuneiform-sign-lak-617:'\12501';
+--cuneiform-sign-lak-617-times-ash:'\12502';
+--cuneiform-sign-lak-617-times-bad:'\12503';
+--cuneiform-sign-lak-617-times-dun3-gunu-gunu:'\12504';
+--cuneiform-sign-lak-617-times-ku3:'\12505';
+--cuneiform-sign-lak-617-times-la:'\12506';
+--cuneiform-sign-lak-617-times-tar:'\12507';
+--cuneiform-sign-lak-617-times-te:'\12508';
+--cuneiform-sign-lak-617-times-u2:'\12509';
+--cuneiform-sign-lak-617-times-ud:'\1250A';
+--cuneiform-sign-lak-617-times-uruda:'\1250B';
+--cuneiform-sign-lak-636:'\1250C';
+--cuneiform-sign-lak-648:'\1250D';
+--cuneiform-sign-lak-648-times-dub:'\1250E';
+--cuneiform-sign-lak-648-times-ga:'\1250F';
+--cuneiform-sign-lak-648-times-igi:'\12510';
+--cuneiform-sign-lak-648-times-igi-gunu:'\12511';
+--cuneiform-sign-lak-648-times-ni:'\12512';
+--cuneiform-sign-lak-648-times-pap-plus-pap-plus-lu3:'\12513';
+--cuneiform-sign-lak-648-times-shesh-plus-ki:'\12514';
+--cuneiform-sign-lak-648-times-ud:'\12515';
+--cuneiform-sign-lak-648-times-uruda:'\12516';
+--cuneiform-sign-lak-724:'\12517';
+--cuneiform-sign-lak-749:'\12518';
+--cuneiform-sign-lu2-gunu-times-ash:'\12519';
+--cuneiform-sign-lu2-times-dish:'\1251A';
+--cuneiform-sign-lu2-times-hal:'\1251B';
+--cuneiform-sign-lu2-times-pap:'\1251C';
+--cuneiform-sign-lu2-times-pap-plus-pap-plus-lu3:'\1251D';
+--cuneiform-sign-lu2-times-tak4:'\1251E';
+--cuneiform-sign-mi-plus-za7:'\1251F';
+--cuneiform-sign-mush-over-mush-times-ga:'\12520';
+--cuneiform-sign-mush-over-mush-times-kak:'\12521';
+--cuneiform-sign-ninda2-times-dim-gunu:'\12522';
+--cuneiform-sign-ninda2-times-gish:'\12523';
+--cuneiform-sign-ninda2-times-gul:'\12524';
+--cuneiform-sign-ninda2-times-hi:'\12525';
+--cuneiform-sign-ninda2-times-kesh2:'\12526';
+--cuneiform-sign-ninda2-times-lak-050:'\12527';
+--cuneiform-sign-ninda2-times-mash:'\12528';
+--cuneiform-sign-ninda2-times-pap-plus-pap:'\12529';
+--cuneiform-sign-ninda2-times-u:'\1252A';
+--cuneiform-sign-ninda2-times-u-plus-u:'\1252B';
+--cuneiform-sign-ninda2-times-uruda:'\1252C';
+--cuneiform-sign-sag-gunu-times-ha:'\1252D';
+--cuneiform-sign-sag-times-en:'\1252E';
+--cuneiform-sign-sag-times-she-at-left:'\1252F';
+--cuneiform-sign-sag-times-tak4:'\12530';
+--cuneiform-sign-sha6-tenu:'\12531';
+--cuneiform-sign-she-over-she:'\12532';
+--cuneiform-sign-she-plus-hub2:'\12533';
+--cuneiform-sign-she-plus-nam2:'\12534';
+--cuneiform-sign-she-plus-sar:'\12535';
+--cuneiform-sign-shu2-plus-dug-times-ni:'\12536';
+--cuneiform-sign-shu2-plus-e2-times-an:'\12537';
+--cuneiform-sign-si-times-tak4:'\12538';
+--cuneiform-sign-tak4-plus-sag:'\12539';
+--cuneiform-sign-tum-times-gan2-tenu:'\1253A';
+--cuneiform-sign-tum-times-three-dish:'\1253B';
+--cuneiform-sign-ur2-inverted:'\1253C';
+--cuneiform-sign-ur2-times-ud:'\1253D';
+--cuneiform-sign-uru-times-dara3:'\1253E';
+--cuneiform-sign-uru-times-lak-668:'\1253F';
+--cuneiform-sign-uru-times-lu3:'\12540';
+--cuneiform-sign-za7:'\12541';
+--cuneiform-sign-zu-over-zu-plus-sar:'\12542';
+--cuneiform-sign-zu5-times-three-dish-tenu:'\12543';
+}
+
+
+
+.cuneiform-sign-ab-times-nun-tenu::before, .cuneiform-sign-ab-times-nun-tenu-before::before{ content:var(--cuneiform-sign-ab-times-nun-tenu)}
+.cuneiform-sign-ab-times-nun-tenu-after::after{content:var(--cuneiform-sign-ab-times-nun-tenu)}
+.cuneiform-sign-ab-times-nun-tenu-both::after, .cuneiform-sign-ab-times-nun-tenu-both::before {content:var(--cuneiform-sign-ab-times-nun-tenu)}
+.cuneiform-sign-ab-times-nun-tenu-list { list-style: var(--cuneiform-sign-ab-times-nun-tenu)}
+
+
+
+.cuneiform-sign-ab-times-shu2::before, .cuneiform-sign-ab-times-shu2-before::before{ content:var(--cuneiform-sign-ab-times-shu2)}
+.cuneiform-sign-ab-times-shu2-after::after{content:var(--cuneiform-sign-ab-times-shu2)}
+.cuneiform-sign-ab-times-shu2-both::after, .cuneiform-sign-ab-times-shu2-both::before {content:var(--cuneiform-sign-ab-times-shu2)}
+.cuneiform-sign-ab-times-shu2-list { list-style: var(--cuneiform-sign-ab-times-shu2)}
+
+
+
+.cuneiform-sign-ad-times-esh2::before, .cuneiform-sign-ad-times-esh2-before::before{ content:var(--cuneiform-sign-ad-times-esh2)}
+.cuneiform-sign-ad-times-esh2-after::after{content:var(--cuneiform-sign-ad-times-esh2)}
+.cuneiform-sign-ad-times-esh2-both::after, .cuneiform-sign-ad-times-esh2-both::before {content:var(--cuneiform-sign-ad-times-esh2)}
+.cuneiform-sign-ad-times-esh2-list { list-style: var(--cuneiform-sign-ad-times-esh2)}
+
+
+
+.cuneiform-sign-bad-times-dish-tenu::before, .cuneiform-sign-bad-times-dish-tenu-before::before{ content:var(--cuneiform-sign-bad-times-dish-tenu)}
+.cuneiform-sign-bad-times-dish-tenu-after::after{content:var(--cuneiform-sign-bad-times-dish-tenu)}
+.cuneiform-sign-bad-times-dish-tenu-both::after, .cuneiform-sign-bad-times-dish-tenu-both::before {content:var(--cuneiform-sign-bad-times-dish-tenu)}
+.cuneiform-sign-bad-times-dish-tenu-list { list-style: var(--cuneiform-sign-bad-times-dish-tenu)}
+
+
+
+.cuneiform-sign-bahar2-times-ab2::before, .cuneiform-sign-bahar2-times-ab2-before::before{ content:var(--cuneiform-sign-bahar2-times-ab2)}
+.cuneiform-sign-bahar2-times-ab2-after::after{content:var(--cuneiform-sign-bahar2-times-ab2)}
+.cuneiform-sign-bahar2-times-ab2-both::after, .cuneiform-sign-bahar2-times-ab2-both::before {content:var(--cuneiform-sign-bahar2-times-ab2)}
+.cuneiform-sign-bahar2-times-ab2-list { list-style: var(--cuneiform-sign-bahar2-times-ab2)}
+
+
+
+.cuneiform-sign-bahar2-times-ni::before, .cuneiform-sign-bahar2-times-ni-before::before{ content:var(--cuneiform-sign-bahar2-times-ni)}
+.cuneiform-sign-bahar2-times-ni-after::after{content:var(--cuneiform-sign-bahar2-times-ni)}
+.cuneiform-sign-bahar2-times-ni-both::after, .cuneiform-sign-bahar2-times-ni-both::before {content:var(--cuneiform-sign-bahar2-times-ni)}
+.cuneiform-sign-bahar2-times-ni-list { list-style: var(--cuneiform-sign-bahar2-times-ni)}
+
+
+
+.cuneiform-sign-bahar2-times-za::before, .cuneiform-sign-bahar2-times-za-before::before{ content:var(--cuneiform-sign-bahar2-times-za)}
+.cuneiform-sign-bahar2-times-za-after::after{content:var(--cuneiform-sign-bahar2-times-za)}
+.cuneiform-sign-bahar2-times-za-both::after, .cuneiform-sign-bahar2-times-za-both::before {content:var(--cuneiform-sign-bahar2-times-za)}
+.cuneiform-sign-bahar2-times-za-list { list-style: var(--cuneiform-sign-bahar2-times-za)}
+
+
+
+.cuneiform-sign-bu-over-bu-times-na2::before, .cuneiform-sign-bu-over-bu-times-na2-before::before{ content:var(--cuneiform-sign-bu-over-bu-times-na2)}
+.cuneiform-sign-bu-over-bu-times-na2-after::after{content:var(--cuneiform-sign-bu-over-bu-times-na2)}
+.cuneiform-sign-bu-over-bu-times-na2-both::after, .cuneiform-sign-bu-over-bu-times-na2-both::before {content:var(--cuneiform-sign-bu-over-bu-times-na2)}
+.cuneiform-sign-bu-over-bu-times-na2-list { list-style: var(--cuneiform-sign-bu-over-bu-times-na2)}
+
+
+
+.cuneiform-sign-da-times-tak4::before, .cuneiform-sign-da-times-tak4-before::before{ content:var(--cuneiform-sign-da-times-tak4)}
+.cuneiform-sign-da-times-tak4-after::after{content:var(--cuneiform-sign-da-times-tak4)}
+.cuneiform-sign-da-times-tak4-both::after, .cuneiform-sign-da-times-tak4-both::before {content:var(--cuneiform-sign-da-times-tak4)}
+.cuneiform-sign-da-times-tak4-list { list-style: var(--cuneiform-sign-da-times-tak4)}
+
+
+
+.cuneiform-sign-dag-times-kur::before, .cuneiform-sign-dag-times-kur-before::before{ content:var(--cuneiform-sign-dag-times-kur)}
+.cuneiform-sign-dag-times-kur-after::after{content:var(--cuneiform-sign-dag-times-kur)}
+.cuneiform-sign-dag-times-kur-both::after, .cuneiform-sign-dag-times-kur-both::before {content:var(--cuneiform-sign-dag-times-kur)}
+.cuneiform-sign-dag-times-kur-list { list-style: var(--cuneiform-sign-dag-times-kur)}
+
+
+
+.cuneiform-sign-dim-times-igi::before, .cuneiform-sign-dim-times-igi-before::before{ content:var(--cuneiform-sign-dim-times-igi)}
+.cuneiform-sign-dim-times-igi-after::after{content:var(--cuneiform-sign-dim-times-igi)}
+.cuneiform-sign-dim-times-igi-both::after, .cuneiform-sign-dim-times-igi-both::before {content:var(--cuneiform-sign-dim-times-igi)}
+.cuneiform-sign-dim-times-igi-list { list-style: var(--cuneiform-sign-dim-times-igi)}
+
+
+
+.cuneiform-sign-dim-times-u-u-u::before, .cuneiform-sign-dim-times-u-u-u-before::before{ content:var(--cuneiform-sign-dim-times-u-u-u)}
+.cuneiform-sign-dim-times-u-u-u-after::after{content:var(--cuneiform-sign-dim-times-u-u-u)}
+.cuneiform-sign-dim-times-u-u-u-both::after, .cuneiform-sign-dim-times-u-u-u-both::before {content:var(--cuneiform-sign-dim-times-u-u-u)}
+.cuneiform-sign-dim-times-u-u-u-list { list-style: var(--cuneiform-sign-dim-times-u-u-u)}
+
+
+
+.cuneiform-sign-dim2-times-ud::before, .cuneiform-sign-dim2-times-ud-before::before{ content:var(--cuneiform-sign-dim2-times-ud)}
+.cuneiform-sign-dim2-times-ud-after::after{content:var(--cuneiform-sign-dim2-times-ud)}
+.cuneiform-sign-dim2-times-ud-both::after, .cuneiform-sign-dim2-times-ud-both::before {content:var(--cuneiform-sign-dim2-times-ud)}
+.cuneiform-sign-dim2-times-ud-list { list-style: var(--cuneiform-sign-dim2-times-ud)}
+
+
+
+.cuneiform-sign-dug-times-anshe::before, .cuneiform-sign-dug-times-anshe-before::before{ content:var(--cuneiform-sign-dug-times-anshe)}
+.cuneiform-sign-dug-times-anshe-after::after{content:var(--cuneiform-sign-dug-times-anshe)}
+.cuneiform-sign-dug-times-anshe-both::after, .cuneiform-sign-dug-times-anshe-both::before {content:var(--cuneiform-sign-dug-times-anshe)}
+.cuneiform-sign-dug-times-anshe-list { list-style: var(--cuneiform-sign-dug-times-anshe)}
+
+
+
+.cuneiform-sign-dug-times-ash::before, .cuneiform-sign-dug-times-ash-before::before{ content:var(--cuneiform-sign-dug-times-ash)}
+.cuneiform-sign-dug-times-ash-after::after{content:var(--cuneiform-sign-dug-times-ash)}
+.cuneiform-sign-dug-times-ash-both::after, .cuneiform-sign-dug-times-ash-both::before {content:var(--cuneiform-sign-dug-times-ash)}
+.cuneiform-sign-dug-times-ash-list { list-style: var(--cuneiform-sign-dug-times-ash)}
+
+
+
+.cuneiform-sign-dug-times-ash-at-left::before, .cuneiform-sign-dug-times-ash-at-left-before::before{ content:var(--cuneiform-sign-dug-times-ash-at-left)}
+.cuneiform-sign-dug-times-ash-at-left-after::after{content:var(--cuneiform-sign-dug-times-ash-at-left)}
+.cuneiform-sign-dug-times-ash-at-left-both::after, .cuneiform-sign-dug-times-ash-at-left-both::before {content:var(--cuneiform-sign-dug-times-ash-at-left)}
+.cuneiform-sign-dug-times-ash-at-left-list { list-style: var(--cuneiform-sign-dug-times-ash-at-left)}
+
+
+
+.cuneiform-sign-dug-times-din::before, .cuneiform-sign-dug-times-din-before::before{ content:var(--cuneiform-sign-dug-times-din)}
+.cuneiform-sign-dug-times-din-after::after{content:var(--cuneiform-sign-dug-times-din)}
+.cuneiform-sign-dug-times-din-both::after, .cuneiform-sign-dug-times-din-both::before {content:var(--cuneiform-sign-dug-times-din)}
+.cuneiform-sign-dug-times-din-list { list-style: var(--cuneiform-sign-dug-times-din)}
+
+
+
+.cuneiform-sign-dug-times-dun::before, .cuneiform-sign-dug-times-dun-before::before{ content:var(--cuneiform-sign-dug-times-dun)}
+.cuneiform-sign-dug-times-dun-after::after{content:var(--cuneiform-sign-dug-times-dun)}
+.cuneiform-sign-dug-times-dun-both::after, .cuneiform-sign-dug-times-dun-both::before {content:var(--cuneiform-sign-dug-times-dun)}
+.cuneiform-sign-dug-times-dun-list { list-style: var(--cuneiform-sign-dug-times-dun)}
+
+
+
+.cuneiform-sign-dug-times-erin2::before, .cuneiform-sign-dug-times-erin2-before::before{ content:var(--cuneiform-sign-dug-times-erin2)}
+.cuneiform-sign-dug-times-erin2-after::after{content:var(--cuneiform-sign-dug-times-erin2)}
+.cuneiform-sign-dug-times-erin2-both::after, .cuneiform-sign-dug-times-erin2-both::before {content:var(--cuneiform-sign-dug-times-erin2)}
+.cuneiform-sign-dug-times-erin2-list { list-style: var(--cuneiform-sign-dug-times-erin2)}
+
+
+
+.cuneiform-sign-dug-times-ga::before, .cuneiform-sign-dug-times-ga-before::before{ content:var(--cuneiform-sign-dug-times-ga)}
+.cuneiform-sign-dug-times-ga-after::after{content:var(--cuneiform-sign-dug-times-ga)}
+.cuneiform-sign-dug-times-ga-both::after, .cuneiform-sign-dug-times-ga-both::before {content:var(--cuneiform-sign-dug-times-ga)}
+.cuneiform-sign-dug-times-ga-list { list-style: var(--cuneiform-sign-dug-times-ga)}
+
+
+
+.cuneiform-sign-dug-times-gi::before, .cuneiform-sign-dug-times-gi-before::before{ content:var(--cuneiform-sign-dug-times-gi)}
+.cuneiform-sign-dug-times-gi-after::after{content:var(--cuneiform-sign-dug-times-gi)}
+.cuneiform-sign-dug-times-gi-both::after, .cuneiform-sign-dug-times-gi-both::before {content:var(--cuneiform-sign-dug-times-gi)}
+.cuneiform-sign-dug-times-gi-list { list-style: var(--cuneiform-sign-dug-times-gi)}
+
+
+
+.cuneiform-sign-dug-times-gir2-gunu::before, .cuneiform-sign-dug-times-gir2-gunu-before::before{ content:var(--cuneiform-sign-dug-times-gir2-gunu)}
+.cuneiform-sign-dug-times-gir2-gunu-after::after{content:var(--cuneiform-sign-dug-times-gir2-gunu)}
+.cuneiform-sign-dug-times-gir2-gunu-both::after, .cuneiform-sign-dug-times-gir2-gunu-both::before {content:var(--cuneiform-sign-dug-times-gir2-gunu)}
+.cuneiform-sign-dug-times-gir2-gunu-list { list-style: var(--cuneiform-sign-dug-times-gir2-gunu)}
+
+
+
+.cuneiform-sign-dug-times-gish::before, .cuneiform-sign-dug-times-gish-before::before{ content:var(--cuneiform-sign-dug-times-gish)}
+.cuneiform-sign-dug-times-gish-after::after{content:var(--cuneiform-sign-dug-times-gish)}
+.cuneiform-sign-dug-times-gish-both::after, .cuneiform-sign-dug-times-gish-both::before {content:var(--cuneiform-sign-dug-times-gish)}
+.cuneiform-sign-dug-times-gish-list { list-style: var(--cuneiform-sign-dug-times-gish)}
+
+
+
+.cuneiform-sign-dug-times-ha::before, .cuneiform-sign-dug-times-ha-before::before{ content:var(--cuneiform-sign-dug-times-ha)}
+.cuneiform-sign-dug-times-ha-after::after{content:var(--cuneiform-sign-dug-times-ha)}
+.cuneiform-sign-dug-times-ha-both::after, .cuneiform-sign-dug-times-ha-both::before {content:var(--cuneiform-sign-dug-times-ha)}
+.cuneiform-sign-dug-times-ha-list { list-style: var(--cuneiform-sign-dug-times-ha)}
+
+
+
+.cuneiform-sign-dug-times-hi::before, .cuneiform-sign-dug-times-hi-before::before{ content:var(--cuneiform-sign-dug-times-hi)}
+.cuneiform-sign-dug-times-hi-after::after{content:var(--cuneiform-sign-dug-times-hi)}
+.cuneiform-sign-dug-times-hi-both::after, .cuneiform-sign-dug-times-hi-both::before {content:var(--cuneiform-sign-dug-times-hi)}
+.cuneiform-sign-dug-times-hi-list { list-style: var(--cuneiform-sign-dug-times-hi)}
+
+
+
+.cuneiform-sign-dug-times-igi-gunu::before, .cuneiform-sign-dug-times-igi-gunu-before::before{ content:var(--cuneiform-sign-dug-times-igi-gunu)}
+.cuneiform-sign-dug-times-igi-gunu-after::after{content:var(--cuneiform-sign-dug-times-igi-gunu)}
+.cuneiform-sign-dug-times-igi-gunu-both::after, .cuneiform-sign-dug-times-igi-gunu-both::before {content:var(--cuneiform-sign-dug-times-igi-gunu)}
+.cuneiform-sign-dug-times-igi-gunu-list { list-style: var(--cuneiform-sign-dug-times-igi-gunu)}
+
+
+
+.cuneiform-sign-dug-times-kaskal::before, .cuneiform-sign-dug-times-kaskal-before::before{ content:var(--cuneiform-sign-dug-times-kaskal)}
+.cuneiform-sign-dug-times-kaskal-after::after{content:var(--cuneiform-sign-dug-times-kaskal)}
+.cuneiform-sign-dug-times-kaskal-both::after, .cuneiform-sign-dug-times-kaskal-both::before {content:var(--cuneiform-sign-dug-times-kaskal)}
+.cuneiform-sign-dug-times-kaskal-list { list-style: var(--cuneiform-sign-dug-times-kaskal)}
+
+
+
+.cuneiform-sign-dug-times-kur::before, .cuneiform-sign-dug-times-kur-before::before{ content:var(--cuneiform-sign-dug-times-kur)}
+.cuneiform-sign-dug-times-kur-after::after{content:var(--cuneiform-sign-dug-times-kur)}
+.cuneiform-sign-dug-times-kur-both::after, .cuneiform-sign-dug-times-kur-both::before {content:var(--cuneiform-sign-dug-times-kur)}
+.cuneiform-sign-dug-times-kur-list { list-style: var(--cuneiform-sign-dug-times-kur)}
+
+
+
+.cuneiform-sign-dug-times-kushu2::before, .cuneiform-sign-dug-times-kushu2-before::before{ content:var(--cuneiform-sign-dug-times-kushu2)}
+.cuneiform-sign-dug-times-kushu2-after::after{content:var(--cuneiform-sign-dug-times-kushu2)}
+.cuneiform-sign-dug-times-kushu2-both::after, .cuneiform-sign-dug-times-kushu2-both::before {content:var(--cuneiform-sign-dug-times-kushu2)}
+.cuneiform-sign-dug-times-kushu2-list { list-style: var(--cuneiform-sign-dug-times-kushu2)}
+
+
+
+.cuneiform-sign-dug-times-kushu2-plus-kaskal::before, .cuneiform-sign-dug-times-kushu2-plus-kaskal-before::before{ content:var(--cuneiform-sign-dug-times-kushu2-plus-kaskal)}
+.cuneiform-sign-dug-times-kushu2-plus-kaskal-after::after{content:var(--cuneiform-sign-dug-times-kushu2-plus-kaskal)}
+.cuneiform-sign-dug-times-kushu2-plus-kaskal-both::after, .cuneiform-sign-dug-times-kushu2-plus-kaskal-both::before {content:var(--cuneiform-sign-dug-times-kushu2-plus-kaskal)}
+.cuneiform-sign-dug-times-kushu2-plus-kaskal-list { list-style: var(--cuneiform-sign-dug-times-kushu2-plus-kaskal)}
+
+
+
+.cuneiform-sign-dug-times-lak-020::before, .cuneiform-sign-dug-times-lak-020-before::before{ content:var(--cuneiform-sign-dug-times-lak-020)}
+.cuneiform-sign-dug-times-lak-020-after::after{content:var(--cuneiform-sign-dug-times-lak-020)}
+.cuneiform-sign-dug-times-lak-020-both::after, .cuneiform-sign-dug-times-lak-020-both::before {content:var(--cuneiform-sign-dug-times-lak-020)}
+.cuneiform-sign-dug-times-lak-020-list { list-style: var(--cuneiform-sign-dug-times-lak-020)}
+
+
+
+.cuneiform-sign-dug-times-lam::before, .cuneiform-sign-dug-times-lam-before::before{ content:var(--cuneiform-sign-dug-times-lam)}
+.cuneiform-sign-dug-times-lam-after::after{content:var(--cuneiform-sign-dug-times-lam)}
+.cuneiform-sign-dug-times-lam-both::after, .cuneiform-sign-dug-times-lam-both::before {content:var(--cuneiform-sign-dug-times-lam)}
+.cuneiform-sign-dug-times-lam-list { list-style: var(--cuneiform-sign-dug-times-lam)}
+
+
+
+.cuneiform-sign-dug-times-lam-times-kur::before, .cuneiform-sign-dug-times-lam-times-kur-before::before{ content:var(--cuneiform-sign-dug-times-lam-times-kur)}
+.cuneiform-sign-dug-times-lam-times-kur-after::after{content:var(--cuneiform-sign-dug-times-lam-times-kur)}
+.cuneiform-sign-dug-times-lam-times-kur-both::after, .cuneiform-sign-dug-times-lam-times-kur-both::before {content:var(--cuneiform-sign-dug-times-lam-times-kur)}
+.cuneiform-sign-dug-times-lam-times-kur-list { list-style: var(--cuneiform-sign-dug-times-lam-times-kur)}
+
+
+
+.cuneiform-sign-dug-times-luh-plus-gish::before, .cuneiform-sign-dug-times-luh-plus-gish-before::before{ content:var(--cuneiform-sign-dug-times-luh-plus-gish)}
+.cuneiform-sign-dug-times-luh-plus-gish-after::after{content:var(--cuneiform-sign-dug-times-luh-plus-gish)}
+.cuneiform-sign-dug-times-luh-plus-gish-both::after, .cuneiform-sign-dug-times-luh-plus-gish-both::before {content:var(--cuneiform-sign-dug-times-luh-plus-gish)}
+.cuneiform-sign-dug-times-luh-plus-gish-list { list-style: var(--cuneiform-sign-dug-times-luh-plus-gish)}
+
+
+
+.cuneiform-sign-dug-times-mash::before, .cuneiform-sign-dug-times-mash-before::before{ content:var(--cuneiform-sign-dug-times-mash)}
+.cuneiform-sign-dug-times-mash-after::after{content:var(--cuneiform-sign-dug-times-mash)}
+.cuneiform-sign-dug-times-mash-both::after, .cuneiform-sign-dug-times-mash-both::before {content:var(--cuneiform-sign-dug-times-mash)}
+.cuneiform-sign-dug-times-mash-list { list-style: var(--cuneiform-sign-dug-times-mash)}
+
+
+
+.cuneiform-sign-dug-times-mes::before, .cuneiform-sign-dug-times-mes-before::before{ content:var(--cuneiform-sign-dug-times-mes)}
+.cuneiform-sign-dug-times-mes-after::after{content:var(--cuneiform-sign-dug-times-mes)}
+.cuneiform-sign-dug-times-mes-both::after, .cuneiform-sign-dug-times-mes-both::before {content:var(--cuneiform-sign-dug-times-mes)}
+.cuneiform-sign-dug-times-mes-list { list-style: var(--cuneiform-sign-dug-times-mes)}
+
+
+
+.cuneiform-sign-dug-times-mi::before, .cuneiform-sign-dug-times-mi-before::before{ content:var(--cuneiform-sign-dug-times-mi)}
+.cuneiform-sign-dug-times-mi-after::after{content:var(--cuneiform-sign-dug-times-mi)}
+.cuneiform-sign-dug-times-mi-both::after, .cuneiform-sign-dug-times-mi-both::before {content:var(--cuneiform-sign-dug-times-mi)}
+.cuneiform-sign-dug-times-mi-list { list-style: var(--cuneiform-sign-dug-times-mi)}
+
+
+
+.cuneiform-sign-dug-times-ni::before, .cuneiform-sign-dug-times-ni-before::before{ content:var(--cuneiform-sign-dug-times-ni)}
+.cuneiform-sign-dug-times-ni-after::after{content:var(--cuneiform-sign-dug-times-ni)}
+.cuneiform-sign-dug-times-ni-both::after, .cuneiform-sign-dug-times-ni-both::before {content:var(--cuneiform-sign-dug-times-ni)}
+.cuneiform-sign-dug-times-ni-list { list-style: var(--cuneiform-sign-dug-times-ni)}
+
+
+
+.cuneiform-sign-dug-times-pi::before, .cuneiform-sign-dug-times-pi-before::before{ content:var(--cuneiform-sign-dug-times-pi)}
+.cuneiform-sign-dug-times-pi-after::after{content:var(--cuneiform-sign-dug-times-pi)}
+.cuneiform-sign-dug-times-pi-both::after, .cuneiform-sign-dug-times-pi-both::before {content:var(--cuneiform-sign-dug-times-pi)}
+.cuneiform-sign-dug-times-pi-list { list-style: var(--cuneiform-sign-dug-times-pi)}
+
+
+
+.cuneiform-sign-dug-times-she::before, .cuneiform-sign-dug-times-she-before::before{ content:var(--cuneiform-sign-dug-times-she)}
+.cuneiform-sign-dug-times-she-after::after{content:var(--cuneiform-sign-dug-times-she)}
+.cuneiform-sign-dug-times-she-both::after, .cuneiform-sign-dug-times-she-both::before {content:var(--cuneiform-sign-dug-times-she)}
+.cuneiform-sign-dug-times-she-list { list-style: var(--cuneiform-sign-dug-times-she)}
+
+
+
+.cuneiform-sign-dug-times-si-gunu::before, .cuneiform-sign-dug-times-si-gunu-before::before{ content:var(--cuneiform-sign-dug-times-si-gunu)}
+.cuneiform-sign-dug-times-si-gunu-after::after{content:var(--cuneiform-sign-dug-times-si-gunu)}
+.cuneiform-sign-dug-times-si-gunu-both::after, .cuneiform-sign-dug-times-si-gunu-both::before {content:var(--cuneiform-sign-dug-times-si-gunu)}
+.cuneiform-sign-dug-times-si-gunu-list { list-style: var(--cuneiform-sign-dug-times-si-gunu)}
+
+
+
+.cuneiform-sign-e2-times-kur::before, .cuneiform-sign-e2-times-kur-before::before{ content:var(--cuneiform-sign-e2-times-kur)}
+.cuneiform-sign-e2-times-kur-after::after{content:var(--cuneiform-sign-e2-times-kur)}
+.cuneiform-sign-e2-times-kur-both::after, .cuneiform-sign-e2-times-kur-both::before {content:var(--cuneiform-sign-e2-times-kur)}
+.cuneiform-sign-e2-times-kur-list { list-style: var(--cuneiform-sign-e2-times-kur)}
+
+
+
+.cuneiform-sign-e2-times-pap::before, .cuneiform-sign-e2-times-pap-before::before{ content:var(--cuneiform-sign-e2-times-pap)}
+.cuneiform-sign-e2-times-pap-after::after{content:var(--cuneiform-sign-e2-times-pap)}
+.cuneiform-sign-e2-times-pap-both::after, .cuneiform-sign-e2-times-pap-both::before {content:var(--cuneiform-sign-e2-times-pap)}
+.cuneiform-sign-e2-times-pap-list { list-style: var(--cuneiform-sign-e2-times-pap)}
+
+
+
+.cuneiform-sign-erin2-x::before, .cuneiform-sign-erin2-x-before::before{ content:var(--cuneiform-sign-erin2-x)}
+.cuneiform-sign-erin2-x-after::after{content:var(--cuneiform-sign-erin2-x)}
+.cuneiform-sign-erin2-x-both::after, .cuneiform-sign-erin2-x-both::before {content:var(--cuneiform-sign-erin2-x)}
+.cuneiform-sign-erin2-x-list { list-style: var(--cuneiform-sign-erin2-x)}
+
+
+
+.cuneiform-sign-esh2-crossing-esh2::before, .cuneiform-sign-esh2-crossing-esh2-before::before{ content:var(--cuneiform-sign-esh2-crossing-esh2)}
+.cuneiform-sign-esh2-crossing-esh2-after::after{content:var(--cuneiform-sign-esh2-crossing-esh2)}
+.cuneiform-sign-esh2-crossing-esh2-both::after, .cuneiform-sign-esh2-crossing-esh2-both::before {content:var(--cuneiform-sign-esh2-crossing-esh2)}
+.cuneiform-sign-esh2-crossing-esh2-list { list-style: var(--cuneiform-sign-esh2-crossing-esh2)}
+
+
+
+.cuneiform-sign-ezen-sheshig-times-ash::before, .cuneiform-sign-ezen-sheshig-times-ash-before::before{ content:var(--cuneiform-sign-ezen-sheshig-times-ash)}
+.cuneiform-sign-ezen-sheshig-times-ash-after::after{content:var(--cuneiform-sign-ezen-sheshig-times-ash)}
+.cuneiform-sign-ezen-sheshig-times-ash-both::after, .cuneiform-sign-ezen-sheshig-times-ash-both::before {content:var(--cuneiform-sign-ezen-sheshig-times-ash)}
+.cuneiform-sign-ezen-sheshig-times-ash-list { list-style: var(--cuneiform-sign-ezen-sheshig-times-ash)}
+
+
+
+.cuneiform-sign-ezen-sheshig-times-hi::before, .cuneiform-sign-ezen-sheshig-times-hi-before::before{ content:var(--cuneiform-sign-ezen-sheshig-times-hi)}
+.cuneiform-sign-ezen-sheshig-times-hi-after::after{content:var(--cuneiform-sign-ezen-sheshig-times-hi)}
+.cuneiform-sign-ezen-sheshig-times-hi-both::after, .cuneiform-sign-ezen-sheshig-times-hi-both::before {content:var(--cuneiform-sign-ezen-sheshig-times-hi)}
+.cuneiform-sign-ezen-sheshig-times-hi-list { list-style: var(--cuneiform-sign-ezen-sheshig-times-hi)}
+
+
+
+.cuneiform-sign-ezen-sheshig-times-igi-gunu::before, .cuneiform-sign-ezen-sheshig-times-igi-gunu-before::before{ content:var(--cuneiform-sign-ezen-sheshig-times-igi-gunu)}
+.cuneiform-sign-ezen-sheshig-times-igi-gunu-after::after{content:var(--cuneiform-sign-ezen-sheshig-times-igi-gunu)}
+.cuneiform-sign-ezen-sheshig-times-igi-gunu-both::after, .cuneiform-sign-ezen-sheshig-times-igi-gunu-both::before {content:var(--cuneiform-sign-ezen-sheshig-times-igi-gunu)}
+.cuneiform-sign-ezen-sheshig-times-igi-gunu-list { list-style: var(--cuneiform-sign-ezen-sheshig-times-igi-gunu)}
+
+
+
+.cuneiform-sign-ezen-sheshig-times-la::before, .cuneiform-sign-ezen-sheshig-times-la-before::before{ content:var(--cuneiform-sign-ezen-sheshig-times-la)}
+.cuneiform-sign-ezen-sheshig-times-la-after::after{content:var(--cuneiform-sign-ezen-sheshig-times-la)}
+.cuneiform-sign-ezen-sheshig-times-la-both::after, .cuneiform-sign-ezen-sheshig-times-la-both::before {content:var(--cuneiform-sign-ezen-sheshig-times-la)}
+.cuneiform-sign-ezen-sheshig-times-la-list { list-style: var(--cuneiform-sign-ezen-sheshig-times-la)}
+
+
+
+.cuneiform-sign-ezen-sheshig-times-lal::before, .cuneiform-sign-ezen-sheshig-times-lal-before::before{ content:var(--cuneiform-sign-ezen-sheshig-times-lal)}
+.cuneiform-sign-ezen-sheshig-times-lal-after::after{content:var(--cuneiform-sign-ezen-sheshig-times-lal)}
+.cuneiform-sign-ezen-sheshig-times-lal-both::after, .cuneiform-sign-ezen-sheshig-times-lal-both::before {content:var(--cuneiform-sign-ezen-sheshig-times-lal)}
+.cuneiform-sign-ezen-sheshig-times-lal-list { list-style: var(--cuneiform-sign-ezen-sheshig-times-lal)}
+
+
+
+.cuneiform-sign-ezen-sheshig-times-me::before, .cuneiform-sign-ezen-sheshig-times-me-before::before{ content:var(--cuneiform-sign-ezen-sheshig-times-me)}
+.cuneiform-sign-ezen-sheshig-times-me-after::after{content:var(--cuneiform-sign-ezen-sheshig-times-me)}
+.cuneiform-sign-ezen-sheshig-times-me-both::after, .cuneiform-sign-ezen-sheshig-times-me-both::before {content:var(--cuneiform-sign-ezen-sheshig-times-me)}
+.cuneiform-sign-ezen-sheshig-times-me-list { list-style: var(--cuneiform-sign-ezen-sheshig-times-me)}
+
+
+
+.cuneiform-sign-ezen-sheshig-times-mes::before, .cuneiform-sign-ezen-sheshig-times-mes-before::before{ content:var(--cuneiform-sign-ezen-sheshig-times-mes)}
+.cuneiform-sign-ezen-sheshig-times-mes-after::after{content:var(--cuneiform-sign-ezen-sheshig-times-mes)}
+.cuneiform-sign-ezen-sheshig-times-mes-both::after, .cuneiform-sign-ezen-sheshig-times-mes-both::before {content:var(--cuneiform-sign-ezen-sheshig-times-mes)}
+.cuneiform-sign-ezen-sheshig-times-mes-list { list-style: var(--cuneiform-sign-ezen-sheshig-times-mes)}
+
+
+
+.cuneiform-sign-ezen-sheshig-times-su::before, .cuneiform-sign-ezen-sheshig-times-su-before::before{ content:var(--cuneiform-sign-ezen-sheshig-times-su)}
+.cuneiform-sign-ezen-sheshig-times-su-after::after{content:var(--cuneiform-sign-ezen-sheshig-times-su)}
+.cuneiform-sign-ezen-sheshig-times-su-both::after, .cuneiform-sign-ezen-sheshig-times-su-both::before {content:var(--cuneiform-sign-ezen-sheshig-times-su)}
+.cuneiform-sign-ezen-sheshig-times-su-list { list-style: var(--cuneiform-sign-ezen-sheshig-times-su)}
+
+
+
+.cuneiform-sign-ezen-times-su::before, .cuneiform-sign-ezen-times-su-before::before{ content:var(--cuneiform-sign-ezen-times-su)}
+.cuneiform-sign-ezen-times-su-after::after{content:var(--cuneiform-sign-ezen-times-su)}
+.cuneiform-sign-ezen-times-su-both::after, .cuneiform-sign-ezen-times-su-both::before {content:var(--cuneiform-sign-ezen-times-su)}
+.cuneiform-sign-ezen-times-su-list { list-style: var(--cuneiform-sign-ezen-times-su)}
+
+
+
+.cuneiform-sign-ga2-times-bahar2::before, .cuneiform-sign-ga2-times-bahar2-before::before{ content:var(--cuneiform-sign-ga2-times-bahar2)}
+.cuneiform-sign-ga2-times-bahar2-after::after{content:var(--cuneiform-sign-ga2-times-bahar2)}
+.cuneiform-sign-ga2-times-bahar2-both::after, .cuneiform-sign-ga2-times-bahar2-both::before {content:var(--cuneiform-sign-ga2-times-bahar2)}
+.cuneiform-sign-ga2-times-bahar2-list { list-style: var(--cuneiform-sign-ga2-times-bahar2)}
+
+
+
+.cuneiform-sign-ga2-times-dim-gunu::before, .cuneiform-sign-ga2-times-dim-gunu-before::before{ content:var(--cuneiform-sign-ga2-times-dim-gunu)}
+.cuneiform-sign-ga2-times-dim-gunu-after::after{content:var(--cuneiform-sign-ga2-times-dim-gunu)}
+.cuneiform-sign-ga2-times-dim-gunu-both::after, .cuneiform-sign-ga2-times-dim-gunu-both::before {content:var(--cuneiform-sign-ga2-times-dim-gunu)}
+.cuneiform-sign-ga2-times-dim-gunu-list { list-style: var(--cuneiform-sign-ga2-times-dim-gunu)}
+
+
+
+.cuneiform-sign-ga2-times-dug-times-igi-gunu::before, .cuneiform-sign-ga2-times-dug-times-igi-gunu-before::before{ content:var(--cuneiform-sign-ga2-times-dug-times-igi-gunu)}
+.cuneiform-sign-ga2-times-dug-times-igi-gunu-after::after{content:var(--cuneiform-sign-ga2-times-dug-times-igi-gunu)}
+.cuneiform-sign-ga2-times-dug-times-igi-gunu-both::after, .cuneiform-sign-ga2-times-dug-times-igi-gunu-both::before {content:var(--cuneiform-sign-ga2-times-dug-times-igi-gunu)}
+.cuneiform-sign-ga2-times-dug-times-igi-gunu-list { list-style: var(--cuneiform-sign-ga2-times-dug-times-igi-gunu)}
+
+
+
+.cuneiform-sign-ga2-times-dug-times-kaskal::before, .cuneiform-sign-ga2-times-dug-times-kaskal-before::before{ content:var(--cuneiform-sign-ga2-times-dug-times-kaskal)}
+.cuneiform-sign-ga2-times-dug-times-kaskal-after::after{content:var(--cuneiform-sign-ga2-times-dug-times-kaskal)}
+.cuneiform-sign-ga2-times-dug-times-kaskal-both::after, .cuneiform-sign-ga2-times-dug-times-kaskal-both::before {content:var(--cuneiform-sign-ga2-times-dug-times-kaskal)}
+.cuneiform-sign-ga2-times-dug-times-kaskal-list { list-style: var(--cuneiform-sign-ga2-times-dug-times-kaskal)}
+
+
+
+.cuneiform-sign-ga2-times-eren::before, .cuneiform-sign-ga2-times-eren-before::before{ content:var(--cuneiform-sign-ga2-times-eren)}
+.cuneiform-sign-ga2-times-eren-after::after{content:var(--cuneiform-sign-ga2-times-eren)}
+.cuneiform-sign-ga2-times-eren-both::after, .cuneiform-sign-ga2-times-eren-both::before {content:var(--cuneiform-sign-ga2-times-eren)}
+.cuneiform-sign-ga2-times-eren-list { list-style: var(--cuneiform-sign-ga2-times-eren)}
+
+
+
+.cuneiform-sign-ga2-times-ga::before, .cuneiform-sign-ga2-times-ga-before::before{ content:var(--cuneiform-sign-ga2-times-ga)}
+.cuneiform-sign-ga2-times-ga-after::after{content:var(--cuneiform-sign-ga2-times-ga)}
+.cuneiform-sign-ga2-times-ga-both::after, .cuneiform-sign-ga2-times-ga-both::before {content:var(--cuneiform-sign-ga2-times-ga)}
+.cuneiform-sign-ga2-times-ga-list { list-style: var(--cuneiform-sign-ga2-times-ga)}
+
+
+
+.cuneiform-sign-ga2-times-gar-plus-di::before, .cuneiform-sign-ga2-times-gar-plus-di-before::before{ content:var(--cuneiform-sign-ga2-times-gar-plus-di)}
+.cuneiform-sign-ga2-times-gar-plus-di-after::after{content:var(--cuneiform-sign-ga2-times-gar-plus-di)}
+.cuneiform-sign-ga2-times-gar-plus-di-both::after, .cuneiform-sign-ga2-times-gar-plus-di-both::before {content:var(--cuneiform-sign-ga2-times-gar-plus-di)}
+.cuneiform-sign-ga2-times-gar-plus-di-list { list-style: var(--cuneiform-sign-ga2-times-gar-plus-di)}
+
+
+
+.cuneiform-sign-ga2-times-gar-plus-ne::before, .cuneiform-sign-ga2-times-gar-plus-ne-before::before{ content:var(--cuneiform-sign-ga2-times-gar-plus-ne)}
+.cuneiform-sign-ga2-times-gar-plus-ne-after::after{content:var(--cuneiform-sign-ga2-times-gar-plus-ne)}
+.cuneiform-sign-ga2-times-gar-plus-ne-both::after, .cuneiform-sign-ga2-times-gar-plus-ne-both::before {content:var(--cuneiform-sign-ga2-times-gar-plus-ne)}
+.cuneiform-sign-ga2-times-gar-plus-ne-list { list-style: var(--cuneiform-sign-ga2-times-gar-plus-ne)}
+
+
+
+.cuneiform-sign-ga2-times-ha-plus-a::before, .cuneiform-sign-ga2-times-ha-plus-a-before::before{ content:var(--cuneiform-sign-ga2-times-ha-plus-a)}
+.cuneiform-sign-ga2-times-ha-plus-a-after::after{content:var(--cuneiform-sign-ga2-times-ha-plus-a)}
+.cuneiform-sign-ga2-times-ha-plus-a-both::after, .cuneiform-sign-ga2-times-ha-plus-a-both::before {content:var(--cuneiform-sign-ga2-times-ha-plus-a)}
+.cuneiform-sign-ga2-times-ha-plus-a-list { list-style: var(--cuneiform-sign-ga2-times-ha-plus-a)}
+
+
+
+.cuneiform-sign-ga2-times-kushu2-plus-kaskal::before, .cuneiform-sign-ga2-times-kushu2-plus-kaskal-before::before{ content:var(--cuneiform-sign-ga2-times-kushu2-plus-kaskal)}
+.cuneiform-sign-ga2-times-kushu2-plus-kaskal-after::after{content:var(--cuneiform-sign-ga2-times-kushu2-plus-kaskal)}
+.cuneiform-sign-ga2-times-kushu2-plus-kaskal-both::after, .cuneiform-sign-ga2-times-kushu2-plus-kaskal-both::before {content:var(--cuneiform-sign-ga2-times-kushu2-plus-kaskal)}
+.cuneiform-sign-ga2-times-kushu2-plus-kaskal-list { list-style: var(--cuneiform-sign-ga2-times-kushu2-plus-kaskal)}
+
+
+
+.cuneiform-sign-ga2-times-lam::before, .cuneiform-sign-ga2-times-lam-before::before{ content:var(--cuneiform-sign-ga2-times-lam)}
+.cuneiform-sign-ga2-times-lam-after::after{content:var(--cuneiform-sign-ga2-times-lam)}
+.cuneiform-sign-ga2-times-lam-both::after, .cuneiform-sign-ga2-times-lam-both::before {content:var(--cuneiform-sign-ga2-times-lam)}
+.cuneiform-sign-ga2-times-lam-list { list-style: var(--cuneiform-sign-ga2-times-lam)}
+
+
+
+.cuneiform-sign-ga2-times-lam-times-kur::before, .cuneiform-sign-ga2-times-lam-times-kur-before::before{ content:var(--cuneiform-sign-ga2-times-lam-times-kur)}
+.cuneiform-sign-ga2-times-lam-times-kur-after::after{content:var(--cuneiform-sign-ga2-times-lam-times-kur)}
+.cuneiform-sign-ga2-times-lam-times-kur-both::after, .cuneiform-sign-ga2-times-lam-times-kur-both::before {content:var(--cuneiform-sign-ga2-times-lam-times-kur)}
+.cuneiform-sign-ga2-times-lam-times-kur-list { list-style: var(--cuneiform-sign-ga2-times-lam-times-kur)}
+
+
+
+.cuneiform-sign-ga2-times-luh::before, .cuneiform-sign-ga2-times-luh-before::before{ content:var(--cuneiform-sign-ga2-times-luh)}
+.cuneiform-sign-ga2-times-luh-after::after{content:var(--cuneiform-sign-ga2-times-luh)}
+.cuneiform-sign-ga2-times-luh-both::after, .cuneiform-sign-ga2-times-luh-both::before {content:var(--cuneiform-sign-ga2-times-luh)}
+.cuneiform-sign-ga2-times-luh-list { list-style: var(--cuneiform-sign-ga2-times-luh)}
+
+
+
+.cuneiform-sign-ga2-times-mush::before, .cuneiform-sign-ga2-times-mush-before::before{ content:var(--cuneiform-sign-ga2-times-mush)}
+.cuneiform-sign-ga2-times-mush-after::after{content:var(--cuneiform-sign-ga2-times-mush)}
+.cuneiform-sign-ga2-times-mush-both::after, .cuneiform-sign-ga2-times-mush-both::before {content:var(--cuneiform-sign-ga2-times-mush)}
+.cuneiform-sign-ga2-times-mush-list { list-style: var(--cuneiform-sign-ga2-times-mush)}
+
+
+
+.cuneiform-sign-ga2-times-ne::before, .cuneiform-sign-ga2-times-ne-before::before{ content:var(--cuneiform-sign-ga2-times-ne)}
+.cuneiform-sign-ga2-times-ne-after::after{content:var(--cuneiform-sign-ga2-times-ne)}
+.cuneiform-sign-ga2-times-ne-both::after, .cuneiform-sign-ga2-times-ne-both::before {content:var(--cuneiform-sign-ga2-times-ne)}
+.cuneiform-sign-ga2-times-ne-list { list-style: var(--cuneiform-sign-ga2-times-ne)}
+
+
+
+.cuneiform-sign-ga2-times-ne-plus-e2::before, .cuneiform-sign-ga2-times-ne-plus-e2-before::before{ content:var(--cuneiform-sign-ga2-times-ne-plus-e2)}
+.cuneiform-sign-ga2-times-ne-plus-e2-after::after{content:var(--cuneiform-sign-ga2-times-ne-plus-e2)}
+.cuneiform-sign-ga2-times-ne-plus-e2-both::after, .cuneiform-sign-ga2-times-ne-plus-e2-both::before {content:var(--cuneiform-sign-ga2-times-ne-plus-e2)}
+.cuneiform-sign-ga2-times-ne-plus-e2-list { list-style: var(--cuneiform-sign-ga2-times-ne-plus-e2)}
+
+
+
+.cuneiform-sign-ga2-times-ne-plus-gi::before, .cuneiform-sign-ga2-times-ne-plus-gi-before::before{ content:var(--cuneiform-sign-ga2-times-ne-plus-gi)}
+.cuneiform-sign-ga2-times-ne-plus-gi-after::after{content:var(--cuneiform-sign-ga2-times-ne-plus-gi)}
+.cuneiform-sign-ga2-times-ne-plus-gi-both::after, .cuneiform-sign-ga2-times-ne-plus-gi-both::before {content:var(--cuneiform-sign-ga2-times-ne-plus-gi)}
+.cuneiform-sign-ga2-times-ne-plus-gi-list { list-style: var(--cuneiform-sign-ga2-times-ne-plus-gi)}
+
+
+
+.cuneiform-sign-ga2-times-shim::before, .cuneiform-sign-ga2-times-shim-before::before{ content:var(--cuneiform-sign-ga2-times-shim)}
+.cuneiform-sign-ga2-times-shim-after::after{content:var(--cuneiform-sign-ga2-times-shim)}
+.cuneiform-sign-ga2-times-shim-both::after, .cuneiform-sign-ga2-times-shim-both::before {content:var(--cuneiform-sign-ga2-times-shim)}
+.cuneiform-sign-ga2-times-shim-list { list-style: var(--cuneiform-sign-ga2-times-shim)}
+
+
+
+.cuneiform-sign-ga2-times-ziz2::before, .cuneiform-sign-ga2-times-ziz2-before::before{ content:var(--cuneiform-sign-ga2-times-ziz2)}
+.cuneiform-sign-ga2-times-ziz2-after::after{content:var(--cuneiform-sign-ga2-times-ziz2)}
+.cuneiform-sign-ga2-times-ziz2-both::after, .cuneiform-sign-ga2-times-ziz2-both::before {content:var(--cuneiform-sign-ga2-times-ziz2)}
+.cuneiform-sign-ga2-times-ziz2-list { list-style: var(--cuneiform-sign-ga2-times-ziz2)}
+
+
+
+.cuneiform-sign-gaba-rotated-ninety-degrees::before, .cuneiform-sign-gaba-rotated-ninety-degrees-before::before{ content:var(--cuneiform-sign-gaba-rotated-ninety-degrees)}
+.cuneiform-sign-gaba-rotated-ninety-degrees-after::after{content:var(--cuneiform-sign-gaba-rotated-ninety-degrees)}
+.cuneiform-sign-gaba-rotated-ninety-degrees-both::after, .cuneiform-sign-gaba-rotated-ninety-degrees-both::before {content:var(--cuneiform-sign-gaba-rotated-ninety-degrees)}
+.cuneiform-sign-gaba-rotated-ninety-degrees-list { list-style: var(--cuneiform-sign-gaba-rotated-ninety-degrees)}
+
+
+
+.cuneiform-sign-geshtin-times-u::before, .cuneiform-sign-geshtin-times-u-before::before{ content:var(--cuneiform-sign-geshtin-times-u)}
+.cuneiform-sign-geshtin-times-u-after::after{content:var(--cuneiform-sign-geshtin-times-u)}
+.cuneiform-sign-geshtin-times-u-both::after, .cuneiform-sign-geshtin-times-u-both::before {content:var(--cuneiform-sign-geshtin-times-u)}
+.cuneiform-sign-geshtin-times-u-list { list-style: var(--cuneiform-sign-geshtin-times-u)}
+
+
+
+.cuneiform-sign-gish-times-gish-crossing-gish::before, .cuneiform-sign-gish-times-gish-crossing-gish-before::before{ content:var(--cuneiform-sign-gish-times-gish-crossing-gish)}
+.cuneiform-sign-gish-times-gish-crossing-gish-after::after{content:var(--cuneiform-sign-gish-times-gish-crossing-gish)}
+.cuneiform-sign-gish-times-gish-crossing-gish-both::after, .cuneiform-sign-gish-times-gish-crossing-gish-both::before {content:var(--cuneiform-sign-gish-times-gish-crossing-gish)}
+.cuneiform-sign-gish-times-gish-crossing-gish-list { list-style: var(--cuneiform-sign-gish-times-gish-crossing-gish)}
+
+
+
+.cuneiform-sign-gu2-times-igi-gunu::before, .cuneiform-sign-gu2-times-igi-gunu-before::before{ content:var(--cuneiform-sign-gu2-times-igi-gunu)}
+.cuneiform-sign-gu2-times-igi-gunu-after::after{content:var(--cuneiform-sign-gu2-times-igi-gunu)}
+.cuneiform-sign-gu2-times-igi-gunu-both::after, .cuneiform-sign-gu2-times-igi-gunu-both::before {content:var(--cuneiform-sign-gu2-times-igi-gunu)}
+.cuneiform-sign-gu2-times-igi-gunu-list { list-style: var(--cuneiform-sign-gu2-times-igi-gunu)}
+
+
+
+.cuneiform-sign-gud-plus-gish-times-tak4::before, .cuneiform-sign-gud-plus-gish-times-tak4-before::before{ content:var(--cuneiform-sign-gud-plus-gish-times-tak4)}
+.cuneiform-sign-gud-plus-gish-times-tak4-after::after{content:var(--cuneiform-sign-gud-plus-gish-times-tak4)}
+.cuneiform-sign-gud-plus-gish-times-tak4-both::after, .cuneiform-sign-gud-plus-gish-times-tak4-both::before {content:var(--cuneiform-sign-gud-plus-gish-times-tak4)}
+.cuneiform-sign-gud-plus-gish-times-tak4-list { list-style: var(--cuneiform-sign-gud-plus-gish-times-tak4)}
+
+
+
+.cuneiform-sign-ha-tenu-gunu::before, .cuneiform-sign-ha-tenu-gunu-before::before{ content:var(--cuneiform-sign-ha-tenu-gunu)}
+.cuneiform-sign-ha-tenu-gunu-after::after{content:var(--cuneiform-sign-ha-tenu-gunu)}
+.cuneiform-sign-ha-tenu-gunu-both::after, .cuneiform-sign-ha-tenu-gunu-both::before {content:var(--cuneiform-sign-ha-tenu-gunu)}
+.cuneiform-sign-ha-tenu-gunu-list { list-style: var(--cuneiform-sign-ha-tenu-gunu)}
+
+
+
+.cuneiform-sign-hi-times-ash-over-hi-times-ash::before, .cuneiform-sign-hi-times-ash-over-hi-times-ash-before::before{ content:var(--cuneiform-sign-hi-times-ash-over-hi-times-ash)}
+.cuneiform-sign-hi-times-ash-over-hi-times-ash-after::after{content:var(--cuneiform-sign-hi-times-ash-over-hi-times-ash)}
+.cuneiform-sign-hi-times-ash-over-hi-times-ash-both::after, .cuneiform-sign-hi-times-ash-over-hi-times-ash-both::before {content:var(--cuneiform-sign-hi-times-ash-over-hi-times-ash)}
+.cuneiform-sign-hi-times-ash-over-hi-times-ash-list { list-style: var(--cuneiform-sign-hi-times-ash-over-hi-times-ash)}
+
+
+
+.cuneiform-sign-ka-times-bu::before, .cuneiform-sign-ka-times-bu-before::before{ content:var(--cuneiform-sign-ka-times-bu)}
+.cuneiform-sign-ka-times-bu-after::after{content:var(--cuneiform-sign-ka-times-bu)}
+.cuneiform-sign-ka-times-bu-both::after, .cuneiform-sign-ka-times-bu-both::before {content:var(--cuneiform-sign-ka-times-bu)}
+.cuneiform-sign-ka-times-bu-list { list-style: var(--cuneiform-sign-ka-times-bu)}
+
+
+
+.cuneiform-sign-ka-times-ka::before, .cuneiform-sign-ka-times-ka-before::before{ content:var(--cuneiform-sign-ka-times-ka)}
+.cuneiform-sign-ka-times-ka-after::after{content:var(--cuneiform-sign-ka-times-ka)}
+.cuneiform-sign-ka-times-ka-both::after, .cuneiform-sign-ka-times-ka-both::before {content:var(--cuneiform-sign-ka-times-ka)}
+.cuneiform-sign-ka-times-ka-list { list-style: var(--cuneiform-sign-ka-times-ka)}
+
+
+
+.cuneiform-sign-ka-times-u-u-u::before, .cuneiform-sign-ka-times-u-u-u-before::before{ content:var(--cuneiform-sign-ka-times-u-u-u)}
+.cuneiform-sign-ka-times-u-u-u-after::after{content:var(--cuneiform-sign-ka-times-u-u-u)}
+.cuneiform-sign-ka-times-u-u-u-both::after, .cuneiform-sign-ka-times-u-u-u-both::before {content:var(--cuneiform-sign-ka-times-u-u-u)}
+.cuneiform-sign-ka-times-u-u-u-list { list-style: var(--cuneiform-sign-ka-times-u-u-u)}
+
+
+
+.cuneiform-sign-ka-times-ur::before, .cuneiform-sign-ka-times-ur-before::before{ content:var(--cuneiform-sign-ka-times-ur)}
+.cuneiform-sign-ka-times-ur-after::after{content:var(--cuneiform-sign-ka-times-ur)}
+.cuneiform-sign-ka-times-ur-both::after, .cuneiform-sign-ka-times-ur-both::before {content:var(--cuneiform-sign-ka-times-ur)}
+.cuneiform-sign-ka-times-ur-list { list-style: var(--cuneiform-sign-ka-times-ur)}
+
+
+
+.cuneiform-sign-lagab-times-zu-over-zu::before, .cuneiform-sign-lagab-times-zu-over-zu-before::before{ content:var(--cuneiform-sign-lagab-times-zu-over-zu)}
+.cuneiform-sign-lagab-times-zu-over-zu-after::after{content:var(--cuneiform-sign-lagab-times-zu-over-zu)}
+.cuneiform-sign-lagab-times-zu-over-zu-both::after, .cuneiform-sign-lagab-times-zu-over-zu-both::before {content:var(--cuneiform-sign-lagab-times-zu-over-zu)}
+.cuneiform-sign-lagab-times-zu-over-zu-list { list-style: var(--cuneiform-sign-lagab-times-zu-over-zu)}
+
+
+
+.cuneiform-sign-lak-003::before, .cuneiform-sign-lak-003-before::before{ content:var(--cuneiform-sign-lak-003)}
+.cuneiform-sign-lak-003-after::after{content:var(--cuneiform-sign-lak-003)}
+.cuneiform-sign-lak-003-both::after, .cuneiform-sign-lak-003-both::before {content:var(--cuneiform-sign-lak-003)}
+.cuneiform-sign-lak-003-list { list-style: var(--cuneiform-sign-lak-003)}
+
+
+
+.cuneiform-sign-lak-021::before, .cuneiform-sign-lak-021-before::before{ content:var(--cuneiform-sign-lak-021)}
+.cuneiform-sign-lak-021-after::after{content:var(--cuneiform-sign-lak-021)}
+.cuneiform-sign-lak-021-both::after, .cuneiform-sign-lak-021-both::before {content:var(--cuneiform-sign-lak-021)}
+.cuneiform-sign-lak-021-list { list-style: var(--cuneiform-sign-lak-021)}
+
+
+
+.cuneiform-sign-lak-025::before, .cuneiform-sign-lak-025-before::before{ content:var(--cuneiform-sign-lak-025)}
+.cuneiform-sign-lak-025-after::after{content:var(--cuneiform-sign-lak-025)}
+.cuneiform-sign-lak-025-both::after, .cuneiform-sign-lak-025-both::before {content:var(--cuneiform-sign-lak-025)}
+.cuneiform-sign-lak-025-list { list-style: var(--cuneiform-sign-lak-025)}
+
+
+
+.cuneiform-sign-lak-030::before, .cuneiform-sign-lak-030-before::before{ content:var(--cuneiform-sign-lak-030)}
+.cuneiform-sign-lak-030-after::after{content:var(--cuneiform-sign-lak-030)}
+.cuneiform-sign-lak-030-both::after, .cuneiform-sign-lak-030-both::before {content:var(--cuneiform-sign-lak-030)}
+.cuneiform-sign-lak-030-list { list-style: var(--cuneiform-sign-lak-030)}
+
+
+
+.cuneiform-sign-lak-050::before, .cuneiform-sign-lak-050-before::before{ content:var(--cuneiform-sign-lak-050)}
+.cuneiform-sign-lak-050-after::after{content:var(--cuneiform-sign-lak-050)}
+.cuneiform-sign-lak-050-both::after, .cuneiform-sign-lak-050-both::before {content:var(--cuneiform-sign-lak-050)}
+.cuneiform-sign-lak-050-list { list-style: var(--cuneiform-sign-lak-050)}
+
+
+
+.cuneiform-sign-lak-051::before, .cuneiform-sign-lak-051-before::before{ content:var(--cuneiform-sign-lak-051)}
+.cuneiform-sign-lak-051-after::after{content:var(--cuneiform-sign-lak-051)}
+.cuneiform-sign-lak-051-both::after, .cuneiform-sign-lak-051-both::before {content:var(--cuneiform-sign-lak-051)}
+.cuneiform-sign-lak-051-list { list-style: var(--cuneiform-sign-lak-051)}
+
+
+
+.cuneiform-sign-lak-062::before, .cuneiform-sign-lak-062-before::before{ content:var(--cuneiform-sign-lak-062)}
+.cuneiform-sign-lak-062-after::after{content:var(--cuneiform-sign-lak-062)}
+.cuneiform-sign-lak-062-both::after, .cuneiform-sign-lak-062-both::before {content:var(--cuneiform-sign-lak-062)}
+.cuneiform-sign-lak-062-list { list-style: var(--cuneiform-sign-lak-062)}
+
+
+
+.cuneiform-sign-lak-079-over-lak-079-gunu::before, .cuneiform-sign-lak-079-over-lak-079-gunu-before::before{ content:var(--cuneiform-sign-lak-079-over-lak-079-gunu)}
+.cuneiform-sign-lak-079-over-lak-079-gunu-after::after{content:var(--cuneiform-sign-lak-079-over-lak-079-gunu)}
+.cuneiform-sign-lak-079-over-lak-079-gunu-both::after, .cuneiform-sign-lak-079-over-lak-079-gunu-both::before {content:var(--cuneiform-sign-lak-079-over-lak-079-gunu)}
+.cuneiform-sign-lak-079-over-lak-079-gunu-list { list-style: var(--cuneiform-sign-lak-079-over-lak-079-gunu)}
+
+
+
+.cuneiform-sign-lak-080::before, .cuneiform-sign-lak-080-before::before{ content:var(--cuneiform-sign-lak-080)}
+.cuneiform-sign-lak-080-after::after{content:var(--cuneiform-sign-lak-080)}
+.cuneiform-sign-lak-080-both::after, .cuneiform-sign-lak-080-both::before {content:var(--cuneiform-sign-lak-080)}
+.cuneiform-sign-lak-080-list { list-style: var(--cuneiform-sign-lak-080)}
+
+
+
+.cuneiform-sign-lak-081-over-lak-081::before, .cuneiform-sign-lak-081-over-lak-081-before::before{ content:var(--cuneiform-sign-lak-081-over-lak-081)}
+.cuneiform-sign-lak-081-over-lak-081-after::after{content:var(--cuneiform-sign-lak-081-over-lak-081)}
+.cuneiform-sign-lak-081-over-lak-081-both::after, .cuneiform-sign-lak-081-over-lak-081-both::before {content:var(--cuneiform-sign-lak-081-over-lak-081)}
+.cuneiform-sign-lak-081-over-lak-081-list { list-style: var(--cuneiform-sign-lak-081-over-lak-081)}
+
+
+
+.cuneiform-sign-lak-092::before, .cuneiform-sign-lak-092-before::before{ content:var(--cuneiform-sign-lak-092)}
+.cuneiform-sign-lak-092-after::after{content:var(--cuneiform-sign-lak-092)}
+.cuneiform-sign-lak-092-both::after, .cuneiform-sign-lak-092-both::before {content:var(--cuneiform-sign-lak-092)}
+.cuneiform-sign-lak-092-list { list-style: var(--cuneiform-sign-lak-092)}
+
+
+
+.cuneiform-sign-lak-130::before, .cuneiform-sign-lak-130-before::before{ content:var(--cuneiform-sign-lak-130)}
+.cuneiform-sign-lak-130-after::after{content:var(--cuneiform-sign-lak-130)}
+.cuneiform-sign-lak-130-both::after, .cuneiform-sign-lak-130-both::before {content:var(--cuneiform-sign-lak-130)}
+.cuneiform-sign-lak-130-list { list-style: var(--cuneiform-sign-lak-130)}
+
+
+
+.cuneiform-sign-lak-142::before, .cuneiform-sign-lak-142-before::before{ content:var(--cuneiform-sign-lak-142)}
+.cuneiform-sign-lak-142-after::after{content:var(--cuneiform-sign-lak-142)}
+.cuneiform-sign-lak-142-both::after, .cuneiform-sign-lak-142-both::before {content:var(--cuneiform-sign-lak-142)}
+.cuneiform-sign-lak-142-list { list-style: var(--cuneiform-sign-lak-142)}
+
+
+
+.cuneiform-sign-lak-210::before, .cuneiform-sign-lak-210-before::before{ content:var(--cuneiform-sign-lak-210)}
+.cuneiform-sign-lak-210-after::after{content:var(--cuneiform-sign-lak-210)}
+.cuneiform-sign-lak-210-both::after, .cuneiform-sign-lak-210-both::before {content:var(--cuneiform-sign-lak-210)}
+.cuneiform-sign-lak-210-list { list-style: var(--cuneiform-sign-lak-210)}
+
+
+
+.cuneiform-sign-lak-219::before, .cuneiform-sign-lak-219-before::before{ content:var(--cuneiform-sign-lak-219)}
+.cuneiform-sign-lak-219-after::after{content:var(--cuneiform-sign-lak-219)}
+.cuneiform-sign-lak-219-both::after, .cuneiform-sign-lak-219-both::before {content:var(--cuneiform-sign-lak-219)}
+.cuneiform-sign-lak-219-list { list-style: var(--cuneiform-sign-lak-219)}
+
+
+
+.cuneiform-sign-lak-220::before, .cuneiform-sign-lak-220-before::before{ content:var(--cuneiform-sign-lak-220)}
+.cuneiform-sign-lak-220-after::after{content:var(--cuneiform-sign-lak-220)}
+.cuneiform-sign-lak-220-both::after, .cuneiform-sign-lak-220-both::before {content:var(--cuneiform-sign-lak-220)}
+.cuneiform-sign-lak-220-list { list-style: var(--cuneiform-sign-lak-220)}
+
+
+
+.cuneiform-sign-lak-225::before, .cuneiform-sign-lak-225-before::before{ content:var(--cuneiform-sign-lak-225)}
+.cuneiform-sign-lak-225-after::after{content:var(--cuneiform-sign-lak-225)}
+.cuneiform-sign-lak-225-both::after, .cuneiform-sign-lak-225-both::before {content:var(--cuneiform-sign-lak-225)}
+.cuneiform-sign-lak-225-list { list-style: var(--cuneiform-sign-lak-225)}
+
+
+
+.cuneiform-sign-lak-228::before, .cuneiform-sign-lak-228-before::before{ content:var(--cuneiform-sign-lak-228)}
+.cuneiform-sign-lak-228-after::after{content:var(--cuneiform-sign-lak-228)}
+.cuneiform-sign-lak-228-both::after, .cuneiform-sign-lak-228-both::before {content:var(--cuneiform-sign-lak-228)}
+.cuneiform-sign-lak-228-list { list-style: var(--cuneiform-sign-lak-228)}
+
+
+
+.cuneiform-sign-lak-238::before, .cuneiform-sign-lak-238-before::before{ content:var(--cuneiform-sign-lak-238)}
+.cuneiform-sign-lak-238-after::after{content:var(--cuneiform-sign-lak-238)}
+.cuneiform-sign-lak-238-both::after, .cuneiform-sign-lak-238-both::before {content:var(--cuneiform-sign-lak-238)}
+.cuneiform-sign-lak-238-list { list-style: var(--cuneiform-sign-lak-238)}
+
+
+
+.cuneiform-sign-lak-265::before, .cuneiform-sign-lak-265-before::before{ content:var(--cuneiform-sign-lak-265)}
+.cuneiform-sign-lak-265-after::after{content:var(--cuneiform-sign-lak-265)}
+.cuneiform-sign-lak-265-both::after, .cuneiform-sign-lak-265-both::before {content:var(--cuneiform-sign-lak-265)}
+.cuneiform-sign-lak-265-list { list-style: var(--cuneiform-sign-lak-265)}
+
+
+
+.cuneiform-sign-lak-266::before, .cuneiform-sign-lak-266-before::before{ content:var(--cuneiform-sign-lak-266)}
+.cuneiform-sign-lak-266-after::after{content:var(--cuneiform-sign-lak-266)}
+.cuneiform-sign-lak-266-both::after, .cuneiform-sign-lak-266-both::before {content:var(--cuneiform-sign-lak-266)}
+.cuneiform-sign-lak-266-list { list-style: var(--cuneiform-sign-lak-266)}
+
+
+
+.cuneiform-sign-lak-343::before, .cuneiform-sign-lak-343-before::before{ content:var(--cuneiform-sign-lak-343)}
+.cuneiform-sign-lak-343-after::after{content:var(--cuneiform-sign-lak-343)}
+.cuneiform-sign-lak-343-both::after, .cuneiform-sign-lak-343-both::before {content:var(--cuneiform-sign-lak-343)}
+.cuneiform-sign-lak-343-list { list-style: var(--cuneiform-sign-lak-343)}
+
+
+
+.cuneiform-sign-lak-347::before, .cuneiform-sign-lak-347-before::before{ content:var(--cuneiform-sign-lak-347)}
+.cuneiform-sign-lak-347-after::after{content:var(--cuneiform-sign-lak-347)}
+.cuneiform-sign-lak-347-both::after, .cuneiform-sign-lak-347-both::before {content:var(--cuneiform-sign-lak-347)}
+.cuneiform-sign-lak-347-list { list-style: var(--cuneiform-sign-lak-347)}
+
+
+
+.cuneiform-sign-lak-348::before, .cuneiform-sign-lak-348-before::before{ content:var(--cuneiform-sign-lak-348)}
+.cuneiform-sign-lak-348-after::after{content:var(--cuneiform-sign-lak-348)}
+.cuneiform-sign-lak-348-both::after, .cuneiform-sign-lak-348-both::before {content:var(--cuneiform-sign-lak-348)}
+.cuneiform-sign-lak-348-list { list-style: var(--cuneiform-sign-lak-348)}
+
+
+
+.cuneiform-sign-lak-383::before, .cuneiform-sign-lak-383-before::before{ content:var(--cuneiform-sign-lak-383)}
+.cuneiform-sign-lak-383-after::after{content:var(--cuneiform-sign-lak-383)}
+.cuneiform-sign-lak-383-both::after, .cuneiform-sign-lak-383-both::before {content:var(--cuneiform-sign-lak-383)}
+.cuneiform-sign-lak-383-list { list-style: var(--cuneiform-sign-lak-383)}
+
+
+
+.cuneiform-sign-lak-384::before, .cuneiform-sign-lak-384-before::before{ content:var(--cuneiform-sign-lak-384)}
+.cuneiform-sign-lak-384-after::after{content:var(--cuneiform-sign-lak-384)}
+.cuneiform-sign-lak-384-both::after, .cuneiform-sign-lak-384-both::before {content:var(--cuneiform-sign-lak-384)}
+.cuneiform-sign-lak-384-list { list-style: var(--cuneiform-sign-lak-384)}
+
+
+
+.cuneiform-sign-lak-390::before, .cuneiform-sign-lak-390-before::before{ content:var(--cuneiform-sign-lak-390)}
+.cuneiform-sign-lak-390-after::after{content:var(--cuneiform-sign-lak-390)}
+.cuneiform-sign-lak-390-both::after, .cuneiform-sign-lak-390-both::before {content:var(--cuneiform-sign-lak-390)}
+.cuneiform-sign-lak-390-list { list-style: var(--cuneiform-sign-lak-390)}
+
+
+
+.cuneiform-sign-lak-441::before, .cuneiform-sign-lak-441-before::before{ content:var(--cuneiform-sign-lak-441)}
+.cuneiform-sign-lak-441-after::after{content:var(--cuneiform-sign-lak-441)}
+.cuneiform-sign-lak-441-both::after, .cuneiform-sign-lak-441-both::before {content:var(--cuneiform-sign-lak-441)}
+.cuneiform-sign-lak-441-list { list-style: var(--cuneiform-sign-lak-441)}
+
+
+
+.cuneiform-sign-lak-449::before, .cuneiform-sign-lak-449-before::before{ content:var(--cuneiform-sign-lak-449)}
+.cuneiform-sign-lak-449-after::after{content:var(--cuneiform-sign-lak-449)}
+.cuneiform-sign-lak-449-both::after, .cuneiform-sign-lak-449-both::before {content:var(--cuneiform-sign-lak-449)}
+.cuneiform-sign-lak-449-list { list-style: var(--cuneiform-sign-lak-449)}
+
+
+
+.cuneiform-sign-lak-449-times-gu::before, .cuneiform-sign-lak-449-times-gu-before::before{ content:var(--cuneiform-sign-lak-449-times-gu)}
+.cuneiform-sign-lak-449-times-gu-after::after{content:var(--cuneiform-sign-lak-449-times-gu)}
+.cuneiform-sign-lak-449-times-gu-both::after, .cuneiform-sign-lak-449-times-gu-both::before {content:var(--cuneiform-sign-lak-449-times-gu)}
+.cuneiform-sign-lak-449-times-gu-list { list-style: var(--cuneiform-sign-lak-449-times-gu)}
+
+
+
+.cuneiform-sign-lak-449-times-igi::before, .cuneiform-sign-lak-449-times-igi-before::before{ content:var(--cuneiform-sign-lak-449-times-igi)}
+.cuneiform-sign-lak-449-times-igi-after::after{content:var(--cuneiform-sign-lak-449-times-igi)}
+.cuneiform-sign-lak-449-times-igi-both::after, .cuneiform-sign-lak-449-times-igi-both::before {content:var(--cuneiform-sign-lak-449-times-igi)}
+.cuneiform-sign-lak-449-times-igi-list { list-style: var(--cuneiform-sign-lak-449-times-igi)}
+
+
+
+.cuneiform-sign-lak-449-times-pap-plus-lu3::before, .cuneiform-sign-lak-449-times-pap-plus-lu3-before::before{ content:var(--cuneiform-sign-lak-449-times-pap-plus-lu3)}
+.cuneiform-sign-lak-449-times-pap-plus-lu3-after::after{content:var(--cuneiform-sign-lak-449-times-pap-plus-lu3)}
+.cuneiform-sign-lak-449-times-pap-plus-lu3-both::after, .cuneiform-sign-lak-449-times-pap-plus-lu3-both::before {content:var(--cuneiform-sign-lak-449-times-pap-plus-lu3)}
+.cuneiform-sign-lak-449-times-pap-plus-lu3-list { list-style: var(--cuneiform-sign-lak-449-times-pap-plus-lu3)}
+
+
+
+.cuneiform-sign-lak-449-times-pap-plus-pap-plus-lu3::before, .cuneiform-sign-lak-449-times-pap-plus-pap-plus-lu3-before::before{ content:var(--cuneiform-sign-lak-449-times-pap-plus-pap-plus-lu3)}
+.cuneiform-sign-lak-449-times-pap-plus-pap-plus-lu3-after::after{content:var(--cuneiform-sign-lak-449-times-pap-plus-pap-plus-lu3)}
+.cuneiform-sign-lak-449-times-pap-plus-pap-plus-lu3-both::after, .cuneiform-sign-lak-449-times-pap-plus-pap-plus-lu3-both::before {content:var(--cuneiform-sign-lak-449-times-pap-plus-pap-plus-lu3)}
+.cuneiform-sign-lak-449-times-pap-plus-pap-plus-lu3-list { list-style: var(--cuneiform-sign-lak-449-times-pap-plus-pap-plus-lu3)}
+
+
+
+.cuneiform-sign-lak-449-times-u2-plus-ba::before, .cuneiform-sign-lak-449-times-u2-plus-ba-before::before{ content:var(--cuneiform-sign-lak-449-times-u2-plus-ba)}
+.cuneiform-sign-lak-449-times-u2-plus-ba-after::after{content:var(--cuneiform-sign-lak-449-times-u2-plus-ba)}
+.cuneiform-sign-lak-449-times-u2-plus-ba-both::after, .cuneiform-sign-lak-449-times-u2-plus-ba-both::before {content:var(--cuneiform-sign-lak-449-times-u2-plus-ba)}
+.cuneiform-sign-lak-449-times-u2-plus-ba-list { list-style: var(--cuneiform-sign-lak-449-times-u2-plus-ba)}
+
+
+
+.cuneiform-sign-lak-450::before, .cuneiform-sign-lak-450-before::before{ content:var(--cuneiform-sign-lak-450)}
+.cuneiform-sign-lak-450-after::after{content:var(--cuneiform-sign-lak-450)}
+.cuneiform-sign-lak-450-both::after, .cuneiform-sign-lak-450-both::before {content:var(--cuneiform-sign-lak-450)}
+.cuneiform-sign-lak-450-list { list-style: var(--cuneiform-sign-lak-450)}
+
+
+
+.cuneiform-sign-lak-457::before, .cuneiform-sign-lak-457-before::before{ content:var(--cuneiform-sign-lak-457)}
+.cuneiform-sign-lak-457-after::after{content:var(--cuneiform-sign-lak-457)}
+.cuneiform-sign-lak-457-both::after, .cuneiform-sign-lak-457-both::before {content:var(--cuneiform-sign-lak-457)}
+.cuneiform-sign-lak-457-list { list-style: var(--cuneiform-sign-lak-457)}
+
+
+
+.cuneiform-sign-lak-470::before, .cuneiform-sign-lak-470-before::before{ content:var(--cuneiform-sign-lak-470)}
+.cuneiform-sign-lak-470-after::after{content:var(--cuneiform-sign-lak-470)}
+.cuneiform-sign-lak-470-both::after, .cuneiform-sign-lak-470-both::before {content:var(--cuneiform-sign-lak-470)}
+.cuneiform-sign-lak-470-list { list-style: var(--cuneiform-sign-lak-470)}
+
+
+
+.cuneiform-sign-lak-483::before, .cuneiform-sign-lak-483-before::before{ content:var(--cuneiform-sign-lak-483)}
+.cuneiform-sign-lak-483-after::after{content:var(--cuneiform-sign-lak-483)}
+.cuneiform-sign-lak-483-both::after, .cuneiform-sign-lak-483-both::before {content:var(--cuneiform-sign-lak-483)}
+.cuneiform-sign-lak-483-list { list-style: var(--cuneiform-sign-lak-483)}
+
+
+
+.cuneiform-sign-lak-490::before, .cuneiform-sign-lak-490-before::before{ content:var(--cuneiform-sign-lak-490)}
+.cuneiform-sign-lak-490-after::after{content:var(--cuneiform-sign-lak-490)}
+.cuneiform-sign-lak-490-both::after, .cuneiform-sign-lak-490-both::before {content:var(--cuneiform-sign-lak-490)}
+.cuneiform-sign-lak-490-list { list-style: var(--cuneiform-sign-lak-490)}
+
+
+
+.cuneiform-sign-lak-492::before, .cuneiform-sign-lak-492-before::before{ content:var(--cuneiform-sign-lak-492)}
+.cuneiform-sign-lak-492-after::after{content:var(--cuneiform-sign-lak-492)}
+.cuneiform-sign-lak-492-both::after, .cuneiform-sign-lak-492-both::before {content:var(--cuneiform-sign-lak-492)}
+.cuneiform-sign-lak-492-list { list-style: var(--cuneiform-sign-lak-492)}
+
+
+
+.cuneiform-sign-lak-493::before, .cuneiform-sign-lak-493-before::before{ content:var(--cuneiform-sign-lak-493)}
+.cuneiform-sign-lak-493-after::after{content:var(--cuneiform-sign-lak-493)}
+.cuneiform-sign-lak-493-both::after, .cuneiform-sign-lak-493-both::before {content:var(--cuneiform-sign-lak-493)}
+.cuneiform-sign-lak-493-list { list-style: var(--cuneiform-sign-lak-493)}
+
+
+
+.cuneiform-sign-lak-495::before, .cuneiform-sign-lak-495-before::before{ content:var(--cuneiform-sign-lak-495)}
+.cuneiform-sign-lak-495-after::after{content:var(--cuneiform-sign-lak-495)}
+.cuneiform-sign-lak-495-both::after, .cuneiform-sign-lak-495-both::before {content:var(--cuneiform-sign-lak-495)}
+.cuneiform-sign-lak-495-list { list-style: var(--cuneiform-sign-lak-495)}
+
+
+
+.cuneiform-sign-lak-550::before, .cuneiform-sign-lak-550-before::before{ content:var(--cuneiform-sign-lak-550)}
+.cuneiform-sign-lak-550-after::after{content:var(--cuneiform-sign-lak-550)}
+.cuneiform-sign-lak-550-both::after, .cuneiform-sign-lak-550-both::before {content:var(--cuneiform-sign-lak-550)}
+.cuneiform-sign-lak-550-list { list-style: var(--cuneiform-sign-lak-550)}
+
+
+
+.cuneiform-sign-lak-608::before, .cuneiform-sign-lak-608-before::before{ content:var(--cuneiform-sign-lak-608)}
+.cuneiform-sign-lak-608-after::after{content:var(--cuneiform-sign-lak-608)}
+.cuneiform-sign-lak-608-both::after, .cuneiform-sign-lak-608-both::before {content:var(--cuneiform-sign-lak-608)}
+.cuneiform-sign-lak-608-list { list-style: var(--cuneiform-sign-lak-608)}
+
+
+
+.cuneiform-sign-lak-617::before, .cuneiform-sign-lak-617-before::before{ content:var(--cuneiform-sign-lak-617)}
+.cuneiform-sign-lak-617-after::after{content:var(--cuneiform-sign-lak-617)}
+.cuneiform-sign-lak-617-both::after, .cuneiform-sign-lak-617-both::before {content:var(--cuneiform-sign-lak-617)}
+.cuneiform-sign-lak-617-list { list-style: var(--cuneiform-sign-lak-617)}
+
+
+
+.cuneiform-sign-lak-617-times-ash::before, .cuneiform-sign-lak-617-times-ash-before::before{ content:var(--cuneiform-sign-lak-617-times-ash)}
+.cuneiform-sign-lak-617-times-ash-after::after{content:var(--cuneiform-sign-lak-617-times-ash)}
+.cuneiform-sign-lak-617-times-ash-both::after, .cuneiform-sign-lak-617-times-ash-both::before {content:var(--cuneiform-sign-lak-617-times-ash)}
+.cuneiform-sign-lak-617-times-ash-list { list-style: var(--cuneiform-sign-lak-617-times-ash)}
+
+
+
+.cuneiform-sign-lak-617-times-bad::before, .cuneiform-sign-lak-617-times-bad-before::before{ content:var(--cuneiform-sign-lak-617-times-bad)}
+.cuneiform-sign-lak-617-times-bad-after::after{content:var(--cuneiform-sign-lak-617-times-bad)}
+.cuneiform-sign-lak-617-times-bad-both::after, .cuneiform-sign-lak-617-times-bad-both::before {content:var(--cuneiform-sign-lak-617-times-bad)}
+.cuneiform-sign-lak-617-times-bad-list { list-style: var(--cuneiform-sign-lak-617-times-bad)}
+
+
+
+.cuneiform-sign-lak-617-times-dun3-gunu-gunu::before, .cuneiform-sign-lak-617-times-dun3-gunu-gunu-before::before{ content:var(--cuneiform-sign-lak-617-times-dun3-gunu-gunu)}
+.cuneiform-sign-lak-617-times-dun3-gunu-gunu-after::after{content:var(--cuneiform-sign-lak-617-times-dun3-gunu-gunu)}
+.cuneiform-sign-lak-617-times-dun3-gunu-gunu-both::after, .cuneiform-sign-lak-617-times-dun3-gunu-gunu-both::before {content:var(--cuneiform-sign-lak-617-times-dun3-gunu-gunu)}
+.cuneiform-sign-lak-617-times-dun3-gunu-gunu-list { list-style: var(--cuneiform-sign-lak-617-times-dun3-gunu-gunu)}
+
+
+
+.cuneiform-sign-lak-617-times-ku3::before, .cuneiform-sign-lak-617-times-ku3-before::before{ content:var(--cuneiform-sign-lak-617-times-ku3)}
+.cuneiform-sign-lak-617-times-ku3-after::after{content:var(--cuneiform-sign-lak-617-times-ku3)}
+.cuneiform-sign-lak-617-times-ku3-both::after, .cuneiform-sign-lak-617-times-ku3-both::before {content:var(--cuneiform-sign-lak-617-times-ku3)}
+.cuneiform-sign-lak-617-times-ku3-list { list-style: var(--cuneiform-sign-lak-617-times-ku3)}
+
+
+
+.cuneiform-sign-lak-617-times-la::before, .cuneiform-sign-lak-617-times-la-before::before{ content:var(--cuneiform-sign-lak-617-times-la)}
+.cuneiform-sign-lak-617-times-la-after::after{content:var(--cuneiform-sign-lak-617-times-la)}
+.cuneiform-sign-lak-617-times-la-both::after, .cuneiform-sign-lak-617-times-la-both::before {content:var(--cuneiform-sign-lak-617-times-la)}
+.cuneiform-sign-lak-617-times-la-list { list-style: var(--cuneiform-sign-lak-617-times-la)}
+
+
+
+.cuneiform-sign-lak-617-times-tar::before, .cuneiform-sign-lak-617-times-tar-before::before{ content:var(--cuneiform-sign-lak-617-times-tar)}
+.cuneiform-sign-lak-617-times-tar-after::after{content:var(--cuneiform-sign-lak-617-times-tar)}
+.cuneiform-sign-lak-617-times-tar-both::after, .cuneiform-sign-lak-617-times-tar-both::before {content:var(--cuneiform-sign-lak-617-times-tar)}
+.cuneiform-sign-lak-617-times-tar-list { list-style: var(--cuneiform-sign-lak-617-times-tar)}
+
+
+
+.cuneiform-sign-lak-617-times-te::before, .cuneiform-sign-lak-617-times-te-before::before{ content:var(--cuneiform-sign-lak-617-times-te)}
+.cuneiform-sign-lak-617-times-te-after::after{content:var(--cuneiform-sign-lak-617-times-te)}
+.cuneiform-sign-lak-617-times-te-both::after, .cuneiform-sign-lak-617-times-te-both::before {content:var(--cuneiform-sign-lak-617-times-te)}
+.cuneiform-sign-lak-617-times-te-list { list-style: var(--cuneiform-sign-lak-617-times-te)}
+
+
+
+.cuneiform-sign-lak-617-times-u2::before, .cuneiform-sign-lak-617-times-u2-before::before{ content:var(--cuneiform-sign-lak-617-times-u2)}
+.cuneiform-sign-lak-617-times-u2-after::after{content:var(--cuneiform-sign-lak-617-times-u2)}
+.cuneiform-sign-lak-617-times-u2-both::after, .cuneiform-sign-lak-617-times-u2-both::before {content:var(--cuneiform-sign-lak-617-times-u2)}
+.cuneiform-sign-lak-617-times-u2-list { list-style: var(--cuneiform-sign-lak-617-times-u2)}
+
+
+
+.cuneiform-sign-lak-617-times-ud::before, .cuneiform-sign-lak-617-times-ud-before::before{ content:var(--cuneiform-sign-lak-617-times-ud)}
+.cuneiform-sign-lak-617-times-ud-after::after{content:var(--cuneiform-sign-lak-617-times-ud)}
+.cuneiform-sign-lak-617-times-ud-both::after, .cuneiform-sign-lak-617-times-ud-both::before {content:var(--cuneiform-sign-lak-617-times-ud)}
+.cuneiform-sign-lak-617-times-ud-list { list-style: var(--cuneiform-sign-lak-617-times-ud)}
+
+
+
+.cuneiform-sign-lak-617-times-uruda::before, .cuneiform-sign-lak-617-times-uruda-before::before{ content:var(--cuneiform-sign-lak-617-times-uruda)}
+.cuneiform-sign-lak-617-times-uruda-after::after{content:var(--cuneiform-sign-lak-617-times-uruda)}
+.cuneiform-sign-lak-617-times-uruda-both::after, .cuneiform-sign-lak-617-times-uruda-both::before {content:var(--cuneiform-sign-lak-617-times-uruda)}
+.cuneiform-sign-lak-617-times-uruda-list { list-style: var(--cuneiform-sign-lak-617-times-uruda)}
+
+
+
+.cuneiform-sign-lak-636::before, .cuneiform-sign-lak-636-before::before{ content:var(--cuneiform-sign-lak-636)}
+.cuneiform-sign-lak-636-after::after{content:var(--cuneiform-sign-lak-636)}
+.cuneiform-sign-lak-636-both::after, .cuneiform-sign-lak-636-both::before {content:var(--cuneiform-sign-lak-636)}
+.cuneiform-sign-lak-636-list { list-style: var(--cuneiform-sign-lak-636)}
+
+
+
+.cuneiform-sign-lak-648::before, .cuneiform-sign-lak-648-before::before{ content:var(--cuneiform-sign-lak-648)}
+.cuneiform-sign-lak-648-after::after{content:var(--cuneiform-sign-lak-648)}
+.cuneiform-sign-lak-648-both::after, .cuneiform-sign-lak-648-both::before {content:var(--cuneiform-sign-lak-648)}
+.cuneiform-sign-lak-648-list { list-style: var(--cuneiform-sign-lak-648)}
+
+
+
+.cuneiform-sign-lak-648-times-dub::before, .cuneiform-sign-lak-648-times-dub-before::before{ content:var(--cuneiform-sign-lak-648-times-dub)}
+.cuneiform-sign-lak-648-times-dub-after::after{content:var(--cuneiform-sign-lak-648-times-dub)}
+.cuneiform-sign-lak-648-times-dub-both::after, .cuneiform-sign-lak-648-times-dub-both::before {content:var(--cuneiform-sign-lak-648-times-dub)}
+.cuneiform-sign-lak-648-times-dub-list { list-style: var(--cuneiform-sign-lak-648-times-dub)}
+
+
+
+.cuneiform-sign-lak-648-times-ga::before, .cuneiform-sign-lak-648-times-ga-before::before{ content:var(--cuneiform-sign-lak-648-times-ga)}
+.cuneiform-sign-lak-648-times-ga-after::after{content:var(--cuneiform-sign-lak-648-times-ga)}
+.cuneiform-sign-lak-648-times-ga-both::after, .cuneiform-sign-lak-648-times-ga-both::before {content:var(--cuneiform-sign-lak-648-times-ga)}
+.cuneiform-sign-lak-648-times-ga-list { list-style: var(--cuneiform-sign-lak-648-times-ga)}
+
+
+
+.cuneiform-sign-lak-648-times-igi::before, .cuneiform-sign-lak-648-times-igi-before::before{ content:var(--cuneiform-sign-lak-648-times-igi)}
+.cuneiform-sign-lak-648-times-igi-after::after{content:var(--cuneiform-sign-lak-648-times-igi)}
+.cuneiform-sign-lak-648-times-igi-both::after, .cuneiform-sign-lak-648-times-igi-both::before {content:var(--cuneiform-sign-lak-648-times-igi)}
+.cuneiform-sign-lak-648-times-igi-list { list-style: var(--cuneiform-sign-lak-648-times-igi)}
+
+
+
+.cuneiform-sign-lak-648-times-igi-gunu::before, .cuneiform-sign-lak-648-times-igi-gunu-before::before{ content:var(--cuneiform-sign-lak-648-times-igi-gunu)}
+.cuneiform-sign-lak-648-times-igi-gunu-after::after{content:var(--cuneiform-sign-lak-648-times-igi-gunu)}
+.cuneiform-sign-lak-648-times-igi-gunu-both::after, .cuneiform-sign-lak-648-times-igi-gunu-both::before {content:var(--cuneiform-sign-lak-648-times-igi-gunu)}
+.cuneiform-sign-lak-648-times-igi-gunu-list { list-style: var(--cuneiform-sign-lak-648-times-igi-gunu)}
+
+
+
+.cuneiform-sign-lak-648-times-ni::before, .cuneiform-sign-lak-648-times-ni-before::before{ content:var(--cuneiform-sign-lak-648-times-ni)}
+.cuneiform-sign-lak-648-times-ni-after::after{content:var(--cuneiform-sign-lak-648-times-ni)}
+.cuneiform-sign-lak-648-times-ni-both::after, .cuneiform-sign-lak-648-times-ni-both::before {content:var(--cuneiform-sign-lak-648-times-ni)}
+.cuneiform-sign-lak-648-times-ni-list { list-style: var(--cuneiform-sign-lak-648-times-ni)}
+
+
+
+.cuneiform-sign-lak-648-times-pap-plus-pap-plus-lu3::before, .cuneiform-sign-lak-648-times-pap-plus-pap-plus-lu3-before::before{ content:var(--cuneiform-sign-lak-648-times-pap-plus-pap-plus-lu3)}
+.cuneiform-sign-lak-648-times-pap-plus-pap-plus-lu3-after::after{content:var(--cuneiform-sign-lak-648-times-pap-plus-pap-plus-lu3)}
+.cuneiform-sign-lak-648-times-pap-plus-pap-plus-lu3-both::after, .cuneiform-sign-lak-648-times-pap-plus-pap-plus-lu3-both::before {content:var(--cuneiform-sign-lak-648-times-pap-plus-pap-plus-lu3)}
+.cuneiform-sign-lak-648-times-pap-plus-pap-plus-lu3-list { list-style: var(--cuneiform-sign-lak-648-times-pap-plus-pap-plus-lu3)}
+
+
+
+.cuneiform-sign-lak-648-times-shesh-plus-ki::before, .cuneiform-sign-lak-648-times-shesh-plus-ki-before::before{ content:var(--cuneiform-sign-lak-648-times-shesh-plus-ki)}
+.cuneiform-sign-lak-648-times-shesh-plus-ki-after::after{content:var(--cuneiform-sign-lak-648-times-shesh-plus-ki)}
+.cuneiform-sign-lak-648-times-shesh-plus-ki-both::after, .cuneiform-sign-lak-648-times-shesh-plus-ki-both::before {content:var(--cuneiform-sign-lak-648-times-shesh-plus-ki)}
+.cuneiform-sign-lak-648-times-shesh-plus-ki-list { list-style: var(--cuneiform-sign-lak-648-times-shesh-plus-ki)}
+
+
+
+.cuneiform-sign-lak-648-times-ud::before, .cuneiform-sign-lak-648-times-ud-before::before{ content:var(--cuneiform-sign-lak-648-times-ud)}
+.cuneiform-sign-lak-648-times-ud-after::after{content:var(--cuneiform-sign-lak-648-times-ud)}
+.cuneiform-sign-lak-648-times-ud-both::after, .cuneiform-sign-lak-648-times-ud-both::before {content:var(--cuneiform-sign-lak-648-times-ud)}
+.cuneiform-sign-lak-648-times-ud-list { list-style: var(--cuneiform-sign-lak-648-times-ud)}
+
+
+
+.cuneiform-sign-lak-648-times-uruda::before, .cuneiform-sign-lak-648-times-uruda-before::before{ content:var(--cuneiform-sign-lak-648-times-uruda)}
+.cuneiform-sign-lak-648-times-uruda-after::after{content:var(--cuneiform-sign-lak-648-times-uruda)}
+.cuneiform-sign-lak-648-times-uruda-both::after, .cuneiform-sign-lak-648-times-uruda-both::before {content:var(--cuneiform-sign-lak-648-times-uruda)}
+.cuneiform-sign-lak-648-times-uruda-list { list-style: var(--cuneiform-sign-lak-648-times-uruda)}
+
+
+
+.cuneiform-sign-lak-724::before, .cuneiform-sign-lak-724-before::before{ content:var(--cuneiform-sign-lak-724)}
+.cuneiform-sign-lak-724-after::after{content:var(--cuneiform-sign-lak-724)}
+.cuneiform-sign-lak-724-both::after, .cuneiform-sign-lak-724-both::before {content:var(--cuneiform-sign-lak-724)}
+.cuneiform-sign-lak-724-list { list-style: var(--cuneiform-sign-lak-724)}
+
+
+
+.cuneiform-sign-lak-749::before, .cuneiform-sign-lak-749-before::before{ content:var(--cuneiform-sign-lak-749)}
+.cuneiform-sign-lak-749-after::after{content:var(--cuneiform-sign-lak-749)}
+.cuneiform-sign-lak-749-both::after, .cuneiform-sign-lak-749-both::before {content:var(--cuneiform-sign-lak-749)}
+.cuneiform-sign-lak-749-list { list-style: var(--cuneiform-sign-lak-749)}
+
+
+
+.cuneiform-sign-lu2-gunu-times-ash::before, .cuneiform-sign-lu2-gunu-times-ash-before::before{ content:var(--cuneiform-sign-lu2-gunu-times-ash)}
+.cuneiform-sign-lu2-gunu-times-ash-after::after{content:var(--cuneiform-sign-lu2-gunu-times-ash)}
+.cuneiform-sign-lu2-gunu-times-ash-both::after, .cuneiform-sign-lu2-gunu-times-ash-both::before {content:var(--cuneiform-sign-lu2-gunu-times-ash)}
+.cuneiform-sign-lu2-gunu-times-ash-list { list-style: var(--cuneiform-sign-lu2-gunu-times-ash)}
+
+
+
+.cuneiform-sign-lu2-times-dish::before, .cuneiform-sign-lu2-times-dish-before::before{ content:var(--cuneiform-sign-lu2-times-dish)}
+.cuneiform-sign-lu2-times-dish-after::after{content:var(--cuneiform-sign-lu2-times-dish)}
+.cuneiform-sign-lu2-times-dish-both::after, .cuneiform-sign-lu2-times-dish-both::before {content:var(--cuneiform-sign-lu2-times-dish)}
+.cuneiform-sign-lu2-times-dish-list { list-style: var(--cuneiform-sign-lu2-times-dish)}
+
+
+
+.cuneiform-sign-lu2-times-hal::before, .cuneiform-sign-lu2-times-hal-before::before{ content:var(--cuneiform-sign-lu2-times-hal)}
+.cuneiform-sign-lu2-times-hal-after::after{content:var(--cuneiform-sign-lu2-times-hal)}
+.cuneiform-sign-lu2-times-hal-both::after, .cuneiform-sign-lu2-times-hal-both::before {content:var(--cuneiform-sign-lu2-times-hal)}
+.cuneiform-sign-lu2-times-hal-list { list-style: var(--cuneiform-sign-lu2-times-hal)}
+
+
+
+.cuneiform-sign-lu2-times-pap::before, .cuneiform-sign-lu2-times-pap-before::before{ content:var(--cuneiform-sign-lu2-times-pap)}
+.cuneiform-sign-lu2-times-pap-after::after{content:var(--cuneiform-sign-lu2-times-pap)}
+.cuneiform-sign-lu2-times-pap-both::after, .cuneiform-sign-lu2-times-pap-both::before {content:var(--cuneiform-sign-lu2-times-pap)}
+.cuneiform-sign-lu2-times-pap-list { list-style: var(--cuneiform-sign-lu2-times-pap)}
+
+
+
+.cuneiform-sign-lu2-times-pap-plus-pap-plus-lu3::before, .cuneiform-sign-lu2-times-pap-plus-pap-plus-lu3-before::before{ content:var(--cuneiform-sign-lu2-times-pap-plus-pap-plus-lu3)}
+.cuneiform-sign-lu2-times-pap-plus-pap-plus-lu3-after::after{content:var(--cuneiform-sign-lu2-times-pap-plus-pap-plus-lu3)}
+.cuneiform-sign-lu2-times-pap-plus-pap-plus-lu3-both::after, .cuneiform-sign-lu2-times-pap-plus-pap-plus-lu3-both::before {content:var(--cuneiform-sign-lu2-times-pap-plus-pap-plus-lu3)}
+.cuneiform-sign-lu2-times-pap-plus-pap-plus-lu3-list { list-style: var(--cuneiform-sign-lu2-times-pap-plus-pap-plus-lu3)}
+
+
+
+.cuneiform-sign-lu2-times-tak4::before, .cuneiform-sign-lu2-times-tak4-before::before{ content:var(--cuneiform-sign-lu2-times-tak4)}
+.cuneiform-sign-lu2-times-tak4-after::after{content:var(--cuneiform-sign-lu2-times-tak4)}
+.cuneiform-sign-lu2-times-tak4-both::after, .cuneiform-sign-lu2-times-tak4-both::before {content:var(--cuneiform-sign-lu2-times-tak4)}
+.cuneiform-sign-lu2-times-tak4-list { list-style: var(--cuneiform-sign-lu2-times-tak4)}
+
+
+
+.cuneiform-sign-mi-plus-za7::before, .cuneiform-sign-mi-plus-za7-before::before{ content:var(--cuneiform-sign-mi-plus-za7)}
+.cuneiform-sign-mi-plus-za7-after::after{content:var(--cuneiform-sign-mi-plus-za7)}
+.cuneiform-sign-mi-plus-za7-both::after, .cuneiform-sign-mi-plus-za7-both::before {content:var(--cuneiform-sign-mi-plus-za7)}
+.cuneiform-sign-mi-plus-za7-list { list-style: var(--cuneiform-sign-mi-plus-za7)}
+
+
+
+.cuneiform-sign-mush-over-mush-times-ga::before, .cuneiform-sign-mush-over-mush-times-ga-before::before{ content:var(--cuneiform-sign-mush-over-mush-times-ga)}
+.cuneiform-sign-mush-over-mush-times-ga-after::after{content:var(--cuneiform-sign-mush-over-mush-times-ga)}
+.cuneiform-sign-mush-over-mush-times-ga-both::after, .cuneiform-sign-mush-over-mush-times-ga-both::before {content:var(--cuneiform-sign-mush-over-mush-times-ga)}
+.cuneiform-sign-mush-over-mush-times-ga-list { list-style: var(--cuneiform-sign-mush-over-mush-times-ga)}
+
+
+
+.cuneiform-sign-mush-over-mush-times-kak::before, .cuneiform-sign-mush-over-mush-times-kak-before::before{ content:var(--cuneiform-sign-mush-over-mush-times-kak)}
+.cuneiform-sign-mush-over-mush-times-kak-after::after{content:var(--cuneiform-sign-mush-over-mush-times-kak)}
+.cuneiform-sign-mush-over-mush-times-kak-both::after, .cuneiform-sign-mush-over-mush-times-kak-both::before {content:var(--cuneiform-sign-mush-over-mush-times-kak)}
+.cuneiform-sign-mush-over-mush-times-kak-list { list-style: var(--cuneiform-sign-mush-over-mush-times-kak)}
+
+
+
+.cuneiform-sign-ninda2-times-dim-gunu::before, .cuneiform-sign-ninda2-times-dim-gunu-before::before{ content:var(--cuneiform-sign-ninda2-times-dim-gunu)}
+.cuneiform-sign-ninda2-times-dim-gunu-after::after{content:var(--cuneiform-sign-ninda2-times-dim-gunu)}
+.cuneiform-sign-ninda2-times-dim-gunu-both::after, .cuneiform-sign-ninda2-times-dim-gunu-both::before {content:var(--cuneiform-sign-ninda2-times-dim-gunu)}
+.cuneiform-sign-ninda2-times-dim-gunu-list { list-style: var(--cuneiform-sign-ninda2-times-dim-gunu)}
+
+
+
+.cuneiform-sign-ninda2-times-gish::before, .cuneiform-sign-ninda2-times-gish-before::before{ content:var(--cuneiform-sign-ninda2-times-gish)}
+.cuneiform-sign-ninda2-times-gish-after::after{content:var(--cuneiform-sign-ninda2-times-gish)}
+.cuneiform-sign-ninda2-times-gish-both::after, .cuneiform-sign-ninda2-times-gish-both::before {content:var(--cuneiform-sign-ninda2-times-gish)}
+.cuneiform-sign-ninda2-times-gish-list { list-style: var(--cuneiform-sign-ninda2-times-gish)}
+
+
+
+.cuneiform-sign-ninda2-times-gul::before, .cuneiform-sign-ninda2-times-gul-before::before{ content:var(--cuneiform-sign-ninda2-times-gul)}
+.cuneiform-sign-ninda2-times-gul-after::after{content:var(--cuneiform-sign-ninda2-times-gul)}
+.cuneiform-sign-ninda2-times-gul-both::after, .cuneiform-sign-ninda2-times-gul-both::before {content:var(--cuneiform-sign-ninda2-times-gul)}
+.cuneiform-sign-ninda2-times-gul-list { list-style: var(--cuneiform-sign-ninda2-times-gul)}
+
+
+
+.cuneiform-sign-ninda2-times-hi::before, .cuneiform-sign-ninda2-times-hi-before::before{ content:var(--cuneiform-sign-ninda2-times-hi)}
+.cuneiform-sign-ninda2-times-hi-after::after{content:var(--cuneiform-sign-ninda2-times-hi)}
+.cuneiform-sign-ninda2-times-hi-both::after, .cuneiform-sign-ninda2-times-hi-both::before {content:var(--cuneiform-sign-ninda2-times-hi)}
+.cuneiform-sign-ninda2-times-hi-list { list-style: var(--cuneiform-sign-ninda2-times-hi)}
+
+
+
+.cuneiform-sign-ninda2-times-kesh2::before, .cuneiform-sign-ninda2-times-kesh2-before::before{ content:var(--cuneiform-sign-ninda2-times-kesh2)}
+.cuneiform-sign-ninda2-times-kesh2-after::after{content:var(--cuneiform-sign-ninda2-times-kesh2)}
+.cuneiform-sign-ninda2-times-kesh2-both::after, .cuneiform-sign-ninda2-times-kesh2-both::before {content:var(--cuneiform-sign-ninda2-times-kesh2)}
+.cuneiform-sign-ninda2-times-kesh2-list { list-style: var(--cuneiform-sign-ninda2-times-kesh2)}
+
+
+
+.cuneiform-sign-ninda2-times-lak-050::before, .cuneiform-sign-ninda2-times-lak-050-before::before{ content:var(--cuneiform-sign-ninda2-times-lak-050)}
+.cuneiform-sign-ninda2-times-lak-050-after::after{content:var(--cuneiform-sign-ninda2-times-lak-050)}
+.cuneiform-sign-ninda2-times-lak-050-both::after, .cuneiform-sign-ninda2-times-lak-050-both::before {content:var(--cuneiform-sign-ninda2-times-lak-050)}
+.cuneiform-sign-ninda2-times-lak-050-list { list-style: var(--cuneiform-sign-ninda2-times-lak-050)}
+
+
+
+.cuneiform-sign-ninda2-times-mash::before, .cuneiform-sign-ninda2-times-mash-before::before{ content:var(--cuneiform-sign-ninda2-times-mash)}
+.cuneiform-sign-ninda2-times-mash-after::after{content:var(--cuneiform-sign-ninda2-times-mash)}
+.cuneiform-sign-ninda2-times-mash-both::after, .cuneiform-sign-ninda2-times-mash-both::before {content:var(--cuneiform-sign-ninda2-times-mash)}
+.cuneiform-sign-ninda2-times-mash-list { list-style: var(--cuneiform-sign-ninda2-times-mash)}
+
+
+
+.cuneiform-sign-ninda2-times-pap-plus-pap::before, .cuneiform-sign-ninda2-times-pap-plus-pap-before::before{ content:var(--cuneiform-sign-ninda2-times-pap-plus-pap)}
+.cuneiform-sign-ninda2-times-pap-plus-pap-after::after{content:var(--cuneiform-sign-ninda2-times-pap-plus-pap)}
+.cuneiform-sign-ninda2-times-pap-plus-pap-both::after, .cuneiform-sign-ninda2-times-pap-plus-pap-both::before {content:var(--cuneiform-sign-ninda2-times-pap-plus-pap)}
+.cuneiform-sign-ninda2-times-pap-plus-pap-list { list-style: var(--cuneiform-sign-ninda2-times-pap-plus-pap)}
+
+
+
+.cuneiform-sign-ninda2-times-u::before, .cuneiform-sign-ninda2-times-u-before::before{ content:var(--cuneiform-sign-ninda2-times-u)}
+.cuneiform-sign-ninda2-times-u-after::after{content:var(--cuneiform-sign-ninda2-times-u)}
+.cuneiform-sign-ninda2-times-u-both::after, .cuneiform-sign-ninda2-times-u-both::before {content:var(--cuneiform-sign-ninda2-times-u)}
+.cuneiform-sign-ninda2-times-u-list { list-style: var(--cuneiform-sign-ninda2-times-u)}
+
+
+
+.cuneiform-sign-ninda2-times-u-plus-u::before, .cuneiform-sign-ninda2-times-u-plus-u-before::before{ content:var(--cuneiform-sign-ninda2-times-u-plus-u)}
+.cuneiform-sign-ninda2-times-u-plus-u-after::after{content:var(--cuneiform-sign-ninda2-times-u-plus-u)}
+.cuneiform-sign-ninda2-times-u-plus-u-both::after, .cuneiform-sign-ninda2-times-u-plus-u-both::before {content:var(--cuneiform-sign-ninda2-times-u-plus-u)}
+.cuneiform-sign-ninda2-times-u-plus-u-list { list-style: var(--cuneiform-sign-ninda2-times-u-plus-u)}
+
+
+
+.cuneiform-sign-ninda2-times-uruda::before, .cuneiform-sign-ninda2-times-uruda-before::before{ content:var(--cuneiform-sign-ninda2-times-uruda)}
+.cuneiform-sign-ninda2-times-uruda-after::after{content:var(--cuneiform-sign-ninda2-times-uruda)}
+.cuneiform-sign-ninda2-times-uruda-both::after, .cuneiform-sign-ninda2-times-uruda-both::before {content:var(--cuneiform-sign-ninda2-times-uruda)}
+.cuneiform-sign-ninda2-times-uruda-list { list-style: var(--cuneiform-sign-ninda2-times-uruda)}
+
+
+
+.cuneiform-sign-sag-gunu-times-ha::before, .cuneiform-sign-sag-gunu-times-ha-before::before{ content:var(--cuneiform-sign-sag-gunu-times-ha)}
+.cuneiform-sign-sag-gunu-times-ha-after::after{content:var(--cuneiform-sign-sag-gunu-times-ha)}
+.cuneiform-sign-sag-gunu-times-ha-both::after, .cuneiform-sign-sag-gunu-times-ha-both::before {content:var(--cuneiform-sign-sag-gunu-times-ha)}
+.cuneiform-sign-sag-gunu-times-ha-list { list-style: var(--cuneiform-sign-sag-gunu-times-ha)}
+
+
+
+.cuneiform-sign-sag-times-en::before, .cuneiform-sign-sag-times-en-before::before{ content:var(--cuneiform-sign-sag-times-en)}
+.cuneiform-sign-sag-times-en-after::after{content:var(--cuneiform-sign-sag-times-en)}
+.cuneiform-sign-sag-times-en-both::after, .cuneiform-sign-sag-times-en-both::before {content:var(--cuneiform-sign-sag-times-en)}
+.cuneiform-sign-sag-times-en-list { list-style: var(--cuneiform-sign-sag-times-en)}
+
+
+
+.cuneiform-sign-sag-times-she-at-left::before, .cuneiform-sign-sag-times-she-at-left-before::before{ content:var(--cuneiform-sign-sag-times-she-at-left)}
+.cuneiform-sign-sag-times-she-at-left-after::after{content:var(--cuneiform-sign-sag-times-she-at-left)}
+.cuneiform-sign-sag-times-she-at-left-both::after, .cuneiform-sign-sag-times-she-at-left-both::before {content:var(--cuneiform-sign-sag-times-she-at-left)}
+.cuneiform-sign-sag-times-she-at-left-list { list-style: var(--cuneiform-sign-sag-times-she-at-left)}
+
+
+
+.cuneiform-sign-sag-times-tak4::before, .cuneiform-sign-sag-times-tak4-before::before{ content:var(--cuneiform-sign-sag-times-tak4)}
+.cuneiform-sign-sag-times-tak4-after::after{content:var(--cuneiform-sign-sag-times-tak4)}
+.cuneiform-sign-sag-times-tak4-both::after, .cuneiform-sign-sag-times-tak4-both::before {content:var(--cuneiform-sign-sag-times-tak4)}
+.cuneiform-sign-sag-times-tak4-list { list-style: var(--cuneiform-sign-sag-times-tak4)}
+
+
+
+.cuneiform-sign-sha6-tenu::before, .cuneiform-sign-sha6-tenu-before::before{ content:var(--cuneiform-sign-sha6-tenu)}
+.cuneiform-sign-sha6-tenu-after::after{content:var(--cuneiform-sign-sha6-tenu)}
+.cuneiform-sign-sha6-tenu-both::after, .cuneiform-sign-sha6-tenu-both::before {content:var(--cuneiform-sign-sha6-tenu)}
+.cuneiform-sign-sha6-tenu-list { list-style: var(--cuneiform-sign-sha6-tenu)}
+
+
+
+.cuneiform-sign-she-over-she::before, .cuneiform-sign-she-over-she-before::before{ content:var(--cuneiform-sign-she-over-she)}
+.cuneiform-sign-she-over-she-after::after{content:var(--cuneiform-sign-she-over-she)}
+.cuneiform-sign-she-over-she-both::after, .cuneiform-sign-she-over-she-both::before {content:var(--cuneiform-sign-she-over-she)}
+.cuneiform-sign-she-over-she-list { list-style: var(--cuneiform-sign-she-over-she)}
+
+
+
+.cuneiform-sign-she-plus-hub2::before, .cuneiform-sign-she-plus-hub2-before::before{ content:var(--cuneiform-sign-she-plus-hub2)}
+.cuneiform-sign-she-plus-hub2-after::after{content:var(--cuneiform-sign-she-plus-hub2)}
+.cuneiform-sign-she-plus-hub2-both::after, .cuneiform-sign-she-plus-hub2-both::before {content:var(--cuneiform-sign-she-plus-hub2)}
+.cuneiform-sign-she-plus-hub2-list { list-style: var(--cuneiform-sign-she-plus-hub2)}
+
+
+
+.cuneiform-sign-she-plus-nam2::before, .cuneiform-sign-she-plus-nam2-before::before{ content:var(--cuneiform-sign-she-plus-nam2)}
+.cuneiform-sign-she-plus-nam2-after::after{content:var(--cuneiform-sign-she-plus-nam2)}
+.cuneiform-sign-she-plus-nam2-both::after, .cuneiform-sign-she-plus-nam2-both::before {content:var(--cuneiform-sign-she-plus-nam2)}
+.cuneiform-sign-she-plus-nam2-list { list-style: var(--cuneiform-sign-she-plus-nam2)}
+
+
+
+.cuneiform-sign-she-plus-sar::before, .cuneiform-sign-she-plus-sar-before::before{ content:var(--cuneiform-sign-she-plus-sar)}
+.cuneiform-sign-she-plus-sar-after::after{content:var(--cuneiform-sign-she-plus-sar)}
+.cuneiform-sign-she-plus-sar-both::after, .cuneiform-sign-she-plus-sar-both::before {content:var(--cuneiform-sign-she-plus-sar)}
+.cuneiform-sign-she-plus-sar-list { list-style: var(--cuneiform-sign-she-plus-sar)}
+
+
+
+.cuneiform-sign-shu2-plus-dug-times-ni::before, .cuneiform-sign-shu2-plus-dug-times-ni-before::before{ content:var(--cuneiform-sign-shu2-plus-dug-times-ni)}
+.cuneiform-sign-shu2-plus-dug-times-ni-after::after{content:var(--cuneiform-sign-shu2-plus-dug-times-ni)}
+.cuneiform-sign-shu2-plus-dug-times-ni-both::after, .cuneiform-sign-shu2-plus-dug-times-ni-both::before {content:var(--cuneiform-sign-shu2-plus-dug-times-ni)}
+.cuneiform-sign-shu2-plus-dug-times-ni-list { list-style: var(--cuneiform-sign-shu2-plus-dug-times-ni)}
+
+
+
+.cuneiform-sign-shu2-plus-e2-times-an::before, .cuneiform-sign-shu2-plus-e2-times-an-before::before{ content:var(--cuneiform-sign-shu2-plus-e2-times-an)}
+.cuneiform-sign-shu2-plus-e2-times-an-after::after{content:var(--cuneiform-sign-shu2-plus-e2-times-an)}
+.cuneiform-sign-shu2-plus-e2-times-an-both::after, .cuneiform-sign-shu2-plus-e2-times-an-both::before {content:var(--cuneiform-sign-shu2-plus-e2-times-an)}
+.cuneiform-sign-shu2-plus-e2-times-an-list { list-style: var(--cuneiform-sign-shu2-plus-e2-times-an)}
+
+
+
+.cuneiform-sign-si-times-tak4::before, .cuneiform-sign-si-times-tak4-before::before{ content:var(--cuneiform-sign-si-times-tak4)}
+.cuneiform-sign-si-times-tak4-after::after{content:var(--cuneiform-sign-si-times-tak4)}
+.cuneiform-sign-si-times-tak4-both::after, .cuneiform-sign-si-times-tak4-both::before {content:var(--cuneiform-sign-si-times-tak4)}
+.cuneiform-sign-si-times-tak4-list { list-style: var(--cuneiform-sign-si-times-tak4)}
+
+
+
+.cuneiform-sign-tak4-plus-sag::before, .cuneiform-sign-tak4-plus-sag-before::before{ content:var(--cuneiform-sign-tak4-plus-sag)}
+.cuneiform-sign-tak4-plus-sag-after::after{content:var(--cuneiform-sign-tak4-plus-sag)}
+.cuneiform-sign-tak4-plus-sag-both::after, .cuneiform-sign-tak4-plus-sag-both::before {content:var(--cuneiform-sign-tak4-plus-sag)}
+.cuneiform-sign-tak4-plus-sag-list { list-style: var(--cuneiform-sign-tak4-plus-sag)}
+
+
+
+.cuneiform-sign-tum-times-gan2-tenu::before, .cuneiform-sign-tum-times-gan2-tenu-before::before{ content:var(--cuneiform-sign-tum-times-gan2-tenu)}
+.cuneiform-sign-tum-times-gan2-tenu-after::after{content:var(--cuneiform-sign-tum-times-gan2-tenu)}
+.cuneiform-sign-tum-times-gan2-tenu-both::after, .cuneiform-sign-tum-times-gan2-tenu-both::before {content:var(--cuneiform-sign-tum-times-gan2-tenu)}
+.cuneiform-sign-tum-times-gan2-tenu-list { list-style: var(--cuneiform-sign-tum-times-gan2-tenu)}
+
+
+
+.cuneiform-sign-tum-times-three-dish::before, .cuneiform-sign-tum-times-three-dish-before::before{ content:var(--cuneiform-sign-tum-times-three-dish)}
+.cuneiform-sign-tum-times-three-dish-after::after{content:var(--cuneiform-sign-tum-times-three-dish)}
+.cuneiform-sign-tum-times-three-dish-both::after, .cuneiform-sign-tum-times-three-dish-both::before {content:var(--cuneiform-sign-tum-times-three-dish)}
+.cuneiform-sign-tum-times-three-dish-list { list-style: var(--cuneiform-sign-tum-times-three-dish)}
+
+
+
+.cuneiform-sign-ur2-inverted::before, .cuneiform-sign-ur2-inverted-before::before{ content:var(--cuneiform-sign-ur2-inverted)}
+.cuneiform-sign-ur2-inverted-after::after{content:var(--cuneiform-sign-ur2-inverted)}
+.cuneiform-sign-ur2-inverted-both::after, .cuneiform-sign-ur2-inverted-both::before {content:var(--cuneiform-sign-ur2-inverted)}
+.cuneiform-sign-ur2-inverted-list { list-style: var(--cuneiform-sign-ur2-inverted)}
+
+
+
+.cuneiform-sign-ur2-times-ud::before, .cuneiform-sign-ur2-times-ud-before::before{ content:var(--cuneiform-sign-ur2-times-ud)}
+.cuneiform-sign-ur2-times-ud-after::after{content:var(--cuneiform-sign-ur2-times-ud)}
+.cuneiform-sign-ur2-times-ud-both::after, .cuneiform-sign-ur2-times-ud-both::before {content:var(--cuneiform-sign-ur2-times-ud)}
+.cuneiform-sign-ur2-times-ud-list { list-style: var(--cuneiform-sign-ur2-times-ud)}
+
+
+
+.cuneiform-sign-uru-times-dara3::before, .cuneiform-sign-uru-times-dara3-before::before{ content:var(--cuneiform-sign-uru-times-dara3)}
+.cuneiform-sign-uru-times-dara3-after::after{content:var(--cuneiform-sign-uru-times-dara3)}
+.cuneiform-sign-uru-times-dara3-both::after, .cuneiform-sign-uru-times-dara3-both::before {content:var(--cuneiform-sign-uru-times-dara3)}
+.cuneiform-sign-uru-times-dara3-list { list-style: var(--cuneiform-sign-uru-times-dara3)}
+
+
+
+.cuneiform-sign-uru-times-lak-668::before, .cuneiform-sign-uru-times-lak-668-before::before{ content:var(--cuneiform-sign-uru-times-lak-668)}
+.cuneiform-sign-uru-times-lak-668-after::after{content:var(--cuneiform-sign-uru-times-lak-668)}
+.cuneiform-sign-uru-times-lak-668-both::after, .cuneiform-sign-uru-times-lak-668-both::before {content:var(--cuneiform-sign-uru-times-lak-668)}
+.cuneiform-sign-uru-times-lak-668-list { list-style: var(--cuneiform-sign-uru-times-lak-668)}
+
+
+
+.cuneiform-sign-uru-times-lu3::before, .cuneiform-sign-uru-times-lu3-before::before{ content:var(--cuneiform-sign-uru-times-lu3)}
+.cuneiform-sign-uru-times-lu3-after::after{content:var(--cuneiform-sign-uru-times-lu3)}
+.cuneiform-sign-uru-times-lu3-both::after, .cuneiform-sign-uru-times-lu3-both::before {content:var(--cuneiform-sign-uru-times-lu3)}
+.cuneiform-sign-uru-times-lu3-list { list-style: var(--cuneiform-sign-uru-times-lu3)}
+
+
+
+.cuneiform-sign-za7::before, .cuneiform-sign-za7-before::before{ content:var(--cuneiform-sign-za7)}
+.cuneiform-sign-za7-after::after{content:var(--cuneiform-sign-za7)}
+.cuneiform-sign-za7-both::after, .cuneiform-sign-za7-both::before {content:var(--cuneiform-sign-za7)}
+.cuneiform-sign-za7-list { list-style: var(--cuneiform-sign-za7)}
+
+
+
+.cuneiform-sign-zu-over-zu-plus-sar::before, .cuneiform-sign-zu-over-zu-plus-sar-before::before{ content:var(--cuneiform-sign-zu-over-zu-plus-sar)}
+.cuneiform-sign-zu-over-zu-plus-sar-after::after{content:var(--cuneiform-sign-zu-over-zu-plus-sar)}
+.cuneiform-sign-zu-over-zu-plus-sar-both::after, .cuneiform-sign-zu-over-zu-plus-sar-both::before {content:var(--cuneiform-sign-zu-over-zu-plus-sar)}
+.cuneiform-sign-zu-over-zu-plus-sar-list { list-style: var(--cuneiform-sign-zu-over-zu-plus-sar)}
+
+
+
+.cuneiform-sign-zu5-times-three-dish-tenu::before, .cuneiform-sign-zu5-times-three-dish-tenu-before::before{ content:var(--cuneiform-sign-zu5-times-three-dish-tenu)}
+.cuneiform-sign-zu5-times-three-dish-tenu-after::after{content:var(--cuneiform-sign-zu5-times-three-dish-tenu)}
+.cuneiform-sign-zu5-times-three-dish-tenu-both::after, .cuneiform-sign-zu5-times-three-dish-tenu-both::before {content:var(--cuneiform-sign-zu5-times-three-dish-tenu)}
+.cuneiform-sign-zu5-times-three-dish-tenu-list { list-style: var(--cuneiform-sign-zu5-times-three-dish-tenu)}
+}

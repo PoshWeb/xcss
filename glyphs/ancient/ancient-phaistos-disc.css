@@ -1,0 +1,372 @@
+@layer phaistos-disc {
+:root {
+--phaistos-disc-sign-arrow:'\101D9';
+--phaistos-disc-sign-bee:'\101F1';
+--phaistos-disc-sign-beehive:'\101E7';
+--phaistos-disc-sign-boomerang:'\101E1';
+--phaistos-disc-sign-bow:'\101DA';
+--phaistos-disc-sign-bulls-leg:'\101EB';
+--phaistos-disc-sign-captive:'\101D3';
+--phaistos-disc-sign-carpentry-plane:'\101E2';
+--phaistos-disc-sign-cat:'\101EC';
+--phaistos-disc-sign-child:'\101D4';
+--phaistos-disc-sign-club:'\101DC';
+--phaistos-disc-sign-column:'\101E6';
+--phaistos-disc-sign-comb:'\101E4';
+--phaistos-disc-sign-combining-oblique-stroke:'\101FD';
+--phaistos-disc-sign-dolium:'\101E3';
+--phaistos-disc-sign-dove:'\101EF';
+--phaistos-disc-sign-eagle:'\101EE';
+--phaistos-disc-sign-flute:'\101F8';
+--phaistos-disc-sign-gauntlet:'\101D7';
+--phaistos-disc-sign-grater:'\101F9';
+--phaistos-disc-sign-helmet:'\101D6';
+--phaistos-disc-sign-hide:'\101EA';
+--phaistos-disc-sign-horn:'\101E9';
+--phaistos-disc-sign-lid:'\101E0';
+--phaistos-disc-sign-lily:'\101F6';
+--phaistos-disc-sign-manacles:'\101DD';
+--phaistos-disc-sign-mattock:'\101DE';
+--phaistos-disc-sign-ox-back:'\101F7';
+--phaistos-disc-sign-papyrus:'\101F4';
+--phaistos-disc-sign-pedestrian:'\101D0';
+--phaistos-disc-sign-plane-tree:'\101F2';
+--phaistos-disc-sign-plumed-head:'\101D1';
+--phaistos-disc-sign-ram:'\101ED';
+--phaistos-disc-sign-rosette:'\101F5';
+--phaistos-disc-sign-saw:'\101DF';
+--phaistos-disc-sign-shield:'\101DB';
+--phaistos-disc-sign-ship:'\101E8';
+--phaistos-disc-sign-sling:'\101E5';
+--phaistos-disc-sign-small-axe:'\101FB';
+--phaistos-disc-sign-strainer:'\101FA';
+--phaistos-disc-sign-tattooed-head:'\101D2';
+--phaistos-disc-sign-tiara:'\101D8';
+--phaistos-disc-sign-tunny:'\101F0';
+--phaistos-disc-sign-vine:'\101F3';
+--phaistos-disc-sign-wavy-band:'\101FC';
+--phaistos-disc-sign-woman:'\101D5';
+}
+
+
+
+.phaistos-disc-sign-arrow::before, .phaistos-disc-sign-arrow-before::before{ content:var(--phaistos-disc-sign-arrow)}
+.phaistos-disc-sign-arrow-after::after{content:var(--phaistos-disc-sign-arrow)}
+.phaistos-disc-sign-arrow-both::after, .phaistos-disc-sign-arrow-both::before {content:var(--phaistos-disc-sign-arrow)}
+.phaistos-disc-sign-arrow-list { list-style: var(--phaistos-disc-sign-arrow)}
+
+
+
+.phaistos-disc-sign-bee::before, .phaistos-disc-sign-bee-before::before{ content:var(--phaistos-disc-sign-bee)}
+.phaistos-disc-sign-bee-after::after{content:var(--phaistos-disc-sign-bee)}
+.phaistos-disc-sign-bee-both::after, .phaistos-disc-sign-bee-both::before {content:var(--phaistos-disc-sign-bee)}
+.phaistos-disc-sign-bee-list { list-style: var(--phaistos-disc-sign-bee)}
+
+
+
+.phaistos-disc-sign-beehive::before, .phaistos-disc-sign-beehive-before::before{ content:var(--phaistos-disc-sign-beehive)}
+.phaistos-disc-sign-beehive-after::after{content:var(--phaistos-disc-sign-beehive)}
+.phaistos-disc-sign-beehive-both::after, .phaistos-disc-sign-beehive-both::before {content:var(--phaistos-disc-sign-beehive)}
+.phaistos-disc-sign-beehive-list { list-style: var(--phaistos-disc-sign-beehive)}
+
+
+
+.phaistos-disc-sign-boomerang::before, .phaistos-disc-sign-boomerang-before::before{ content:var(--phaistos-disc-sign-boomerang)}
+.phaistos-disc-sign-boomerang-after::after{content:var(--phaistos-disc-sign-boomerang)}
+.phaistos-disc-sign-boomerang-both::after, .phaistos-disc-sign-boomerang-both::before {content:var(--phaistos-disc-sign-boomerang)}
+.phaistos-disc-sign-boomerang-list { list-style: var(--phaistos-disc-sign-boomerang)}
+
+
+
+.phaistos-disc-sign-bow::before, .phaistos-disc-sign-bow-before::before{ content:var(--phaistos-disc-sign-bow)}
+.phaistos-disc-sign-bow-after::after{content:var(--phaistos-disc-sign-bow)}
+.phaistos-disc-sign-bow-both::after, .phaistos-disc-sign-bow-both::before {content:var(--phaistos-disc-sign-bow)}
+.phaistos-disc-sign-bow-list { list-style: var(--phaistos-disc-sign-bow)}
+
+
+
+.phaistos-disc-sign-bulls-leg::before, .phaistos-disc-sign-bulls-leg-before::before{ content:var(--phaistos-disc-sign-bulls-leg)}
+.phaistos-disc-sign-bulls-leg-after::after{content:var(--phaistos-disc-sign-bulls-leg)}
+.phaistos-disc-sign-bulls-leg-both::after, .phaistos-disc-sign-bulls-leg-both::before {content:var(--phaistos-disc-sign-bulls-leg)}
+.phaistos-disc-sign-bulls-leg-list { list-style: var(--phaistos-disc-sign-bulls-leg)}
+
+
+
+.phaistos-disc-sign-captive::before, .phaistos-disc-sign-captive-before::before{ content:var(--phaistos-disc-sign-captive)}
+.phaistos-disc-sign-captive-after::after{content:var(--phaistos-disc-sign-captive)}
+.phaistos-disc-sign-captive-both::after, .phaistos-disc-sign-captive-both::before {content:var(--phaistos-disc-sign-captive)}
+.phaistos-disc-sign-captive-list { list-style: var(--phaistos-disc-sign-captive)}
+
+
+
+.phaistos-disc-sign-carpentry-plane::before, .phaistos-disc-sign-carpentry-plane-before::before{ content:var(--phaistos-disc-sign-carpentry-plane)}
+.phaistos-disc-sign-carpentry-plane-after::after{content:var(--phaistos-disc-sign-carpentry-plane)}
+.phaistos-disc-sign-carpentry-plane-both::after, .phaistos-disc-sign-carpentry-plane-both::before {content:var(--phaistos-disc-sign-carpentry-plane)}
+.phaistos-disc-sign-carpentry-plane-list { list-style: var(--phaistos-disc-sign-carpentry-plane)}
+
+
+
+.phaistos-disc-sign-cat::before, .phaistos-disc-sign-cat-before::before{ content:var(--phaistos-disc-sign-cat)}
+.phaistos-disc-sign-cat-after::after{content:var(--phaistos-disc-sign-cat)}
+.phaistos-disc-sign-cat-both::after, .phaistos-disc-sign-cat-both::before {content:var(--phaistos-disc-sign-cat)}
+.phaistos-disc-sign-cat-list { list-style: var(--phaistos-disc-sign-cat)}
+
+
+
+.phaistos-disc-sign-child::before, .phaistos-disc-sign-child-before::before{ content:var(--phaistos-disc-sign-child)}
+.phaistos-disc-sign-child-after::after{content:var(--phaistos-disc-sign-child)}
+.phaistos-disc-sign-child-both::after, .phaistos-disc-sign-child-both::before {content:var(--phaistos-disc-sign-child)}
+.phaistos-disc-sign-child-list { list-style: var(--phaistos-disc-sign-child)}
+
+
+
+.phaistos-disc-sign-club::before, .phaistos-disc-sign-club-before::before{ content:var(--phaistos-disc-sign-club)}
+.phaistos-disc-sign-club-after::after{content:var(--phaistos-disc-sign-club)}
+.phaistos-disc-sign-club-both::after, .phaistos-disc-sign-club-both::before {content:var(--phaistos-disc-sign-club)}
+.phaistos-disc-sign-club-list { list-style: var(--phaistos-disc-sign-club)}
+
+
+
+.phaistos-disc-sign-column::before, .phaistos-disc-sign-column-before::before{ content:var(--phaistos-disc-sign-column)}
+.phaistos-disc-sign-column-after::after{content:var(--phaistos-disc-sign-column)}
+.phaistos-disc-sign-column-both::after, .phaistos-disc-sign-column-both::before {content:var(--phaistos-disc-sign-column)}
+.phaistos-disc-sign-column-list { list-style: var(--phaistos-disc-sign-column)}
+
+
+
+.phaistos-disc-sign-comb::before, .phaistos-disc-sign-comb-before::before{ content:var(--phaistos-disc-sign-comb)}
+.phaistos-disc-sign-comb-after::after{content:var(--phaistos-disc-sign-comb)}
+.phaistos-disc-sign-comb-both::after, .phaistos-disc-sign-comb-both::before {content:var(--phaistos-disc-sign-comb)}
+.phaistos-disc-sign-comb-list { list-style: var(--phaistos-disc-sign-comb)}
+
+
+
+.phaistos-disc-sign-combining-oblique-stroke::before, .phaistos-disc-sign-combining-oblique-stroke-before::before{ content:var(--phaistos-disc-sign-combining-oblique-stroke)}
+.phaistos-disc-sign-combining-oblique-stroke-after::after{content:var(--phaistos-disc-sign-combining-oblique-stroke)}
+.phaistos-disc-sign-combining-oblique-stroke-both::after, .phaistos-disc-sign-combining-oblique-stroke-both::before {content:var(--phaistos-disc-sign-combining-oblique-stroke)}
+.phaistos-disc-sign-combining-oblique-stroke-list { list-style: var(--phaistos-disc-sign-combining-oblique-stroke)}
+
+
+
+.phaistos-disc-sign-dolium::before, .phaistos-disc-sign-dolium-before::before{ content:var(--phaistos-disc-sign-dolium)}
+.phaistos-disc-sign-dolium-after::after{content:var(--phaistos-disc-sign-dolium)}
+.phaistos-disc-sign-dolium-both::after, .phaistos-disc-sign-dolium-both::before {content:var(--phaistos-disc-sign-dolium)}
+.phaistos-disc-sign-dolium-list { list-style: var(--phaistos-disc-sign-dolium)}
+
+
+
+.phaistos-disc-sign-dove::before, .phaistos-disc-sign-dove-before::before{ content:var(--phaistos-disc-sign-dove)}
+.phaistos-disc-sign-dove-after::after{content:var(--phaistos-disc-sign-dove)}
+.phaistos-disc-sign-dove-both::after, .phaistos-disc-sign-dove-both::before {content:var(--phaistos-disc-sign-dove)}
+.phaistos-disc-sign-dove-list { list-style: var(--phaistos-disc-sign-dove)}
+
+
+
+.phaistos-disc-sign-eagle::before, .phaistos-disc-sign-eagle-before::before{ content:var(--phaistos-disc-sign-eagle)}
+.phaistos-disc-sign-eagle-after::after{content:var(--phaistos-disc-sign-eagle)}
+.phaistos-disc-sign-eagle-both::after, .phaistos-disc-sign-eagle-both::before {content:var(--phaistos-disc-sign-eagle)}
+.phaistos-disc-sign-eagle-list { list-style: var(--phaistos-disc-sign-eagle)}
+
+
+
+.phaistos-disc-sign-flute::before, .phaistos-disc-sign-flute-before::before{ content:var(--phaistos-disc-sign-flute)}
+.phaistos-disc-sign-flute-after::after{content:var(--phaistos-disc-sign-flute)}
+.phaistos-disc-sign-flute-both::after, .phaistos-disc-sign-flute-both::before {content:var(--phaistos-disc-sign-flute)}
+.phaistos-disc-sign-flute-list { list-style: var(--phaistos-disc-sign-flute)}
+
+
+
+.phaistos-disc-sign-gauntlet::before, .phaistos-disc-sign-gauntlet-before::before{ content:var(--phaistos-disc-sign-gauntlet)}
+.phaistos-disc-sign-gauntlet-after::after{content:var(--phaistos-disc-sign-gauntlet)}
+.phaistos-disc-sign-gauntlet-both::after, .phaistos-disc-sign-gauntlet-both::before {content:var(--phaistos-disc-sign-gauntlet)}
+.phaistos-disc-sign-gauntlet-list { list-style: var(--phaistos-disc-sign-gauntlet)}
+
+
+
+.phaistos-disc-sign-grater::before, .phaistos-disc-sign-grater-before::before{ content:var(--phaistos-disc-sign-grater)}
+.phaistos-disc-sign-grater-after::after{content:var(--phaistos-disc-sign-grater)}
+.phaistos-disc-sign-grater-both::after, .phaistos-disc-sign-grater-both::before {content:var(--phaistos-disc-sign-grater)}
+.phaistos-disc-sign-grater-list { list-style: var(--phaistos-disc-sign-grater)}
+
+
+
+.phaistos-disc-sign-helmet::before, .phaistos-disc-sign-helmet-before::before{ content:var(--phaistos-disc-sign-helmet)}
+.phaistos-disc-sign-helmet-after::after{content:var(--phaistos-disc-sign-helmet)}
+.phaistos-disc-sign-helmet-both::after, .phaistos-disc-sign-helmet-both::before {content:var(--phaistos-disc-sign-helmet)}
+.phaistos-disc-sign-helmet-list { list-style: var(--phaistos-disc-sign-helmet)}
+
+
+
+.phaistos-disc-sign-hide::before, .phaistos-disc-sign-hide-before::before{ content:var(--phaistos-disc-sign-hide)}
+.phaistos-disc-sign-hide-after::after{content:var(--phaistos-disc-sign-hide)}
+.phaistos-disc-sign-hide-both::after, .phaistos-disc-sign-hide-both::before {content:var(--phaistos-disc-sign-hide)}
+.phaistos-disc-sign-hide-list { list-style: var(--phaistos-disc-sign-hide)}
+
+
+
+.phaistos-disc-sign-horn::before, .phaistos-disc-sign-horn-before::before{ content:var(--phaistos-disc-sign-horn)}
+.phaistos-disc-sign-horn-after::after{content:var(--phaistos-disc-sign-horn)}
+.phaistos-disc-sign-horn-both::after, .phaistos-disc-sign-horn-both::before {content:var(--phaistos-disc-sign-horn)}
+.phaistos-disc-sign-horn-list { list-style: var(--phaistos-disc-sign-horn)}
+
+
+
+.phaistos-disc-sign-lid::before, .phaistos-disc-sign-lid-before::before{ content:var(--phaistos-disc-sign-lid)}
+.phaistos-disc-sign-lid-after::after{content:var(--phaistos-disc-sign-lid)}
+.phaistos-disc-sign-lid-both::after, .phaistos-disc-sign-lid-both::before {content:var(--phaistos-disc-sign-lid)}
+.phaistos-disc-sign-lid-list { list-style: var(--phaistos-disc-sign-lid)}
+
+
+
+.phaistos-disc-sign-lily::before, .phaistos-disc-sign-lily-before::before{ content:var(--phaistos-disc-sign-lily)}
+.phaistos-disc-sign-lily-after::after{content:var(--phaistos-disc-sign-lily)}
+.phaistos-disc-sign-lily-both::after, .phaistos-disc-sign-lily-both::before {content:var(--phaistos-disc-sign-lily)}
+.phaistos-disc-sign-lily-list { list-style: var(--phaistos-disc-sign-lily)}
+
+
+
+.phaistos-disc-sign-manacles::before, .phaistos-disc-sign-manacles-before::before{ content:var(--phaistos-disc-sign-manacles)}
+.phaistos-disc-sign-manacles-after::after{content:var(--phaistos-disc-sign-manacles)}
+.phaistos-disc-sign-manacles-both::after, .phaistos-disc-sign-manacles-both::before {content:var(--phaistos-disc-sign-manacles)}
+.phaistos-disc-sign-manacles-list { list-style: var(--phaistos-disc-sign-manacles)}
+
+
+
+.phaistos-disc-sign-mattock::before, .phaistos-disc-sign-mattock-before::before{ content:var(--phaistos-disc-sign-mattock)}
+.phaistos-disc-sign-mattock-after::after{content:var(--phaistos-disc-sign-mattock)}
+.phaistos-disc-sign-mattock-both::after, .phaistos-disc-sign-mattock-both::before {content:var(--phaistos-disc-sign-mattock)}
+.phaistos-disc-sign-mattock-list { list-style: var(--phaistos-disc-sign-mattock)}
+
+
+
+.phaistos-disc-sign-ox-back::before, .phaistos-disc-sign-ox-back-before::before{ content:var(--phaistos-disc-sign-ox-back)}
+.phaistos-disc-sign-ox-back-after::after{content:var(--phaistos-disc-sign-ox-back)}
+.phaistos-disc-sign-ox-back-both::after, .phaistos-disc-sign-ox-back-both::before {content:var(--phaistos-disc-sign-ox-back)}
+.phaistos-disc-sign-ox-back-list { list-style: var(--phaistos-disc-sign-ox-back)}
+
+
+
+.phaistos-disc-sign-papyrus::before, .phaistos-disc-sign-papyrus-before::before{ content:var(--phaistos-disc-sign-papyrus)}
+.phaistos-disc-sign-papyrus-after::after{content:var(--phaistos-disc-sign-papyrus)}
+.phaistos-disc-sign-papyrus-both::after, .phaistos-disc-sign-papyrus-both::before {content:var(--phaistos-disc-sign-papyrus)}
+.phaistos-disc-sign-papyrus-list { list-style: var(--phaistos-disc-sign-papyrus)}
+
+
+
+.phaistos-disc-sign-pedestrian::before, .phaistos-disc-sign-pedestrian-before::before{ content:var(--phaistos-disc-sign-pedestrian)}
+.phaistos-disc-sign-pedestrian-after::after{content:var(--phaistos-disc-sign-pedestrian)}
+.phaistos-disc-sign-pedestrian-both::after, .phaistos-disc-sign-pedestrian-both::before {content:var(--phaistos-disc-sign-pedestrian)}
+.phaistos-disc-sign-pedestrian-list { list-style: var(--phaistos-disc-sign-pedestrian)}
+
+
+
+.phaistos-disc-sign-plane-tree::before, .phaistos-disc-sign-plane-tree-before::before{ content:var(--phaistos-disc-sign-plane-tree)}
+.phaistos-disc-sign-plane-tree-after::after{content:var(--phaistos-disc-sign-plane-tree)}
+.phaistos-disc-sign-plane-tree-both::after, .phaistos-disc-sign-plane-tree-both::before {content:var(--phaistos-disc-sign-plane-tree)}
+.phaistos-disc-sign-plane-tree-list { list-style: var(--phaistos-disc-sign-plane-tree)}
+
+
+
+.phaistos-disc-sign-plumed-head::before, .phaistos-disc-sign-plumed-head-before::before{ content:var(--phaistos-disc-sign-plumed-head)}
+.phaistos-disc-sign-plumed-head-after::after{content:var(--phaistos-disc-sign-plumed-head)}
+.phaistos-disc-sign-plumed-head-both::after, .phaistos-disc-sign-plumed-head-both::before {content:var(--phaistos-disc-sign-plumed-head)}
+.phaistos-disc-sign-plumed-head-list { list-style: var(--phaistos-disc-sign-plumed-head)}
+
+
+
+.phaistos-disc-sign-ram::before, .phaistos-disc-sign-ram-before::before{ content:var(--phaistos-disc-sign-ram)}
+.phaistos-disc-sign-ram-after::after{content:var(--phaistos-disc-sign-ram)}
+.phaistos-disc-sign-ram-both::after, .phaistos-disc-sign-ram-both::before {content:var(--phaistos-disc-sign-ram)}
+.phaistos-disc-sign-ram-list { list-style: var(--phaistos-disc-sign-ram)}
+
+
+
+.phaistos-disc-sign-rosette::before, .phaistos-disc-sign-rosette-before::before{ content:var(--phaistos-disc-sign-rosette)}
+.phaistos-disc-sign-rosette-after::after{content:var(--phaistos-disc-sign-rosette)}
+.phaistos-disc-sign-rosette-both::after, .phaistos-disc-sign-rosette-both::before {content:var(--phaistos-disc-sign-rosette)}
+.phaistos-disc-sign-rosette-list { list-style: var(--phaistos-disc-sign-rosette)}
+
+
+
+.phaistos-disc-sign-saw::before, .phaistos-disc-sign-saw-before::before{ content:var(--phaistos-disc-sign-saw)}
+.phaistos-disc-sign-saw-after::after{content:var(--phaistos-disc-sign-saw)}
+.phaistos-disc-sign-saw-both::after, .phaistos-disc-sign-saw-both::before {content:var(--phaistos-disc-sign-saw)}
+.phaistos-disc-sign-saw-list { list-style: var(--phaistos-disc-sign-saw)}
+
+
+
+.phaistos-disc-sign-shield::before, .phaistos-disc-sign-shield-before::before{ content:var(--phaistos-disc-sign-shield)}
+.phaistos-disc-sign-shield-after::after{content:var(--phaistos-disc-sign-shield)}
+.phaistos-disc-sign-shield-both::after, .phaistos-disc-sign-shield-both::before {content:var(--phaistos-disc-sign-shield)}
+.phaistos-disc-sign-shield-list { list-style: var(--phaistos-disc-sign-shield)}
+
+
+
+.phaistos-disc-sign-ship::before, .phaistos-disc-sign-ship-before::before{ content:var(--phaistos-disc-sign-ship)}
+.phaistos-disc-sign-ship-after::after{content:var(--phaistos-disc-sign-ship)}
+.phaistos-disc-sign-ship-both::after, .phaistos-disc-sign-ship-both::before {content:var(--phaistos-disc-sign-ship)}
+.phaistos-disc-sign-ship-list { list-style: var(--phaistos-disc-sign-ship)}
+
+
+
+.phaistos-disc-sign-sling::before, .phaistos-disc-sign-sling-before::before{ content:var(--phaistos-disc-sign-sling)}
+.phaistos-disc-sign-sling-after::after{content:var(--phaistos-disc-sign-sling)}
+.phaistos-disc-sign-sling-both::after, .phaistos-disc-sign-sling-both::before {content:var(--phaistos-disc-sign-sling)}
+.phaistos-disc-sign-sling-list { list-style: var(--phaistos-disc-sign-sling)}
+
+
+
+.phaistos-disc-sign-small-axe::before, .phaistos-disc-sign-small-axe-before::before{ content:var(--phaistos-disc-sign-small-axe)}
+.phaistos-disc-sign-small-axe-after::after{content:var(--phaistos-disc-sign-small-axe)}
+.phaistos-disc-sign-small-axe-both::after, .phaistos-disc-sign-small-axe-both::before {content:var(--phaistos-disc-sign-small-axe)}
+.phaistos-disc-sign-small-axe-list { list-style: var(--phaistos-disc-sign-small-axe)}
+
+
+
+.phaistos-disc-sign-strainer::before, .phaistos-disc-sign-strainer-before::before{ content:var(--phaistos-disc-sign-strainer)}
+.phaistos-disc-sign-strainer-after::after{content:var(--phaistos-disc-sign-strainer)}
+.phaistos-disc-sign-strainer-both::after, .phaistos-disc-sign-strainer-both::before {content:var(--phaistos-disc-sign-strainer)}
+.phaistos-disc-sign-strainer-list { list-style: var(--phaistos-disc-sign-strainer)}
+
+
+
+.phaistos-disc-sign-tattooed-head::before, .phaistos-disc-sign-tattooed-head-before::before{ content:var(--phaistos-disc-sign-tattooed-head)}
+.phaistos-disc-sign-tattooed-head-after::after{content:var(--phaistos-disc-sign-tattooed-head)}
+.phaistos-disc-sign-tattooed-head-both::after, .phaistos-disc-sign-tattooed-head-both::before {content:var(--phaistos-disc-sign-tattooed-head)}
+.phaistos-disc-sign-tattooed-head-list { list-style: var(--phaistos-disc-sign-tattooed-head)}
+
+
+
+.phaistos-disc-sign-tiara::before, .phaistos-disc-sign-tiara-before::before{ content:var(--phaistos-disc-sign-tiara)}
+.phaistos-disc-sign-tiara-after::after{content:var(--phaistos-disc-sign-tiara)}
+.phaistos-disc-sign-tiara-both::after, .phaistos-disc-sign-tiara-both::before {content:var(--phaistos-disc-sign-tiara)}
+.phaistos-disc-sign-tiara-list { list-style: var(--phaistos-disc-sign-tiara)}
+
+
+
+.phaistos-disc-sign-tunny::before, .phaistos-disc-sign-tunny-before::before{ content:var(--phaistos-disc-sign-tunny)}
+.phaistos-disc-sign-tunny-after::after{content:var(--phaistos-disc-sign-tunny)}
+.phaistos-disc-sign-tunny-both::after, .phaistos-disc-sign-tunny-both::before {content:var(--phaistos-disc-sign-tunny)}
+.phaistos-disc-sign-tunny-list { list-style: var(--phaistos-disc-sign-tunny)}
+
+
+
+.phaistos-disc-sign-vine::before, .phaistos-disc-sign-vine-before::before{ content:var(--phaistos-disc-sign-vine)}
+.phaistos-disc-sign-vine-after::after{content:var(--phaistos-disc-sign-vine)}
+.phaistos-disc-sign-vine-both::after, .phaistos-disc-sign-vine-both::before {content:var(--phaistos-disc-sign-vine)}
+.phaistos-disc-sign-vine-list { list-style: var(--phaistos-disc-sign-vine)}
+
+
+
+.phaistos-disc-sign-wavy-band::before, .phaistos-disc-sign-wavy-band-before::before{ content:var(--phaistos-disc-sign-wavy-band)}
+.phaistos-disc-sign-wavy-band-after::after{content:var(--phaistos-disc-sign-wavy-band)}
+.phaistos-disc-sign-wavy-band-both::after, .phaistos-disc-sign-wavy-band-both::before {content:var(--phaistos-disc-sign-wavy-band)}
+.phaistos-disc-sign-wavy-band-list { list-style: var(--phaistos-disc-sign-wavy-band)}
+
+
+
+.phaistos-disc-sign-woman::before, .phaistos-disc-sign-woman-before::before{ content:var(--phaistos-disc-sign-woman)}
+.phaistos-disc-sign-woman-after::after{content:var(--phaistos-disc-sign-woman)}
+.phaistos-disc-sign-woman-both::after, .phaistos-disc-sign-woman-both::before {content:var(--phaistos-disc-sign-woman)}
+.phaistos-disc-sign-woman-list { list-style: var(--phaistos-disc-sign-woman)}
+}

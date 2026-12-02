@@ -1,0 +1,932 @@
+@layer cuneiform-numbers-and-punctuation {
+:root {
+--cuneiform-numeric-sign-eight-ash:'\12406';
+--cuneiform-numeric-sign-eight-dish:'\1240D';
+--cuneiform-numeric-sign-eight-gesh2:'\1241C';
+--cuneiform-numeric-sign-eight-shar2:'\1242A';
+--cuneiform-numeric-sign-eight-u:'\12413';
+--cuneiform-numeric-sign-eight-u-variant-form:'\1246D';
+--cuneiform-numeric-sign-eight-variant-form-ussu:'\12444';
+--cuneiform-numeric-sign-eight-variant-form-ussu3:'\12445';
+--cuneiform-numeric-sign-elamite-fifty:'\12468';
+--cuneiform-numeric-sign-elamite-forty:'\12467';
+--cuneiform-numeric-sign-elamite-one-third:'\12465';
+--cuneiform-numeric-sign-elamite-two-thirds:'\12466';
+--cuneiform-numeric-sign-five-ash:'\12403';
+--cuneiform-numeric-sign-five-ash-tenu:'\1244D';
+--cuneiform-numeric-sign-five-ban2:'\12454';
+--cuneiform-numeric-sign-five-ban2-variant-form:'\12455';
+--cuneiform-numeric-sign-five-buru:'\12439';
+--cuneiform-numeric-sign-five-dish:'\1240A';
+--cuneiform-numeric-sign-five-gesh2:'\12419';
+--cuneiform-numeric-sign-five-geshu:'\12422';
+--cuneiform-numeric-sign-five-shar2:'\12427';
+--cuneiform-numeric-sign-five-sharu:'\12431';
+--cuneiform-numeric-sign-five-sixths-dish:'\1245C';
+--cuneiform-numeric-sign-five-u:'\12410';
+--cuneiform-numeric-sign-five-u-variant-form:'\1246A';
+--cuneiform-numeric-sign-four-ash:'\12402';
+--cuneiform-numeric-sign-four-ash-tenu:'\1244C';
+--cuneiform-numeric-sign-four-ban2:'\12452';
+--cuneiform-numeric-sign-four-ban2-variant-form:'\12453';
+--cuneiform-numeric-sign-four-buru:'\12438';
+--cuneiform-numeric-sign-four-dish:'\12409';
+--cuneiform-numeric-sign-four-gesh2:'\12418';
+--cuneiform-numeric-sign-four-geshu:'\12421';
+--cuneiform-numeric-sign-four-shar2:'\12426';
+--cuneiform-numeric-sign-four-sharu:'\12430';
+--cuneiform-numeric-sign-four-u:'\1240F';
+--cuneiform-numeric-sign-four-u-variant-form:'\12469';
+--cuneiform-numeric-sign-four-variant-form-limmu:'\1243C';
+--cuneiform-numeric-sign-four-variant-form-limmu-a:'\1243E';
+--cuneiform-numeric-sign-four-variant-form-limmu-b:'\1243F';
+--cuneiform-numeric-sign-four-variant-form-limmu4:'\1243D';
+--cuneiform-numeric-sign-nigidaesh:'\12457';
+--cuneiform-numeric-sign-nigidamin:'\12456';
+--cuneiform-numeric-sign-nine-ash:'\12407';
+--cuneiform-numeric-sign-nine-dish:'\1240E';
+--cuneiform-numeric-sign-nine-gesh2:'\1241D';
+--cuneiform-numeric-sign-nine-shar2:'\1242B';
+--cuneiform-numeric-sign-nine-u:'\12414';
+--cuneiform-numeric-sign-nine-u-variant-form:'\1246E';
+--cuneiform-numeric-sign-nine-variant-form-ilimmu:'\12446';
+--cuneiform-numeric-sign-nine-variant-form-ilimmu-a:'\12449';
+--cuneiform-numeric-sign-nine-variant-form-ilimmu3:'\12447';
+--cuneiform-numeric-sign-nine-variant-form-ilimmu4:'\12448';
+--cuneiform-numeric-sign-old-assyrian-one-quarter:'\12462';
+--cuneiform-numeric-sign-old-assyrian-one-sixth:'\12461';
+--cuneiform-numeric-sign-one-ban2:'\1244F';
+--cuneiform-numeric-sign-one-buru:'\12434';
+--cuneiform-numeric-sign-one-eighth-ash:'\1245F';
+--cuneiform-numeric-sign-one-eshe3:'\12458';
+--cuneiform-numeric-sign-one-gesh2:'\12415';
+--cuneiform-numeric-sign-one-geshu:'\1241E';
+--cuneiform-numeric-sign-one-half-gur:'\12464';
+--cuneiform-numeric-sign-one-quarter-ash:'\12460';
+--cuneiform-numeric-sign-one-quarter-gur:'\12463';
+--cuneiform-numeric-sign-one-sharu:'\1242C';
+--cuneiform-numeric-sign-one-third-dish:'\1245A';
+--cuneiform-numeric-sign-one-third-variant-form-a:'\1245D';
+--cuneiform-numeric-sign-seven-ash:'\12405';
+--cuneiform-numeric-sign-seven-dish:'\1240C';
+--cuneiform-numeric-sign-seven-gesh2:'\1241B';
+--cuneiform-numeric-sign-seven-shar2:'\12429';
+--cuneiform-numeric-sign-seven-u:'\12412';
+--cuneiform-numeric-sign-seven-u-variant-form:'\1246C';
+--cuneiform-numeric-sign-seven-variant-form-imin-a:'\12442';
+--cuneiform-numeric-sign-seven-variant-form-imin-b:'\12443';
+--cuneiform-numeric-sign-seven-variant-form-imin3:'\12441';
+--cuneiform-numeric-sign-shar2-times-gal-plus-dish:'\12432';
+--cuneiform-numeric-sign-shar2-times-gal-plus-min:'\12433';
+--cuneiform-numeric-sign-six-ash:'\12404';
+--cuneiform-numeric-sign-six-ash-tenu:'\1244E';
+--cuneiform-numeric-sign-six-dish:'\1240B';
+--cuneiform-numeric-sign-six-gesh2:'\1241A';
+--cuneiform-numeric-sign-six-shar2:'\12428';
+--cuneiform-numeric-sign-six-u:'\12411';
+--cuneiform-numeric-sign-six-u-variant-form:'\1246B';
+--cuneiform-numeric-sign-six-variant-form-ash9:'\12440';
+--cuneiform-numeric-sign-three-ash:'\12401';
+--cuneiform-numeric-sign-three-ash-tenu:'\1244B';
+--cuneiform-numeric-sign-three-ban2:'\12451';
+--cuneiform-numeric-sign-three-buru:'\12436';
+--cuneiform-numeric-sign-three-buru-variant-form:'\12437';
+--cuneiform-numeric-sign-three-dish:'\12408';
+--cuneiform-numeric-sign-three-gesh2:'\12417';
+--cuneiform-numeric-sign-three-geshu:'\12420';
+--cuneiform-numeric-sign-three-shar2:'\12424';
+--cuneiform-numeric-sign-three-shar2-variant-form:'\12425';
+--cuneiform-numeric-sign-three-sharu:'\1242E';
+--cuneiform-numeric-sign-three-sharu-variant-form:'\1242F';
+--cuneiform-numeric-sign-three-variant-form-esh16:'\1243A';
+--cuneiform-numeric-sign-three-variant-form-esh21:'\1243B';
+--cuneiform-numeric-sign-two-ash:'\12400';
+--cuneiform-numeric-sign-two-ash-tenu:'\1244A';
+--cuneiform-numeric-sign-two-ban2:'\12450';
+--cuneiform-numeric-sign-two-buru:'\12435';
+--cuneiform-numeric-sign-two-eshe3:'\12459';
+--cuneiform-numeric-sign-two-gesh2:'\12416';
+--cuneiform-numeric-sign-two-geshu:'\1241F';
+--cuneiform-numeric-sign-two-shar2:'\12423';
+--cuneiform-numeric-sign-two-sharu:'\1242D';
+--cuneiform-numeric-sign-two-thirds-dish:'\1245B';
+--cuneiform-numeric-sign-two-thirds-variant-form-a:'\1245E';
+--cuneiform-punctuation-sign-diagonal-colon:'\12472';
+--cuneiform-punctuation-sign-diagonal-quadcolon:'\12474';
+--cuneiform-punctuation-sign-diagonal-tricolon:'\12473';
+--cuneiform-punctuation-sign-old-assyrian-word-divider:'\12470';
+--cuneiform-punctuation-sign-vertical-colon:'\12471';
+}
+
+
+
+.cuneiform-numeric-sign-eight-ash::before, .cuneiform-numeric-sign-eight-ash-before::before{ content:var(--cuneiform-numeric-sign-eight-ash)}
+.cuneiform-numeric-sign-eight-ash-after::after{content:var(--cuneiform-numeric-sign-eight-ash)}
+.cuneiform-numeric-sign-eight-ash-both::after, .cuneiform-numeric-sign-eight-ash-both::before {content:var(--cuneiform-numeric-sign-eight-ash)}
+.cuneiform-numeric-sign-eight-ash-list { list-style: var(--cuneiform-numeric-sign-eight-ash)}
+
+
+
+.cuneiform-numeric-sign-eight-dish::before, .cuneiform-numeric-sign-eight-dish-before::before{ content:var(--cuneiform-numeric-sign-eight-dish)}
+.cuneiform-numeric-sign-eight-dish-after::after{content:var(--cuneiform-numeric-sign-eight-dish)}
+.cuneiform-numeric-sign-eight-dish-both::after, .cuneiform-numeric-sign-eight-dish-both::before {content:var(--cuneiform-numeric-sign-eight-dish)}
+.cuneiform-numeric-sign-eight-dish-list { list-style: var(--cuneiform-numeric-sign-eight-dish)}
+
+
+
+.cuneiform-numeric-sign-eight-gesh2::before, .cuneiform-numeric-sign-eight-gesh2-before::before{ content:var(--cuneiform-numeric-sign-eight-gesh2)}
+.cuneiform-numeric-sign-eight-gesh2-after::after{content:var(--cuneiform-numeric-sign-eight-gesh2)}
+.cuneiform-numeric-sign-eight-gesh2-both::after, .cuneiform-numeric-sign-eight-gesh2-both::before {content:var(--cuneiform-numeric-sign-eight-gesh2)}
+.cuneiform-numeric-sign-eight-gesh2-list { list-style: var(--cuneiform-numeric-sign-eight-gesh2)}
+
+
+
+.cuneiform-numeric-sign-eight-shar2::before, .cuneiform-numeric-sign-eight-shar2-before::before{ content:var(--cuneiform-numeric-sign-eight-shar2)}
+.cuneiform-numeric-sign-eight-shar2-after::after{content:var(--cuneiform-numeric-sign-eight-shar2)}
+.cuneiform-numeric-sign-eight-shar2-both::after, .cuneiform-numeric-sign-eight-shar2-both::before {content:var(--cuneiform-numeric-sign-eight-shar2)}
+.cuneiform-numeric-sign-eight-shar2-list { list-style: var(--cuneiform-numeric-sign-eight-shar2)}
+
+
+
+.cuneiform-numeric-sign-eight-u::before, .cuneiform-numeric-sign-eight-u-before::before{ content:var(--cuneiform-numeric-sign-eight-u)}
+.cuneiform-numeric-sign-eight-u-after::after{content:var(--cuneiform-numeric-sign-eight-u)}
+.cuneiform-numeric-sign-eight-u-both::after, .cuneiform-numeric-sign-eight-u-both::before {content:var(--cuneiform-numeric-sign-eight-u)}
+.cuneiform-numeric-sign-eight-u-list { list-style: var(--cuneiform-numeric-sign-eight-u)}
+
+
+
+.cuneiform-numeric-sign-eight-u-variant-form::before, .cuneiform-numeric-sign-eight-u-variant-form-before::before{ content:var(--cuneiform-numeric-sign-eight-u-variant-form)}
+.cuneiform-numeric-sign-eight-u-variant-form-after::after{content:var(--cuneiform-numeric-sign-eight-u-variant-form)}
+.cuneiform-numeric-sign-eight-u-variant-form-both::after, .cuneiform-numeric-sign-eight-u-variant-form-both::before {content:var(--cuneiform-numeric-sign-eight-u-variant-form)}
+.cuneiform-numeric-sign-eight-u-variant-form-list { list-style: var(--cuneiform-numeric-sign-eight-u-variant-form)}
+
+
+
+.cuneiform-numeric-sign-eight-variant-form-ussu::before, .cuneiform-numeric-sign-eight-variant-form-ussu-before::before{ content:var(--cuneiform-numeric-sign-eight-variant-form-ussu)}
+.cuneiform-numeric-sign-eight-variant-form-ussu-after::after{content:var(--cuneiform-numeric-sign-eight-variant-form-ussu)}
+.cuneiform-numeric-sign-eight-variant-form-ussu-both::after, .cuneiform-numeric-sign-eight-variant-form-ussu-both::before {content:var(--cuneiform-numeric-sign-eight-variant-form-ussu)}
+.cuneiform-numeric-sign-eight-variant-form-ussu-list { list-style: var(--cuneiform-numeric-sign-eight-variant-form-ussu)}
+
+
+
+.cuneiform-numeric-sign-eight-variant-form-ussu3::before, .cuneiform-numeric-sign-eight-variant-form-ussu3-before::before{ content:var(--cuneiform-numeric-sign-eight-variant-form-ussu3)}
+.cuneiform-numeric-sign-eight-variant-form-ussu3-after::after{content:var(--cuneiform-numeric-sign-eight-variant-form-ussu3)}
+.cuneiform-numeric-sign-eight-variant-form-ussu3-both::after, .cuneiform-numeric-sign-eight-variant-form-ussu3-both::before {content:var(--cuneiform-numeric-sign-eight-variant-form-ussu3)}
+.cuneiform-numeric-sign-eight-variant-form-ussu3-list { list-style: var(--cuneiform-numeric-sign-eight-variant-form-ussu3)}
+
+
+
+.cuneiform-numeric-sign-elamite-fifty::before, .cuneiform-numeric-sign-elamite-fifty-before::before{ content:var(--cuneiform-numeric-sign-elamite-fifty)}
+.cuneiform-numeric-sign-elamite-fifty-after::after{content:var(--cuneiform-numeric-sign-elamite-fifty)}
+.cuneiform-numeric-sign-elamite-fifty-both::after, .cuneiform-numeric-sign-elamite-fifty-both::before {content:var(--cuneiform-numeric-sign-elamite-fifty)}
+.cuneiform-numeric-sign-elamite-fifty-list { list-style: var(--cuneiform-numeric-sign-elamite-fifty)}
+
+
+
+.cuneiform-numeric-sign-elamite-forty::before, .cuneiform-numeric-sign-elamite-forty-before::before{ content:var(--cuneiform-numeric-sign-elamite-forty)}
+.cuneiform-numeric-sign-elamite-forty-after::after{content:var(--cuneiform-numeric-sign-elamite-forty)}
+.cuneiform-numeric-sign-elamite-forty-both::after, .cuneiform-numeric-sign-elamite-forty-both::before {content:var(--cuneiform-numeric-sign-elamite-forty)}
+.cuneiform-numeric-sign-elamite-forty-list { list-style: var(--cuneiform-numeric-sign-elamite-forty)}
+
+
+
+.cuneiform-numeric-sign-elamite-one-third::before, .cuneiform-numeric-sign-elamite-one-third-before::before{ content:var(--cuneiform-numeric-sign-elamite-one-third)}
+.cuneiform-numeric-sign-elamite-one-third-after::after{content:var(--cuneiform-numeric-sign-elamite-one-third)}
+.cuneiform-numeric-sign-elamite-one-third-both::after, .cuneiform-numeric-sign-elamite-one-third-both::before {content:var(--cuneiform-numeric-sign-elamite-one-third)}
+.cuneiform-numeric-sign-elamite-one-third-list { list-style: var(--cuneiform-numeric-sign-elamite-one-third)}
+
+
+
+.cuneiform-numeric-sign-elamite-two-thirds::before, .cuneiform-numeric-sign-elamite-two-thirds-before::before{ content:var(--cuneiform-numeric-sign-elamite-two-thirds)}
+.cuneiform-numeric-sign-elamite-two-thirds-after::after{content:var(--cuneiform-numeric-sign-elamite-two-thirds)}
+.cuneiform-numeric-sign-elamite-two-thirds-both::after, .cuneiform-numeric-sign-elamite-two-thirds-both::before {content:var(--cuneiform-numeric-sign-elamite-two-thirds)}
+.cuneiform-numeric-sign-elamite-two-thirds-list { list-style: var(--cuneiform-numeric-sign-elamite-two-thirds)}
+
+
+
+.cuneiform-numeric-sign-five-ash::before, .cuneiform-numeric-sign-five-ash-before::before{ content:var(--cuneiform-numeric-sign-five-ash)}
+.cuneiform-numeric-sign-five-ash-after::after{content:var(--cuneiform-numeric-sign-five-ash)}
+.cuneiform-numeric-sign-five-ash-both::after, .cuneiform-numeric-sign-five-ash-both::before {content:var(--cuneiform-numeric-sign-five-ash)}
+.cuneiform-numeric-sign-five-ash-list { list-style: var(--cuneiform-numeric-sign-five-ash)}
+
+
+
+.cuneiform-numeric-sign-five-ash-tenu::before, .cuneiform-numeric-sign-five-ash-tenu-before::before{ content:var(--cuneiform-numeric-sign-five-ash-tenu)}
+.cuneiform-numeric-sign-five-ash-tenu-after::after{content:var(--cuneiform-numeric-sign-five-ash-tenu)}
+.cuneiform-numeric-sign-five-ash-tenu-both::after, .cuneiform-numeric-sign-five-ash-tenu-both::before {content:var(--cuneiform-numeric-sign-five-ash-tenu)}
+.cuneiform-numeric-sign-five-ash-tenu-list { list-style: var(--cuneiform-numeric-sign-five-ash-tenu)}
+
+
+
+.cuneiform-numeric-sign-five-ban2::before, .cuneiform-numeric-sign-five-ban2-before::before{ content:var(--cuneiform-numeric-sign-five-ban2)}
+.cuneiform-numeric-sign-five-ban2-after::after{content:var(--cuneiform-numeric-sign-five-ban2)}
+.cuneiform-numeric-sign-five-ban2-both::after, .cuneiform-numeric-sign-five-ban2-both::before {content:var(--cuneiform-numeric-sign-five-ban2)}
+.cuneiform-numeric-sign-five-ban2-list { list-style: var(--cuneiform-numeric-sign-five-ban2)}
+
+
+
+.cuneiform-numeric-sign-five-ban2-variant-form::before, .cuneiform-numeric-sign-five-ban2-variant-form-before::before{ content:var(--cuneiform-numeric-sign-five-ban2-variant-form)}
+.cuneiform-numeric-sign-five-ban2-variant-form-after::after{content:var(--cuneiform-numeric-sign-five-ban2-variant-form)}
+.cuneiform-numeric-sign-five-ban2-variant-form-both::after, .cuneiform-numeric-sign-five-ban2-variant-form-both::before {content:var(--cuneiform-numeric-sign-five-ban2-variant-form)}
+.cuneiform-numeric-sign-five-ban2-variant-form-list { list-style: var(--cuneiform-numeric-sign-five-ban2-variant-form)}
+
+
+
+.cuneiform-numeric-sign-five-buru::before, .cuneiform-numeric-sign-five-buru-before::before{ content:var(--cuneiform-numeric-sign-five-buru)}
+.cuneiform-numeric-sign-five-buru-after::after{content:var(--cuneiform-numeric-sign-five-buru)}
+.cuneiform-numeric-sign-five-buru-both::after, .cuneiform-numeric-sign-five-buru-both::before {content:var(--cuneiform-numeric-sign-five-buru)}
+.cuneiform-numeric-sign-five-buru-list { list-style: var(--cuneiform-numeric-sign-five-buru)}
+
+
+
+.cuneiform-numeric-sign-five-dish::before, .cuneiform-numeric-sign-five-dish-before::before{ content:var(--cuneiform-numeric-sign-five-dish)}
+.cuneiform-numeric-sign-five-dish-after::after{content:var(--cuneiform-numeric-sign-five-dish)}
+.cuneiform-numeric-sign-five-dish-both::after, .cuneiform-numeric-sign-five-dish-both::before {content:var(--cuneiform-numeric-sign-five-dish)}
+.cuneiform-numeric-sign-five-dish-list { list-style: var(--cuneiform-numeric-sign-five-dish)}
+
+
+
+.cuneiform-numeric-sign-five-gesh2::before, .cuneiform-numeric-sign-five-gesh2-before::before{ content:var(--cuneiform-numeric-sign-five-gesh2)}
+.cuneiform-numeric-sign-five-gesh2-after::after{content:var(--cuneiform-numeric-sign-five-gesh2)}
+.cuneiform-numeric-sign-five-gesh2-both::after, .cuneiform-numeric-sign-five-gesh2-both::before {content:var(--cuneiform-numeric-sign-five-gesh2)}
+.cuneiform-numeric-sign-five-gesh2-list { list-style: var(--cuneiform-numeric-sign-five-gesh2)}
+
+
+
+.cuneiform-numeric-sign-five-geshu::before, .cuneiform-numeric-sign-five-geshu-before::before{ content:var(--cuneiform-numeric-sign-five-geshu)}
+.cuneiform-numeric-sign-five-geshu-after::after{content:var(--cuneiform-numeric-sign-five-geshu)}
+.cuneiform-numeric-sign-five-geshu-both::after, .cuneiform-numeric-sign-five-geshu-both::before {content:var(--cuneiform-numeric-sign-five-geshu)}
+.cuneiform-numeric-sign-five-geshu-list { list-style: var(--cuneiform-numeric-sign-five-geshu)}
+
+
+
+.cuneiform-numeric-sign-five-shar2::before, .cuneiform-numeric-sign-five-shar2-before::before{ content:var(--cuneiform-numeric-sign-five-shar2)}
+.cuneiform-numeric-sign-five-shar2-after::after{content:var(--cuneiform-numeric-sign-five-shar2)}
+.cuneiform-numeric-sign-five-shar2-both::after, .cuneiform-numeric-sign-five-shar2-both::before {content:var(--cuneiform-numeric-sign-five-shar2)}
+.cuneiform-numeric-sign-five-shar2-list { list-style: var(--cuneiform-numeric-sign-five-shar2)}
+
+
+
+.cuneiform-numeric-sign-five-sharu::before, .cuneiform-numeric-sign-five-sharu-before::before{ content:var(--cuneiform-numeric-sign-five-sharu)}
+.cuneiform-numeric-sign-five-sharu-after::after{content:var(--cuneiform-numeric-sign-five-sharu)}
+.cuneiform-numeric-sign-five-sharu-both::after, .cuneiform-numeric-sign-five-sharu-both::before {content:var(--cuneiform-numeric-sign-five-sharu)}
+.cuneiform-numeric-sign-five-sharu-list { list-style: var(--cuneiform-numeric-sign-five-sharu)}
+
+
+
+.cuneiform-numeric-sign-five-sixths-dish::before, .cuneiform-numeric-sign-five-sixths-dish-before::before{ content:var(--cuneiform-numeric-sign-five-sixths-dish)}
+.cuneiform-numeric-sign-five-sixths-dish-after::after{content:var(--cuneiform-numeric-sign-five-sixths-dish)}
+.cuneiform-numeric-sign-five-sixths-dish-both::after, .cuneiform-numeric-sign-five-sixths-dish-both::before {content:var(--cuneiform-numeric-sign-five-sixths-dish)}
+.cuneiform-numeric-sign-five-sixths-dish-list { list-style: var(--cuneiform-numeric-sign-five-sixths-dish)}
+
+
+
+.cuneiform-numeric-sign-five-u::before, .cuneiform-numeric-sign-five-u-before::before{ content:var(--cuneiform-numeric-sign-five-u)}
+.cuneiform-numeric-sign-five-u-after::after{content:var(--cuneiform-numeric-sign-five-u)}
+.cuneiform-numeric-sign-five-u-both::after, .cuneiform-numeric-sign-five-u-both::before {content:var(--cuneiform-numeric-sign-five-u)}
+.cuneiform-numeric-sign-five-u-list { list-style: var(--cuneiform-numeric-sign-five-u)}
+
+
+
+.cuneiform-numeric-sign-five-u-variant-form::before, .cuneiform-numeric-sign-five-u-variant-form-before::before{ content:var(--cuneiform-numeric-sign-five-u-variant-form)}
+.cuneiform-numeric-sign-five-u-variant-form-after::after{content:var(--cuneiform-numeric-sign-five-u-variant-form)}
+.cuneiform-numeric-sign-five-u-variant-form-both::after, .cuneiform-numeric-sign-five-u-variant-form-both::before {content:var(--cuneiform-numeric-sign-five-u-variant-form)}
+.cuneiform-numeric-sign-five-u-variant-form-list { list-style: var(--cuneiform-numeric-sign-five-u-variant-form)}
+
+
+
+.cuneiform-numeric-sign-four-ash::before, .cuneiform-numeric-sign-four-ash-before::before{ content:var(--cuneiform-numeric-sign-four-ash)}
+.cuneiform-numeric-sign-four-ash-after::after{content:var(--cuneiform-numeric-sign-four-ash)}
+.cuneiform-numeric-sign-four-ash-both::after, .cuneiform-numeric-sign-four-ash-both::before {content:var(--cuneiform-numeric-sign-four-ash)}
+.cuneiform-numeric-sign-four-ash-list { list-style: var(--cuneiform-numeric-sign-four-ash)}
+
+
+
+.cuneiform-numeric-sign-four-ash-tenu::before, .cuneiform-numeric-sign-four-ash-tenu-before::before{ content:var(--cuneiform-numeric-sign-four-ash-tenu)}
+.cuneiform-numeric-sign-four-ash-tenu-after::after{content:var(--cuneiform-numeric-sign-four-ash-tenu)}
+.cuneiform-numeric-sign-four-ash-tenu-both::after, .cuneiform-numeric-sign-four-ash-tenu-both::before {content:var(--cuneiform-numeric-sign-four-ash-tenu)}
+.cuneiform-numeric-sign-four-ash-tenu-list { list-style: var(--cuneiform-numeric-sign-four-ash-tenu)}
+
+
+
+.cuneiform-numeric-sign-four-ban2::before, .cuneiform-numeric-sign-four-ban2-before::before{ content:var(--cuneiform-numeric-sign-four-ban2)}
+.cuneiform-numeric-sign-four-ban2-after::after{content:var(--cuneiform-numeric-sign-four-ban2)}
+.cuneiform-numeric-sign-four-ban2-both::after, .cuneiform-numeric-sign-four-ban2-both::before {content:var(--cuneiform-numeric-sign-four-ban2)}
+.cuneiform-numeric-sign-four-ban2-list { list-style: var(--cuneiform-numeric-sign-four-ban2)}
+
+
+
+.cuneiform-numeric-sign-four-ban2-variant-form::before, .cuneiform-numeric-sign-four-ban2-variant-form-before::before{ content:var(--cuneiform-numeric-sign-four-ban2-variant-form)}
+.cuneiform-numeric-sign-four-ban2-variant-form-after::after{content:var(--cuneiform-numeric-sign-four-ban2-variant-form)}
+.cuneiform-numeric-sign-four-ban2-variant-form-both::after, .cuneiform-numeric-sign-four-ban2-variant-form-both::before {content:var(--cuneiform-numeric-sign-four-ban2-variant-form)}
+.cuneiform-numeric-sign-four-ban2-variant-form-list { list-style: var(--cuneiform-numeric-sign-four-ban2-variant-form)}
+
+
+
+.cuneiform-numeric-sign-four-buru::before, .cuneiform-numeric-sign-four-buru-before::before{ content:var(--cuneiform-numeric-sign-four-buru)}
+.cuneiform-numeric-sign-four-buru-after::after{content:var(--cuneiform-numeric-sign-four-buru)}
+.cuneiform-numeric-sign-four-buru-both::after, .cuneiform-numeric-sign-four-buru-both::before {content:var(--cuneiform-numeric-sign-four-buru)}
+.cuneiform-numeric-sign-four-buru-list { list-style: var(--cuneiform-numeric-sign-four-buru)}
+
+
+
+.cuneiform-numeric-sign-four-dish::before, .cuneiform-numeric-sign-four-dish-before::before{ content:var(--cuneiform-numeric-sign-four-dish)}
+.cuneiform-numeric-sign-four-dish-after::after{content:var(--cuneiform-numeric-sign-four-dish)}
+.cuneiform-numeric-sign-four-dish-both::after, .cuneiform-numeric-sign-four-dish-both::before {content:var(--cuneiform-numeric-sign-four-dish)}
+.cuneiform-numeric-sign-four-dish-list { list-style: var(--cuneiform-numeric-sign-four-dish)}
+
+
+
+.cuneiform-numeric-sign-four-gesh2::before, .cuneiform-numeric-sign-four-gesh2-before::before{ content:var(--cuneiform-numeric-sign-four-gesh2)}
+.cuneiform-numeric-sign-four-gesh2-after::after{content:var(--cuneiform-numeric-sign-four-gesh2)}
+.cuneiform-numeric-sign-four-gesh2-both::after, .cuneiform-numeric-sign-four-gesh2-both::before {content:var(--cuneiform-numeric-sign-four-gesh2)}
+.cuneiform-numeric-sign-four-gesh2-list { list-style: var(--cuneiform-numeric-sign-four-gesh2)}
+
+
+
+.cuneiform-numeric-sign-four-geshu::before, .cuneiform-numeric-sign-four-geshu-before::before{ content:var(--cuneiform-numeric-sign-four-geshu)}
+.cuneiform-numeric-sign-four-geshu-after::after{content:var(--cuneiform-numeric-sign-four-geshu)}
+.cuneiform-numeric-sign-four-geshu-both::after, .cuneiform-numeric-sign-four-geshu-both::before {content:var(--cuneiform-numeric-sign-four-geshu)}
+.cuneiform-numeric-sign-four-geshu-list { list-style: var(--cuneiform-numeric-sign-four-geshu)}
+
+
+
+.cuneiform-numeric-sign-four-shar2::before, .cuneiform-numeric-sign-four-shar2-before::before{ content:var(--cuneiform-numeric-sign-four-shar2)}
+.cuneiform-numeric-sign-four-shar2-after::after{content:var(--cuneiform-numeric-sign-four-shar2)}
+.cuneiform-numeric-sign-four-shar2-both::after, .cuneiform-numeric-sign-four-shar2-both::before {content:var(--cuneiform-numeric-sign-four-shar2)}
+.cuneiform-numeric-sign-four-shar2-list { list-style: var(--cuneiform-numeric-sign-four-shar2)}
+
+
+
+.cuneiform-numeric-sign-four-sharu::before, .cuneiform-numeric-sign-four-sharu-before::before{ content:var(--cuneiform-numeric-sign-four-sharu)}
+.cuneiform-numeric-sign-four-sharu-after::after{content:var(--cuneiform-numeric-sign-four-sharu)}
+.cuneiform-numeric-sign-four-sharu-both::after, .cuneiform-numeric-sign-four-sharu-both::before {content:var(--cuneiform-numeric-sign-four-sharu)}
+.cuneiform-numeric-sign-four-sharu-list { list-style: var(--cuneiform-numeric-sign-four-sharu)}
+
+
+
+.cuneiform-numeric-sign-four-u::before, .cuneiform-numeric-sign-four-u-before::before{ content:var(--cuneiform-numeric-sign-four-u)}
+.cuneiform-numeric-sign-four-u-after::after{content:var(--cuneiform-numeric-sign-four-u)}
+.cuneiform-numeric-sign-four-u-both::after, .cuneiform-numeric-sign-four-u-both::before {content:var(--cuneiform-numeric-sign-four-u)}
+.cuneiform-numeric-sign-four-u-list { list-style: var(--cuneiform-numeric-sign-four-u)}
+
+
+
+.cuneiform-numeric-sign-four-u-variant-form::before, .cuneiform-numeric-sign-four-u-variant-form-before::before{ content:var(--cuneiform-numeric-sign-four-u-variant-form)}
+.cuneiform-numeric-sign-four-u-variant-form-after::after{content:var(--cuneiform-numeric-sign-four-u-variant-form)}
+.cuneiform-numeric-sign-four-u-variant-form-both::after, .cuneiform-numeric-sign-four-u-variant-form-both::before {content:var(--cuneiform-numeric-sign-four-u-variant-form)}
+.cuneiform-numeric-sign-four-u-variant-form-list { list-style: var(--cuneiform-numeric-sign-four-u-variant-form)}
+
+
+
+.cuneiform-numeric-sign-four-variant-form-limmu::before, .cuneiform-numeric-sign-four-variant-form-limmu-before::before{ content:var(--cuneiform-numeric-sign-four-variant-form-limmu)}
+.cuneiform-numeric-sign-four-variant-form-limmu-after::after{content:var(--cuneiform-numeric-sign-four-variant-form-limmu)}
+.cuneiform-numeric-sign-four-variant-form-limmu-both::after, .cuneiform-numeric-sign-four-variant-form-limmu-both::before {content:var(--cuneiform-numeric-sign-four-variant-form-limmu)}
+.cuneiform-numeric-sign-four-variant-form-limmu-list { list-style: var(--cuneiform-numeric-sign-four-variant-form-limmu)}
+
+
+
+.cuneiform-numeric-sign-four-variant-form-limmu-a::before, .cuneiform-numeric-sign-four-variant-form-limmu-a-before::before{ content:var(--cuneiform-numeric-sign-four-variant-form-limmu-a)}
+.cuneiform-numeric-sign-four-variant-form-limmu-a-after::after{content:var(--cuneiform-numeric-sign-four-variant-form-limmu-a)}
+.cuneiform-numeric-sign-four-variant-form-limmu-a-both::after, .cuneiform-numeric-sign-four-variant-form-limmu-a-both::before {content:var(--cuneiform-numeric-sign-four-variant-form-limmu-a)}
+.cuneiform-numeric-sign-four-variant-form-limmu-a-list { list-style: var(--cuneiform-numeric-sign-four-variant-form-limmu-a)}
+
+
+
+.cuneiform-numeric-sign-four-variant-form-limmu-b::before, .cuneiform-numeric-sign-four-variant-form-limmu-b-before::before{ content:var(--cuneiform-numeric-sign-four-variant-form-limmu-b)}
+.cuneiform-numeric-sign-four-variant-form-limmu-b-after::after{content:var(--cuneiform-numeric-sign-four-variant-form-limmu-b)}
+.cuneiform-numeric-sign-four-variant-form-limmu-b-both::after, .cuneiform-numeric-sign-four-variant-form-limmu-b-both::before {content:var(--cuneiform-numeric-sign-four-variant-form-limmu-b)}
+.cuneiform-numeric-sign-four-variant-form-limmu-b-list { list-style: var(--cuneiform-numeric-sign-four-variant-form-limmu-b)}
+
+
+
+.cuneiform-numeric-sign-four-variant-form-limmu4::before, .cuneiform-numeric-sign-four-variant-form-limmu4-before::before{ content:var(--cuneiform-numeric-sign-four-variant-form-limmu4)}
+.cuneiform-numeric-sign-four-variant-form-limmu4-after::after{content:var(--cuneiform-numeric-sign-four-variant-form-limmu4)}
+.cuneiform-numeric-sign-four-variant-form-limmu4-both::after, .cuneiform-numeric-sign-four-variant-form-limmu4-both::before {content:var(--cuneiform-numeric-sign-four-variant-form-limmu4)}
+.cuneiform-numeric-sign-four-variant-form-limmu4-list { list-style: var(--cuneiform-numeric-sign-four-variant-form-limmu4)}
+
+
+
+.cuneiform-numeric-sign-nigidaesh::before, .cuneiform-numeric-sign-nigidaesh-before::before{ content:var(--cuneiform-numeric-sign-nigidaesh)}
+.cuneiform-numeric-sign-nigidaesh-after::after{content:var(--cuneiform-numeric-sign-nigidaesh)}
+.cuneiform-numeric-sign-nigidaesh-both::after, .cuneiform-numeric-sign-nigidaesh-both::before {content:var(--cuneiform-numeric-sign-nigidaesh)}
+.cuneiform-numeric-sign-nigidaesh-list { list-style: var(--cuneiform-numeric-sign-nigidaesh)}
+
+
+
+.cuneiform-numeric-sign-nigidamin::before, .cuneiform-numeric-sign-nigidamin-before::before{ content:var(--cuneiform-numeric-sign-nigidamin)}
+.cuneiform-numeric-sign-nigidamin-after::after{content:var(--cuneiform-numeric-sign-nigidamin)}
+.cuneiform-numeric-sign-nigidamin-both::after, .cuneiform-numeric-sign-nigidamin-both::before {content:var(--cuneiform-numeric-sign-nigidamin)}
+.cuneiform-numeric-sign-nigidamin-list { list-style: var(--cuneiform-numeric-sign-nigidamin)}
+
+
+
+.cuneiform-numeric-sign-nine-ash::before, .cuneiform-numeric-sign-nine-ash-before::before{ content:var(--cuneiform-numeric-sign-nine-ash)}
+.cuneiform-numeric-sign-nine-ash-after::after{content:var(--cuneiform-numeric-sign-nine-ash)}
+.cuneiform-numeric-sign-nine-ash-both::after, .cuneiform-numeric-sign-nine-ash-both::before {content:var(--cuneiform-numeric-sign-nine-ash)}
+.cuneiform-numeric-sign-nine-ash-list { list-style: var(--cuneiform-numeric-sign-nine-ash)}
+
+
+
+.cuneiform-numeric-sign-nine-dish::before, .cuneiform-numeric-sign-nine-dish-before::before{ content:var(--cuneiform-numeric-sign-nine-dish)}
+.cuneiform-numeric-sign-nine-dish-after::after{content:var(--cuneiform-numeric-sign-nine-dish)}
+.cuneiform-numeric-sign-nine-dish-both::after, .cuneiform-numeric-sign-nine-dish-both::before {content:var(--cuneiform-numeric-sign-nine-dish)}
+.cuneiform-numeric-sign-nine-dish-list { list-style: var(--cuneiform-numeric-sign-nine-dish)}
+
+
+
+.cuneiform-numeric-sign-nine-gesh2::before, .cuneiform-numeric-sign-nine-gesh2-before::before{ content:var(--cuneiform-numeric-sign-nine-gesh2)}
+.cuneiform-numeric-sign-nine-gesh2-after::after{content:var(--cuneiform-numeric-sign-nine-gesh2)}
+.cuneiform-numeric-sign-nine-gesh2-both::after, .cuneiform-numeric-sign-nine-gesh2-both::before {content:var(--cuneiform-numeric-sign-nine-gesh2)}
+.cuneiform-numeric-sign-nine-gesh2-list { list-style: var(--cuneiform-numeric-sign-nine-gesh2)}
+
+
+
+.cuneiform-numeric-sign-nine-shar2::before, .cuneiform-numeric-sign-nine-shar2-before::before{ content:var(--cuneiform-numeric-sign-nine-shar2)}
+.cuneiform-numeric-sign-nine-shar2-after::after{content:var(--cuneiform-numeric-sign-nine-shar2)}
+.cuneiform-numeric-sign-nine-shar2-both::after, .cuneiform-numeric-sign-nine-shar2-both::before {content:var(--cuneiform-numeric-sign-nine-shar2)}
+.cuneiform-numeric-sign-nine-shar2-list { list-style: var(--cuneiform-numeric-sign-nine-shar2)}
+
+
+
+.cuneiform-numeric-sign-nine-u::before, .cuneiform-numeric-sign-nine-u-before::before{ content:var(--cuneiform-numeric-sign-nine-u)}
+.cuneiform-numeric-sign-nine-u-after::after{content:var(--cuneiform-numeric-sign-nine-u)}
+.cuneiform-numeric-sign-nine-u-both::after, .cuneiform-numeric-sign-nine-u-both::before {content:var(--cuneiform-numeric-sign-nine-u)}
+.cuneiform-numeric-sign-nine-u-list { list-style: var(--cuneiform-numeric-sign-nine-u)}
+
+
+
+.cuneiform-numeric-sign-nine-u-variant-form::before, .cuneiform-numeric-sign-nine-u-variant-form-before::before{ content:var(--cuneiform-numeric-sign-nine-u-variant-form)}
+.cuneiform-numeric-sign-nine-u-variant-form-after::after{content:var(--cuneiform-numeric-sign-nine-u-variant-form)}
+.cuneiform-numeric-sign-nine-u-variant-form-both::after, .cuneiform-numeric-sign-nine-u-variant-form-both::before {content:var(--cuneiform-numeric-sign-nine-u-variant-form)}
+.cuneiform-numeric-sign-nine-u-variant-form-list { list-style: var(--cuneiform-numeric-sign-nine-u-variant-form)}
+
+
+
+.cuneiform-numeric-sign-nine-variant-form-ilimmu::before, .cuneiform-numeric-sign-nine-variant-form-ilimmu-before::before{ content:var(--cuneiform-numeric-sign-nine-variant-form-ilimmu)}
+.cuneiform-numeric-sign-nine-variant-form-ilimmu-after::after{content:var(--cuneiform-numeric-sign-nine-variant-form-ilimmu)}
+.cuneiform-numeric-sign-nine-variant-form-ilimmu-both::after, .cuneiform-numeric-sign-nine-variant-form-ilimmu-both::before {content:var(--cuneiform-numeric-sign-nine-variant-form-ilimmu)}
+.cuneiform-numeric-sign-nine-variant-form-ilimmu-list { list-style: var(--cuneiform-numeric-sign-nine-variant-form-ilimmu)}
+
+
+
+.cuneiform-numeric-sign-nine-variant-form-ilimmu-a::before, .cuneiform-numeric-sign-nine-variant-form-ilimmu-a-before::before{ content:var(--cuneiform-numeric-sign-nine-variant-form-ilimmu-a)}
+.cuneiform-numeric-sign-nine-variant-form-ilimmu-a-after::after{content:var(--cuneiform-numeric-sign-nine-variant-form-ilimmu-a)}
+.cuneiform-numeric-sign-nine-variant-form-ilimmu-a-both::after, .cuneiform-numeric-sign-nine-variant-form-ilimmu-a-both::before {content:var(--cuneiform-numeric-sign-nine-variant-form-ilimmu-a)}
+.cuneiform-numeric-sign-nine-variant-form-ilimmu-a-list { list-style: var(--cuneiform-numeric-sign-nine-variant-form-ilimmu-a)}
+
+
+
+.cuneiform-numeric-sign-nine-variant-form-ilimmu3::before, .cuneiform-numeric-sign-nine-variant-form-ilimmu3-before::before{ content:var(--cuneiform-numeric-sign-nine-variant-form-ilimmu3)}
+.cuneiform-numeric-sign-nine-variant-form-ilimmu3-after::after{content:var(--cuneiform-numeric-sign-nine-variant-form-ilimmu3)}
+.cuneiform-numeric-sign-nine-variant-form-ilimmu3-both::after, .cuneiform-numeric-sign-nine-variant-form-ilimmu3-both::before {content:var(--cuneiform-numeric-sign-nine-variant-form-ilimmu3)}
+.cuneiform-numeric-sign-nine-variant-form-ilimmu3-list { list-style: var(--cuneiform-numeric-sign-nine-variant-form-ilimmu3)}
+
+
+
+.cuneiform-numeric-sign-nine-variant-form-ilimmu4::before, .cuneiform-numeric-sign-nine-variant-form-ilimmu4-before::before{ content:var(--cuneiform-numeric-sign-nine-variant-form-ilimmu4)}
+.cuneiform-numeric-sign-nine-variant-form-ilimmu4-after::after{content:var(--cuneiform-numeric-sign-nine-variant-form-ilimmu4)}
+.cuneiform-numeric-sign-nine-variant-form-ilimmu4-both::after, .cuneiform-numeric-sign-nine-variant-form-ilimmu4-both::before {content:var(--cuneiform-numeric-sign-nine-variant-form-ilimmu4)}
+.cuneiform-numeric-sign-nine-variant-form-ilimmu4-list { list-style: var(--cuneiform-numeric-sign-nine-variant-form-ilimmu4)}
+
+
+
+.cuneiform-numeric-sign-old-assyrian-one-quarter::before, .cuneiform-numeric-sign-old-assyrian-one-quarter-before::before{ content:var(--cuneiform-numeric-sign-old-assyrian-one-quarter)}
+.cuneiform-numeric-sign-old-assyrian-one-quarter-after::after{content:var(--cuneiform-numeric-sign-old-assyrian-one-quarter)}
+.cuneiform-numeric-sign-old-assyrian-one-quarter-both::after, .cuneiform-numeric-sign-old-assyrian-one-quarter-both::before {content:var(--cuneiform-numeric-sign-old-assyrian-one-quarter)}
+.cuneiform-numeric-sign-old-assyrian-one-quarter-list { list-style: var(--cuneiform-numeric-sign-old-assyrian-one-quarter)}
+
+
+
+.cuneiform-numeric-sign-old-assyrian-one-sixth::before, .cuneiform-numeric-sign-old-assyrian-one-sixth-before::before{ content:var(--cuneiform-numeric-sign-old-assyrian-one-sixth)}
+.cuneiform-numeric-sign-old-assyrian-one-sixth-after::after{content:var(--cuneiform-numeric-sign-old-assyrian-one-sixth)}
+.cuneiform-numeric-sign-old-assyrian-one-sixth-both::after, .cuneiform-numeric-sign-old-assyrian-one-sixth-both::before {content:var(--cuneiform-numeric-sign-old-assyrian-one-sixth)}
+.cuneiform-numeric-sign-old-assyrian-one-sixth-list { list-style: var(--cuneiform-numeric-sign-old-assyrian-one-sixth)}
+
+
+
+.cuneiform-numeric-sign-one-ban2::before, .cuneiform-numeric-sign-one-ban2-before::before{ content:var(--cuneiform-numeric-sign-one-ban2)}
+.cuneiform-numeric-sign-one-ban2-after::after{content:var(--cuneiform-numeric-sign-one-ban2)}
+.cuneiform-numeric-sign-one-ban2-both::after, .cuneiform-numeric-sign-one-ban2-both::before {content:var(--cuneiform-numeric-sign-one-ban2)}
+.cuneiform-numeric-sign-one-ban2-list { list-style: var(--cuneiform-numeric-sign-one-ban2)}
+
+
+
+.cuneiform-numeric-sign-one-buru::before, .cuneiform-numeric-sign-one-buru-before::before{ content:var(--cuneiform-numeric-sign-one-buru)}
+.cuneiform-numeric-sign-one-buru-after::after{content:var(--cuneiform-numeric-sign-one-buru)}
+.cuneiform-numeric-sign-one-buru-both::after, .cuneiform-numeric-sign-one-buru-both::before {content:var(--cuneiform-numeric-sign-one-buru)}
+.cuneiform-numeric-sign-one-buru-list { list-style: var(--cuneiform-numeric-sign-one-buru)}
+
+
+
+.cuneiform-numeric-sign-one-eighth-ash::before, .cuneiform-numeric-sign-one-eighth-ash-before::before{ content:var(--cuneiform-numeric-sign-one-eighth-ash)}
+.cuneiform-numeric-sign-one-eighth-ash-after::after{content:var(--cuneiform-numeric-sign-one-eighth-ash)}
+.cuneiform-numeric-sign-one-eighth-ash-both::after, .cuneiform-numeric-sign-one-eighth-ash-both::before {content:var(--cuneiform-numeric-sign-one-eighth-ash)}
+.cuneiform-numeric-sign-one-eighth-ash-list { list-style: var(--cuneiform-numeric-sign-one-eighth-ash)}
+
+
+
+.cuneiform-numeric-sign-one-eshe3::before, .cuneiform-numeric-sign-one-eshe3-before::before{ content:var(--cuneiform-numeric-sign-one-eshe3)}
+.cuneiform-numeric-sign-one-eshe3-after::after{content:var(--cuneiform-numeric-sign-one-eshe3)}
+.cuneiform-numeric-sign-one-eshe3-both::after, .cuneiform-numeric-sign-one-eshe3-both::before {content:var(--cuneiform-numeric-sign-one-eshe3)}
+.cuneiform-numeric-sign-one-eshe3-list { list-style: var(--cuneiform-numeric-sign-one-eshe3)}
+
+
+
+.cuneiform-numeric-sign-one-gesh2::before, .cuneiform-numeric-sign-one-gesh2-before::before{ content:var(--cuneiform-numeric-sign-one-gesh2)}
+.cuneiform-numeric-sign-one-gesh2-after::after{content:var(--cuneiform-numeric-sign-one-gesh2)}
+.cuneiform-numeric-sign-one-gesh2-both::after, .cuneiform-numeric-sign-one-gesh2-both::before {content:var(--cuneiform-numeric-sign-one-gesh2)}
+.cuneiform-numeric-sign-one-gesh2-list { list-style: var(--cuneiform-numeric-sign-one-gesh2)}
+
+
+
+.cuneiform-numeric-sign-one-geshu::before, .cuneiform-numeric-sign-one-geshu-before::before{ content:var(--cuneiform-numeric-sign-one-geshu)}
+.cuneiform-numeric-sign-one-geshu-after::after{content:var(--cuneiform-numeric-sign-one-geshu)}
+.cuneiform-numeric-sign-one-geshu-both::after, .cuneiform-numeric-sign-one-geshu-both::before {content:var(--cuneiform-numeric-sign-one-geshu)}
+.cuneiform-numeric-sign-one-geshu-list { list-style: var(--cuneiform-numeric-sign-one-geshu)}
+
+
+
+.cuneiform-numeric-sign-one-half-gur::before, .cuneiform-numeric-sign-one-half-gur-before::before{ content:var(--cuneiform-numeric-sign-one-half-gur)}
+.cuneiform-numeric-sign-one-half-gur-after::after{content:var(--cuneiform-numeric-sign-one-half-gur)}
+.cuneiform-numeric-sign-one-half-gur-both::after, .cuneiform-numeric-sign-one-half-gur-both::before {content:var(--cuneiform-numeric-sign-one-half-gur)}
+.cuneiform-numeric-sign-one-half-gur-list { list-style: var(--cuneiform-numeric-sign-one-half-gur)}
+
+
+
+.cuneiform-numeric-sign-one-quarter-ash::before, .cuneiform-numeric-sign-one-quarter-ash-before::before{ content:var(--cuneiform-numeric-sign-one-quarter-ash)}
+.cuneiform-numeric-sign-one-quarter-ash-after::after{content:var(--cuneiform-numeric-sign-one-quarter-ash)}
+.cuneiform-numeric-sign-one-quarter-ash-both::after, .cuneiform-numeric-sign-one-quarter-ash-both::before {content:var(--cuneiform-numeric-sign-one-quarter-ash)}
+.cuneiform-numeric-sign-one-quarter-ash-list { list-style: var(--cuneiform-numeric-sign-one-quarter-ash)}
+
+
+
+.cuneiform-numeric-sign-one-quarter-gur::before, .cuneiform-numeric-sign-one-quarter-gur-before::before{ content:var(--cuneiform-numeric-sign-one-quarter-gur)}
+.cuneiform-numeric-sign-one-quarter-gur-after::after{content:var(--cuneiform-numeric-sign-one-quarter-gur)}
+.cuneiform-numeric-sign-one-quarter-gur-both::after, .cuneiform-numeric-sign-one-quarter-gur-both::before {content:var(--cuneiform-numeric-sign-one-quarter-gur)}
+.cuneiform-numeric-sign-one-quarter-gur-list { list-style: var(--cuneiform-numeric-sign-one-quarter-gur)}
+
+
+
+.cuneiform-numeric-sign-one-sharu::before, .cuneiform-numeric-sign-one-sharu-before::before{ content:var(--cuneiform-numeric-sign-one-sharu)}
+.cuneiform-numeric-sign-one-sharu-after::after{content:var(--cuneiform-numeric-sign-one-sharu)}
+.cuneiform-numeric-sign-one-sharu-both::after, .cuneiform-numeric-sign-one-sharu-both::before {content:var(--cuneiform-numeric-sign-one-sharu)}
+.cuneiform-numeric-sign-one-sharu-list { list-style: var(--cuneiform-numeric-sign-one-sharu)}
+
+
+
+.cuneiform-numeric-sign-one-third-dish::before, .cuneiform-numeric-sign-one-third-dish-before::before{ content:var(--cuneiform-numeric-sign-one-third-dish)}
+.cuneiform-numeric-sign-one-third-dish-after::after{content:var(--cuneiform-numeric-sign-one-third-dish)}
+.cuneiform-numeric-sign-one-third-dish-both::after, .cuneiform-numeric-sign-one-third-dish-both::before {content:var(--cuneiform-numeric-sign-one-third-dish)}
+.cuneiform-numeric-sign-one-third-dish-list { list-style: var(--cuneiform-numeric-sign-one-third-dish)}
+
+
+
+.cuneiform-numeric-sign-one-third-variant-form-a::before, .cuneiform-numeric-sign-one-third-variant-form-a-before::before{ content:var(--cuneiform-numeric-sign-one-third-variant-form-a)}
+.cuneiform-numeric-sign-one-third-variant-form-a-after::after{content:var(--cuneiform-numeric-sign-one-third-variant-form-a)}
+.cuneiform-numeric-sign-one-third-variant-form-a-both::after, .cuneiform-numeric-sign-one-third-variant-form-a-both::before {content:var(--cuneiform-numeric-sign-one-third-variant-form-a)}
+.cuneiform-numeric-sign-one-third-variant-form-a-list { list-style: var(--cuneiform-numeric-sign-one-third-variant-form-a)}
+
+
+
+.cuneiform-numeric-sign-seven-ash::before, .cuneiform-numeric-sign-seven-ash-before::before{ content:var(--cuneiform-numeric-sign-seven-ash)}
+.cuneiform-numeric-sign-seven-ash-after::after{content:var(--cuneiform-numeric-sign-seven-ash)}
+.cuneiform-numeric-sign-seven-ash-both::after, .cuneiform-numeric-sign-seven-ash-both::before {content:var(--cuneiform-numeric-sign-seven-ash)}
+.cuneiform-numeric-sign-seven-ash-list { list-style: var(--cuneiform-numeric-sign-seven-ash)}
+
+
+
+.cuneiform-numeric-sign-seven-dish::before, .cuneiform-numeric-sign-seven-dish-before::before{ content:var(--cuneiform-numeric-sign-seven-dish)}
+.cuneiform-numeric-sign-seven-dish-after::after{content:var(--cuneiform-numeric-sign-seven-dish)}
+.cuneiform-numeric-sign-seven-dish-both::after, .cuneiform-numeric-sign-seven-dish-both::before {content:var(--cuneiform-numeric-sign-seven-dish)}
+.cuneiform-numeric-sign-seven-dish-list { list-style: var(--cuneiform-numeric-sign-seven-dish)}
+
+
+
+.cuneiform-numeric-sign-seven-gesh2::before, .cuneiform-numeric-sign-seven-gesh2-before::before{ content:var(--cuneiform-numeric-sign-seven-gesh2)}
+.cuneiform-numeric-sign-seven-gesh2-after::after{content:var(--cuneiform-numeric-sign-seven-gesh2)}
+.cuneiform-numeric-sign-seven-gesh2-both::after, .cuneiform-numeric-sign-seven-gesh2-both::before {content:var(--cuneiform-numeric-sign-seven-gesh2)}
+.cuneiform-numeric-sign-seven-gesh2-list { list-style: var(--cuneiform-numeric-sign-seven-gesh2)}
+
+
+
+.cuneiform-numeric-sign-seven-shar2::before, .cuneiform-numeric-sign-seven-shar2-before::before{ content:var(--cuneiform-numeric-sign-seven-shar2)}
+.cuneiform-numeric-sign-seven-shar2-after::after{content:var(--cuneiform-numeric-sign-seven-shar2)}
+.cuneiform-numeric-sign-seven-shar2-both::after, .cuneiform-numeric-sign-seven-shar2-both::before {content:var(--cuneiform-numeric-sign-seven-shar2)}
+.cuneiform-numeric-sign-seven-shar2-list { list-style: var(--cuneiform-numeric-sign-seven-shar2)}
+
+
+
+.cuneiform-numeric-sign-seven-u::before, .cuneiform-numeric-sign-seven-u-before::before{ content:var(--cuneiform-numeric-sign-seven-u)}
+.cuneiform-numeric-sign-seven-u-after::after{content:var(--cuneiform-numeric-sign-seven-u)}
+.cuneiform-numeric-sign-seven-u-both::after, .cuneiform-numeric-sign-seven-u-both::before {content:var(--cuneiform-numeric-sign-seven-u)}
+.cuneiform-numeric-sign-seven-u-list { list-style: var(--cuneiform-numeric-sign-seven-u)}
+
+
+
+.cuneiform-numeric-sign-seven-u-variant-form::before, .cuneiform-numeric-sign-seven-u-variant-form-before::before{ content:var(--cuneiform-numeric-sign-seven-u-variant-form)}
+.cuneiform-numeric-sign-seven-u-variant-form-after::after{content:var(--cuneiform-numeric-sign-seven-u-variant-form)}
+.cuneiform-numeric-sign-seven-u-variant-form-both::after, .cuneiform-numeric-sign-seven-u-variant-form-both::before {content:var(--cuneiform-numeric-sign-seven-u-variant-form)}
+.cuneiform-numeric-sign-seven-u-variant-form-list { list-style: var(--cuneiform-numeric-sign-seven-u-variant-form)}
+
+
+
+.cuneiform-numeric-sign-seven-variant-form-imin-a::before, .cuneiform-numeric-sign-seven-variant-form-imin-a-before::before{ content:var(--cuneiform-numeric-sign-seven-variant-form-imin-a)}
+.cuneiform-numeric-sign-seven-variant-form-imin-a-after::after{content:var(--cuneiform-numeric-sign-seven-variant-form-imin-a)}
+.cuneiform-numeric-sign-seven-variant-form-imin-a-both::after, .cuneiform-numeric-sign-seven-variant-form-imin-a-both::before {content:var(--cuneiform-numeric-sign-seven-variant-form-imin-a)}
+.cuneiform-numeric-sign-seven-variant-form-imin-a-list { list-style: var(--cuneiform-numeric-sign-seven-variant-form-imin-a)}
+
+
+
+.cuneiform-numeric-sign-seven-variant-form-imin-b::before, .cuneiform-numeric-sign-seven-variant-form-imin-b-before::before{ content:var(--cuneiform-numeric-sign-seven-variant-form-imin-b)}
+.cuneiform-numeric-sign-seven-variant-form-imin-b-after::after{content:var(--cuneiform-numeric-sign-seven-variant-form-imin-b)}
+.cuneiform-numeric-sign-seven-variant-form-imin-b-both::after, .cuneiform-numeric-sign-seven-variant-form-imin-b-both::before {content:var(--cuneiform-numeric-sign-seven-variant-form-imin-b)}
+.cuneiform-numeric-sign-seven-variant-form-imin-b-list { list-style: var(--cuneiform-numeric-sign-seven-variant-form-imin-b)}
+
+
+
+.cuneiform-numeric-sign-seven-variant-form-imin3::before, .cuneiform-numeric-sign-seven-variant-form-imin3-before::before{ content:var(--cuneiform-numeric-sign-seven-variant-form-imin3)}
+.cuneiform-numeric-sign-seven-variant-form-imin3-after::after{content:var(--cuneiform-numeric-sign-seven-variant-form-imin3)}
+.cuneiform-numeric-sign-seven-variant-form-imin3-both::after, .cuneiform-numeric-sign-seven-variant-form-imin3-both::before {content:var(--cuneiform-numeric-sign-seven-variant-form-imin3)}
+.cuneiform-numeric-sign-seven-variant-form-imin3-list { list-style: var(--cuneiform-numeric-sign-seven-variant-form-imin3)}
+
+
+
+.cuneiform-numeric-sign-shar2-times-gal-plus-dish::before, .cuneiform-numeric-sign-shar2-times-gal-plus-dish-before::before{ content:var(--cuneiform-numeric-sign-shar2-times-gal-plus-dish)}
+.cuneiform-numeric-sign-shar2-times-gal-plus-dish-after::after{content:var(--cuneiform-numeric-sign-shar2-times-gal-plus-dish)}
+.cuneiform-numeric-sign-shar2-times-gal-plus-dish-both::after, .cuneiform-numeric-sign-shar2-times-gal-plus-dish-both::before {content:var(--cuneiform-numeric-sign-shar2-times-gal-plus-dish)}
+.cuneiform-numeric-sign-shar2-times-gal-plus-dish-list { list-style: var(--cuneiform-numeric-sign-shar2-times-gal-plus-dish)}
+
+
+
+.cuneiform-numeric-sign-shar2-times-gal-plus-min::before, .cuneiform-numeric-sign-shar2-times-gal-plus-min-before::before{ content:var(--cuneiform-numeric-sign-shar2-times-gal-plus-min)}
+.cuneiform-numeric-sign-shar2-times-gal-plus-min-after::after{content:var(--cuneiform-numeric-sign-shar2-times-gal-plus-min)}
+.cuneiform-numeric-sign-shar2-times-gal-plus-min-both::after, .cuneiform-numeric-sign-shar2-times-gal-plus-min-both::before {content:var(--cuneiform-numeric-sign-shar2-times-gal-plus-min)}
+.cuneiform-numeric-sign-shar2-times-gal-plus-min-list { list-style: var(--cuneiform-numeric-sign-shar2-times-gal-plus-min)}
+
+
+
+.cuneiform-numeric-sign-six-ash::before, .cuneiform-numeric-sign-six-ash-before::before{ content:var(--cuneiform-numeric-sign-six-ash)}
+.cuneiform-numeric-sign-six-ash-after::after{content:var(--cuneiform-numeric-sign-six-ash)}
+.cuneiform-numeric-sign-six-ash-both::after, .cuneiform-numeric-sign-six-ash-both::before {content:var(--cuneiform-numeric-sign-six-ash)}
+.cuneiform-numeric-sign-six-ash-list { list-style: var(--cuneiform-numeric-sign-six-ash)}
+
+
+
+.cuneiform-numeric-sign-six-ash-tenu::before, .cuneiform-numeric-sign-six-ash-tenu-before::before{ content:var(--cuneiform-numeric-sign-six-ash-tenu)}
+.cuneiform-numeric-sign-six-ash-tenu-after::after{content:var(--cuneiform-numeric-sign-six-ash-tenu)}
+.cuneiform-numeric-sign-six-ash-tenu-both::after, .cuneiform-numeric-sign-six-ash-tenu-both::before {content:var(--cuneiform-numeric-sign-six-ash-tenu)}
+.cuneiform-numeric-sign-six-ash-tenu-list { list-style: var(--cuneiform-numeric-sign-six-ash-tenu)}
+
+
+
+.cuneiform-numeric-sign-six-dish::before, .cuneiform-numeric-sign-six-dish-before::before{ content:var(--cuneiform-numeric-sign-six-dish)}
+.cuneiform-numeric-sign-six-dish-after::after{content:var(--cuneiform-numeric-sign-six-dish)}
+.cuneiform-numeric-sign-six-dish-both::after, .cuneiform-numeric-sign-six-dish-both::before {content:var(--cuneiform-numeric-sign-six-dish)}
+.cuneiform-numeric-sign-six-dish-list { list-style: var(--cuneiform-numeric-sign-six-dish)}
+
+
+
+.cuneiform-numeric-sign-six-gesh2::before, .cuneiform-numeric-sign-six-gesh2-before::before{ content:var(--cuneiform-numeric-sign-six-gesh2)}
+.cuneiform-numeric-sign-six-gesh2-after::after{content:var(--cuneiform-numeric-sign-six-gesh2)}
+.cuneiform-numeric-sign-six-gesh2-both::after, .cuneiform-numeric-sign-six-gesh2-both::before {content:var(--cuneiform-numeric-sign-six-gesh2)}
+.cuneiform-numeric-sign-six-gesh2-list { list-style: var(--cuneiform-numeric-sign-six-gesh2)}
+
+
+
+.cuneiform-numeric-sign-six-shar2::before, .cuneiform-numeric-sign-six-shar2-before::before{ content:var(--cuneiform-numeric-sign-six-shar2)}
+.cuneiform-numeric-sign-six-shar2-after::after{content:var(--cuneiform-numeric-sign-six-shar2)}
+.cuneiform-numeric-sign-six-shar2-both::after, .cuneiform-numeric-sign-six-shar2-both::before {content:var(--cuneiform-numeric-sign-six-shar2)}
+.cuneiform-numeric-sign-six-shar2-list { list-style: var(--cuneiform-numeric-sign-six-shar2)}
+
+
+
+.cuneiform-numeric-sign-six-u::before, .cuneiform-numeric-sign-six-u-before::before{ content:var(--cuneiform-numeric-sign-six-u)}
+.cuneiform-numeric-sign-six-u-after::after{content:var(--cuneiform-numeric-sign-six-u)}
+.cuneiform-numeric-sign-six-u-both::after, .cuneiform-numeric-sign-six-u-both::before {content:var(--cuneiform-numeric-sign-six-u)}
+.cuneiform-numeric-sign-six-u-list { list-style: var(--cuneiform-numeric-sign-six-u)}
+
+
+
+.cuneiform-numeric-sign-six-u-variant-form::before, .cuneiform-numeric-sign-six-u-variant-form-before::before{ content:var(--cuneiform-numeric-sign-six-u-variant-form)}
+.cuneiform-numeric-sign-six-u-variant-form-after::after{content:var(--cuneiform-numeric-sign-six-u-variant-form)}
+.cuneiform-numeric-sign-six-u-variant-form-both::after, .cuneiform-numeric-sign-six-u-variant-form-both::before {content:var(--cuneiform-numeric-sign-six-u-variant-form)}
+.cuneiform-numeric-sign-six-u-variant-form-list { list-style: var(--cuneiform-numeric-sign-six-u-variant-form)}
+
+
+
+.cuneiform-numeric-sign-six-variant-form-ash9::before, .cuneiform-numeric-sign-six-variant-form-ash9-before::before{ content:var(--cuneiform-numeric-sign-six-variant-form-ash9)}
+.cuneiform-numeric-sign-six-variant-form-ash9-after::after{content:var(--cuneiform-numeric-sign-six-variant-form-ash9)}
+.cuneiform-numeric-sign-six-variant-form-ash9-both::after, .cuneiform-numeric-sign-six-variant-form-ash9-both::before {content:var(--cuneiform-numeric-sign-six-variant-form-ash9)}
+.cuneiform-numeric-sign-six-variant-form-ash9-list { list-style: var(--cuneiform-numeric-sign-six-variant-form-ash9)}
+
+
+
+.cuneiform-numeric-sign-three-ash::before, .cuneiform-numeric-sign-three-ash-before::before{ content:var(--cuneiform-numeric-sign-three-ash)}
+.cuneiform-numeric-sign-three-ash-after::after{content:var(--cuneiform-numeric-sign-three-ash)}
+.cuneiform-numeric-sign-three-ash-both::after, .cuneiform-numeric-sign-three-ash-both::before {content:var(--cuneiform-numeric-sign-three-ash)}
+.cuneiform-numeric-sign-three-ash-list { list-style: var(--cuneiform-numeric-sign-three-ash)}
+
+
+
+.cuneiform-numeric-sign-three-ash-tenu::before, .cuneiform-numeric-sign-three-ash-tenu-before::before{ content:var(--cuneiform-numeric-sign-three-ash-tenu)}
+.cuneiform-numeric-sign-three-ash-tenu-after::after{content:var(--cuneiform-numeric-sign-three-ash-tenu)}
+.cuneiform-numeric-sign-three-ash-tenu-both::after, .cuneiform-numeric-sign-three-ash-tenu-both::before {content:var(--cuneiform-numeric-sign-three-ash-tenu)}
+.cuneiform-numeric-sign-three-ash-tenu-list { list-style: var(--cuneiform-numeric-sign-three-ash-tenu)}
+
+
+
+.cuneiform-numeric-sign-three-ban2::before, .cuneiform-numeric-sign-three-ban2-before::before{ content:var(--cuneiform-numeric-sign-three-ban2)}
+.cuneiform-numeric-sign-three-ban2-after::after{content:var(--cuneiform-numeric-sign-three-ban2)}
+.cuneiform-numeric-sign-three-ban2-both::after, .cuneiform-numeric-sign-three-ban2-both::before {content:var(--cuneiform-numeric-sign-three-ban2)}
+.cuneiform-numeric-sign-three-ban2-list { list-style: var(--cuneiform-numeric-sign-three-ban2)}
+
+
+
+.cuneiform-numeric-sign-three-buru::before, .cuneiform-numeric-sign-three-buru-before::before{ content:var(--cuneiform-numeric-sign-three-buru)}
+.cuneiform-numeric-sign-three-buru-after::after{content:var(--cuneiform-numeric-sign-three-buru)}
+.cuneiform-numeric-sign-three-buru-both::after, .cuneiform-numeric-sign-three-buru-both::before {content:var(--cuneiform-numeric-sign-three-buru)}
+.cuneiform-numeric-sign-three-buru-list { list-style: var(--cuneiform-numeric-sign-three-buru)}
+
+
+
+.cuneiform-numeric-sign-three-buru-variant-form::before, .cuneiform-numeric-sign-three-buru-variant-form-before::before{ content:var(--cuneiform-numeric-sign-three-buru-variant-form)}
+.cuneiform-numeric-sign-three-buru-variant-form-after::after{content:var(--cuneiform-numeric-sign-three-buru-variant-form)}
+.cuneiform-numeric-sign-three-buru-variant-form-both::after, .cuneiform-numeric-sign-three-buru-variant-form-both::before {content:var(--cuneiform-numeric-sign-three-buru-variant-form)}
+.cuneiform-numeric-sign-three-buru-variant-form-list { list-style: var(--cuneiform-numeric-sign-three-buru-variant-form)}
+
+
+
+.cuneiform-numeric-sign-three-dish::before, .cuneiform-numeric-sign-three-dish-before::before{ content:var(--cuneiform-numeric-sign-three-dish)}
+.cuneiform-numeric-sign-three-dish-after::after{content:var(--cuneiform-numeric-sign-three-dish)}
+.cuneiform-numeric-sign-three-dish-both::after, .cuneiform-numeric-sign-three-dish-both::before {content:var(--cuneiform-numeric-sign-three-dish)}
+.cuneiform-numeric-sign-three-dish-list { list-style: var(--cuneiform-numeric-sign-three-dish)}
+
+
+
+.cuneiform-numeric-sign-three-gesh2::before, .cuneiform-numeric-sign-three-gesh2-before::before{ content:var(--cuneiform-numeric-sign-three-gesh2)}
+.cuneiform-numeric-sign-three-gesh2-after::after{content:var(--cuneiform-numeric-sign-three-gesh2)}
+.cuneiform-numeric-sign-three-gesh2-both::after, .cuneiform-numeric-sign-three-gesh2-both::before {content:var(--cuneiform-numeric-sign-three-gesh2)}
+.cuneiform-numeric-sign-three-gesh2-list { list-style: var(--cuneiform-numeric-sign-three-gesh2)}
+
+
+
+.cuneiform-numeric-sign-three-geshu::before, .cuneiform-numeric-sign-three-geshu-before::before{ content:var(--cuneiform-numeric-sign-three-geshu)}
+.cuneiform-numeric-sign-three-geshu-after::after{content:var(--cuneiform-numeric-sign-three-geshu)}
+.cuneiform-numeric-sign-three-geshu-both::after, .cuneiform-numeric-sign-three-geshu-both::before {content:var(--cuneiform-numeric-sign-three-geshu)}
+.cuneiform-numeric-sign-three-geshu-list { list-style: var(--cuneiform-numeric-sign-three-geshu)}
+
+
+
+.cuneiform-numeric-sign-three-shar2::before, .cuneiform-numeric-sign-three-shar2-before::before{ content:var(--cuneiform-numeric-sign-three-shar2)}
+.cuneiform-numeric-sign-three-shar2-after::after{content:var(--cuneiform-numeric-sign-three-shar2)}
+.cuneiform-numeric-sign-three-shar2-both::after, .cuneiform-numeric-sign-three-shar2-both::before {content:var(--cuneiform-numeric-sign-three-shar2)}
+.cuneiform-numeric-sign-three-shar2-list { list-style: var(--cuneiform-numeric-sign-three-shar2)}
+
+
+
+.cuneiform-numeric-sign-three-shar2-variant-form::before, .cuneiform-numeric-sign-three-shar2-variant-form-before::before{ content:var(--cuneiform-numeric-sign-three-shar2-variant-form)}
+.cuneiform-numeric-sign-three-shar2-variant-form-after::after{content:var(--cuneiform-numeric-sign-three-shar2-variant-form)}
+.cuneiform-numeric-sign-three-shar2-variant-form-both::after, .cuneiform-numeric-sign-three-shar2-variant-form-both::before {content:var(--cuneiform-numeric-sign-three-shar2-variant-form)}
+.cuneiform-numeric-sign-three-shar2-variant-form-list { list-style: var(--cuneiform-numeric-sign-three-shar2-variant-form)}
+
+
+
+.cuneiform-numeric-sign-three-sharu::before, .cuneiform-numeric-sign-three-sharu-before::before{ content:var(--cuneiform-numeric-sign-three-sharu)}
+.cuneiform-numeric-sign-three-sharu-after::after{content:var(--cuneiform-numeric-sign-three-sharu)}
+.cuneiform-numeric-sign-three-sharu-both::after, .cuneiform-numeric-sign-three-sharu-both::before {content:var(--cuneiform-numeric-sign-three-sharu)}
+.cuneiform-numeric-sign-three-sharu-list { list-style: var(--cuneiform-numeric-sign-three-sharu)}
+
+
+
+.cuneiform-numeric-sign-three-sharu-variant-form::before, .cuneiform-numeric-sign-three-sharu-variant-form-before::before{ content:var(--cuneiform-numeric-sign-three-sharu-variant-form)}
+.cuneiform-numeric-sign-three-sharu-variant-form-after::after{content:var(--cuneiform-numeric-sign-three-sharu-variant-form)}
+.cuneiform-numeric-sign-three-sharu-variant-form-both::after, .cuneiform-numeric-sign-three-sharu-variant-form-both::before {content:var(--cuneiform-numeric-sign-three-sharu-variant-form)}
+.cuneiform-numeric-sign-three-sharu-variant-form-list { list-style: var(--cuneiform-numeric-sign-three-sharu-variant-form)}
+
+
+
+.cuneiform-numeric-sign-three-variant-form-esh16::before, .cuneiform-numeric-sign-three-variant-form-esh16-before::before{ content:var(--cuneiform-numeric-sign-three-variant-form-esh16)}
+.cuneiform-numeric-sign-three-variant-form-esh16-after::after{content:var(--cuneiform-numeric-sign-three-variant-form-esh16)}
+.cuneiform-numeric-sign-three-variant-form-esh16-both::after, .cuneiform-numeric-sign-three-variant-form-esh16-both::before {content:var(--cuneiform-numeric-sign-three-variant-form-esh16)}
+.cuneiform-numeric-sign-three-variant-form-esh16-list { list-style: var(--cuneiform-numeric-sign-three-variant-form-esh16)}
+
+
+
+.cuneiform-numeric-sign-three-variant-form-esh21::before, .cuneiform-numeric-sign-three-variant-form-esh21-before::before{ content:var(--cuneiform-numeric-sign-three-variant-form-esh21)}
+.cuneiform-numeric-sign-three-variant-form-esh21-after::after{content:var(--cuneiform-numeric-sign-three-variant-form-esh21)}
+.cuneiform-numeric-sign-three-variant-form-esh21-both::after, .cuneiform-numeric-sign-three-variant-form-esh21-both::before {content:var(--cuneiform-numeric-sign-three-variant-form-esh21)}
+.cuneiform-numeric-sign-three-variant-form-esh21-list { list-style: var(--cuneiform-numeric-sign-three-variant-form-esh21)}
+
+
+
+.cuneiform-numeric-sign-two-ash::before, .cuneiform-numeric-sign-two-ash-before::before{ content:var(--cuneiform-numeric-sign-two-ash)}
+.cuneiform-numeric-sign-two-ash-after::after{content:var(--cuneiform-numeric-sign-two-ash)}
+.cuneiform-numeric-sign-two-ash-both::after, .cuneiform-numeric-sign-two-ash-both::before {content:var(--cuneiform-numeric-sign-two-ash)}
+.cuneiform-numeric-sign-two-ash-list { list-style: var(--cuneiform-numeric-sign-two-ash)}
+
+
+
+.cuneiform-numeric-sign-two-ash-tenu::before, .cuneiform-numeric-sign-two-ash-tenu-before::before{ content:var(--cuneiform-numeric-sign-two-ash-tenu)}
+.cuneiform-numeric-sign-two-ash-tenu-after::after{content:var(--cuneiform-numeric-sign-two-ash-tenu)}
+.cuneiform-numeric-sign-two-ash-tenu-both::after, .cuneiform-numeric-sign-two-ash-tenu-both::before {content:var(--cuneiform-numeric-sign-two-ash-tenu)}
+.cuneiform-numeric-sign-two-ash-tenu-list { list-style: var(--cuneiform-numeric-sign-two-ash-tenu)}
+
+
+
+.cuneiform-numeric-sign-two-ban2::before, .cuneiform-numeric-sign-two-ban2-before::before{ content:var(--cuneiform-numeric-sign-two-ban2)}
+.cuneiform-numeric-sign-two-ban2-after::after{content:var(--cuneiform-numeric-sign-two-ban2)}
+.cuneiform-numeric-sign-two-ban2-both::after, .cuneiform-numeric-sign-two-ban2-both::before {content:var(--cuneiform-numeric-sign-two-ban2)}
+.cuneiform-numeric-sign-two-ban2-list { list-style: var(--cuneiform-numeric-sign-two-ban2)}
+
+
+
+.cuneiform-numeric-sign-two-buru::before, .cuneiform-numeric-sign-two-buru-before::before{ content:var(--cuneiform-numeric-sign-two-buru)}
+.cuneiform-numeric-sign-two-buru-after::after{content:var(--cuneiform-numeric-sign-two-buru)}
+.cuneiform-numeric-sign-two-buru-both::after, .cuneiform-numeric-sign-two-buru-both::before {content:var(--cuneiform-numeric-sign-two-buru)}
+.cuneiform-numeric-sign-two-buru-list { list-style: var(--cuneiform-numeric-sign-two-buru)}
+
+
+
+.cuneiform-numeric-sign-two-eshe3::before, .cuneiform-numeric-sign-two-eshe3-before::before{ content:var(--cuneiform-numeric-sign-two-eshe3)}
+.cuneiform-numeric-sign-two-eshe3-after::after{content:var(--cuneiform-numeric-sign-two-eshe3)}
+.cuneiform-numeric-sign-two-eshe3-both::after, .cuneiform-numeric-sign-two-eshe3-both::before {content:var(--cuneiform-numeric-sign-two-eshe3)}
+.cuneiform-numeric-sign-two-eshe3-list { list-style: var(--cuneiform-numeric-sign-two-eshe3)}
+
+
+
+.cuneiform-numeric-sign-two-gesh2::before, .cuneiform-numeric-sign-two-gesh2-before::before{ content:var(--cuneiform-numeric-sign-two-gesh2)}
+.cuneiform-numeric-sign-two-gesh2-after::after{content:var(--cuneiform-numeric-sign-two-gesh2)}
+.cuneiform-numeric-sign-two-gesh2-both::after, .cuneiform-numeric-sign-two-gesh2-both::before {content:var(--cuneiform-numeric-sign-two-gesh2)}
+.cuneiform-numeric-sign-two-gesh2-list { list-style: var(--cuneiform-numeric-sign-two-gesh2)}
+
+
+
+.cuneiform-numeric-sign-two-geshu::before, .cuneiform-numeric-sign-two-geshu-before::before{ content:var(--cuneiform-numeric-sign-two-geshu)}
+.cuneiform-numeric-sign-two-geshu-after::after{content:var(--cuneiform-numeric-sign-two-geshu)}
+.cuneiform-numeric-sign-two-geshu-both::after, .cuneiform-numeric-sign-two-geshu-both::before {content:var(--cuneiform-numeric-sign-two-geshu)}
+.cuneiform-numeric-sign-two-geshu-list { list-style: var(--cuneiform-numeric-sign-two-geshu)}
+
+
+
+.cuneiform-numeric-sign-two-shar2::before, .cuneiform-numeric-sign-two-shar2-before::before{ content:var(--cuneiform-numeric-sign-two-shar2)}
+.cuneiform-numeric-sign-two-shar2-after::after{content:var(--cuneiform-numeric-sign-two-shar2)}
+.cuneiform-numeric-sign-two-shar2-both::after, .cuneiform-numeric-sign-two-shar2-both::before {content:var(--cuneiform-numeric-sign-two-shar2)}
+.cuneiform-numeric-sign-two-shar2-list { list-style: var(--cuneiform-numeric-sign-two-shar2)}
+
+
+
+.cuneiform-numeric-sign-two-sharu::before, .cuneiform-numeric-sign-two-sharu-before::before{ content:var(--cuneiform-numeric-sign-two-sharu)}
+.cuneiform-numeric-sign-two-sharu-after::after{content:var(--cuneiform-numeric-sign-two-sharu)}
+.cuneiform-numeric-sign-two-sharu-both::after, .cuneiform-numeric-sign-two-sharu-both::before {content:var(--cuneiform-numeric-sign-two-sharu)}
+.cuneiform-numeric-sign-two-sharu-list { list-style: var(--cuneiform-numeric-sign-two-sharu)}
+
+
+
+.cuneiform-numeric-sign-two-thirds-dish::before, .cuneiform-numeric-sign-two-thirds-dish-before::before{ content:var(--cuneiform-numeric-sign-two-thirds-dish)}
+.cuneiform-numeric-sign-two-thirds-dish-after::after{content:var(--cuneiform-numeric-sign-two-thirds-dish)}
+.cuneiform-numeric-sign-two-thirds-dish-both::after, .cuneiform-numeric-sign-two-thirds-dish-both::before {content:var(--cuneiform-numeric-sign-two-thirds-dish)}
+.cuneiform-numeric-sign-two-thirds-dish-list { list-style: var(--cuneiform-numeric-sign-two-thirds-dish)}
+
+
+
+.cuneiform-numeric-sign-two-thirds-variant-form-a::before, .cuneiform-numeric-sign-two-thirds-variant-form-a-before::before{ content:var(--cuneiform-numeric-sign-two-thirds-variant-form-a)}
+.cuneiform-numeric-sign-two-thirds-variant-form-a-after::after{content:var(--cuneiform-numeric-sign-two-thirds-variant-form-a)}
+.cuneiform-numeric-sign-two-thirds-variant-form-a-both::after, .cuneiform-numeric-sign-two-thirds-variant-form-a-both::before {content:var(--cuneiform-numeric-sign-two-thirds-variant-form-a)}
+.cuneiform-numeric-sign-two-thirds-variant-form-a-list { list-style: var(--cuneiform-numeric-sign-two-thirds-variant-form-a)}
+
+
+
+.cuneiform-punctuation-sign-diagonal-colon::before, .cuneiform-punctuation-sign-diagonal-colon-before::before{ content:var(--cuneiform-punctuation-sign-diagonal-colon)}
+.cuneiform-punctuation-sign-diagonal-colon-after::after{content:var(--cuneiform-punctuation-sign-diagonal-colon)}
+.cuneiform-punctuation-sign-diagonal-colon-both::after, .cuneiform-punctuation-sign-diagonal-colon-both::before {content:var(--cuneiform-punctuation-sign-diagonal-colon)}
+.cuneiform-punctuation-sign-diagonal-colon-list { list-style: var(--cuneiform-punctuation-sign-diagonal-colon)}
+
+
+
+.cuneiform-punctuation-sign-diagonal-quadcolon::before, .cuneiform-punctuation-sign-diagonal-quadcolon-before::before{ content:var(--cuneiform-punctuation-sign-diagonal-quadcolon)}
+.cuneiform-punctuation-sign-diagonal-quadcolon-after::after{content:var(--cuneiform-punctuation-sign-diagonal-quadcolon)}
+.cuneiform-punctuation-sign-diagonal-quadcolon-both::after, .cuneiform-punctuation-sign-diagonal-quadcolon-both::before {content:var(--cuneiform-punctuation-sign-diagonal-quadcolon)}
+.cuneiform-punctuation-sign-diagonal-quadcolon-list { list-style: var(--cuneiform-punctuation-sign-diagonal-quadcolon)}
+
+
+
+.cuneiform-punctuation-sign-diagonal-tricolon::before, .cuneiform-punctuation-sign-diagonal-tricolon-before::before{ content:var(--cuneiform-punctuation-sign-diagonal-tricolon)}
+.cuneiform-punctuation-sign-diagonal-tricolon-after::after{content:var(--cuneiform-punctuation-sign-diagonal-tricolon)}
+.cuneiform-punctuation-sign-diagonal-tricolon-both::after, .cuneiform-punctuation-sign-diagonal-tricolon-both::before {content:var(--cuneiform-punctuation-sign-diagonal-tricolon)}
+.cuneiform-punctuation-sign-diagonal-tricolon-list { list-style: var(--cuneiform-punctuation-sign-diagonal-tricolon)}
+
+
+
+.cuneiform-punctuation-sign-old-assyrian-word-divider::before, .cuneiform-punctuation-sign-old-assyrian-word-divider-before::before{ content:var(--cuneiform-punctuation-sign-old-assyrian-word-divider)}
+.cuneiform-punctuation-sign-old-assyrian-word-divider-after::after{content:var(--cuneiform-punctuation-sign-old-assyrian-word-divider)}
+.cuneiform-punctuation-sign-old-assyrian-word-divider-both::after, .cuneiform-punctuation-sign-old-assyrian-word-divider-both::before {content:var(--cuneiform-punctuation-sign-old-assyrian-word-divider)}
+.cuneiform-punctuation-sign-old-assyrian-word-divider-list { list-style: var(--cuneiform-punctuation-sign-old-assyrian-word-divider)}
+
+
+
+.cuneiform-punctuation-sign-vertical-colon::before, .cuneiform-punctuation-sign-vertical-colon-before::before{ content:var(--cuneiform-punctuation-sign-vertical-colon)}
+.cuneiform-punctuation-sign-vertical-colon-after::after{content:var(--cuneiform-punctuation-sign-vertical-colon)}
+.cuneiform-punctuation-sign-vertical-colon-both::after, .cuneiform-punctuation-sign-vertical-colon-both::before {content:var(--cuneiform-punctuation-sign-vertical-colon)}
+.cuneiform-punctuation-sign-vertical-colon-list { list-style: var(--cuneiform-punctuation-sign-vertical-colon)}
+}

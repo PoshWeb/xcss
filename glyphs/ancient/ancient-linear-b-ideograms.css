@@ -1,0 +1,988 @@
+@layer linear-b-ideograms {
+:root {
+--linear-b-ideogram-b100-man:'\10080';
+--linear-b-ideogram-b102-woman:'\10081';
+--linear-b-ideogram-b104-deer:'\10082';
+--linear-b-ideogram-b105-equid:'\10083';
+--linear-b-ideogram-b105f-mare:'\10084';
+--linear-b-ideogram-b105m-stallion:'\10085';
+--linear-b-ideogram-b106f-ewe:'\10086';
+--linear-b-ideogram-b106m-ram:'\10087';
+--linear-b-ideogram-b107f-she-goat:'\10088';
+--linear-b-ideogram-b107m-he-goat:'\10089';
+--linear-b-ideogram-b108f-sow:'\1008A';
+--linear-b-ideogram-b108m-boar:'\1008B';
+--linear-b-ideogram-b109f-cow:'\1008C';
+--linear-b-ideogram-b109m-bull:'\1008D';
+--linear-b-ideogram-b120-wheat:'\1008E';
+--linear-b-ideogram-b121-barley:'\1008F';
+--linear-b-ideogram-b122-olive:'\10090';
+--linear-b-ideogram-b123-spice:'\10091';
+--linear-b-ideogram-b125-cyperus:'\10092';
+--linear-b-ideogram-b130-oil:'\10095';
+--linear-b-ideogram-b131-wine:'\10096';
+--linear-b-ideogram-b132:'\10097';
+--linear-b-ideogram-b140-bronze:'\1009A';
+--linear-b-ideogram-b141-gold:'\1009B';
+--linear-b-ideogram-b142:'\1009C';
+--linear-b-ideogram-b145-wool:'\1009D';
+--linear-b-ideogram-b146:'\1009E';
+--linear-b-ideogram-b150:'\1009F';
+--linear-b-ideogram-b151-horn:'\100A0';
+--linear-b-ideogram-b152:'\100A1';
+--linear-b-ideogram-b153:'\100A2';
+--linear-b-ideogram-b154:'\100A3';
+--linear-b-ideogram-b157:'\100A5';
+--linear-b-ideogram-b158:'\100A6';
+--linear-b-ideogram-b159-cloth:'\100A7';
+--linear-b-ideogram-b160:'\100A8';
+--linear-b-ideogram-b161:'\100A9';
+--linear-b-ideogram-b162-garment:'\100AA';
+--linear-b-ideogram-b163-armour:'\100AB';
+--linear-b-ideogram-b164:'\100AC';
+--linear-b-ideogram-b165:'\100AD';
+--linear-b-ideogram-b166:'\100AE';
+--linear-b-ideogram-b167:'\100AF';
+--linear-b-ideogram-b168:'\100B0';
+--linear-b-ideogram-b169:'\100B1';
+--linear-b-ideogram-b170:'\100B2';
+--linear-b-ideogram-b171:'\100B3';
+--linear-b-ideogram-b172:'\100B4';
+--linear-b-ideogram-b173-month:'\100B5';
+--linear-b-ideogram-b174:'\100B6';
+--linear-b-ideogram-b176-tree:'\100B7';
+--linear-b-ideogram-b177:'\100B8';
+--linear-b-ideogram-b178:'\100B9';
+--linear-b-ideogram-b179:'\100BA';
+--linear-b-ideogram-b180:'\100BB';
+--linear-b-ideogram-b181:'\100BC';
+--linear-b-ideogram-b182:'\100BD';
+--linear-b-ideogram-b183:'\100BE';
+--linear-b-ideogram-b184:'\100BF';
+--linear-b-ideogram-b185:'\100C0';
+--linear-b-ideogram-b189:'\100C1';
+--linear-b-ideogram-b190:'\100C2';
+--linear-b-ideogram-b191-helmet:'\100C3';
+--linear-b-ideogram-b220-footstool:'\100C4';
+--linear-b-ideogram-b225-bathtub:'\100C5';
+--linear-b-ideogram-b230-spear:'\100C6';
+--linear-b-ideogram-b231-arrow:'\100C7';
+--linear-b-ideogram-b232:'\100C8';
+--linear-b-ideogram-b233-sword:'\100C9';
+--linear-b-ideogram-b234:'\100CA';
+--linear-b-ideogram-b236:'\100CB';
+--linear-b-ideogram-b240-wheeled-chariot:'\100CC';
+--linear-b-ideogram-b241-chariot:'\100CD';
+--linear-b-ideogram-b242-chariot-frame:'\100CE';
+--linear-b-ideogram-b243-wheel:'\100CF';
+--linear-b-ideogram-b245:'\100D0';
+--linear-b-ideogram-b246:'\100D1';
+--linear-b-ideogram-b248:'\100D3';
+--linear-b-ideogram-b249:'\100D4';
+--linear-b-ideogram-b251:'\100D5';
+--linear-b-ideogram-b252:'\100D6';
+--linear-b-ideogram-b253:'\100D7';
+--linear-b-ideogram-b254-dart:'\100D8';
+--linear-b-ideogram-b255:'\100D9';
+--linear-b-ideogram-b256:'\100DA';
+--linear-b-ideogram-b257:'\100DB';
+--linear-b-ideogram-b258:'\100DC';
+--linear-b-ideogram-b259:'\100DD';
+--linear-b-ideogram-vessel-b155:'\100DE';
+--linear-b-ideogram-vessel-b200:'\100DF';
+--linear-b-ideogram-vessel-b201:'\100E0';
+--linear-b-ideogram-vessel-b202:'\100E1';
+--linear-b-ideogram-vessel-b203:'\100E2';
+--linear-b-ideogram-vessel-b204:'\100E3';
+--linear-b-ideogram-vessel-b205:'\100E4';
+--linear-b-ideogram-vessel-b206:'\100E5';
+--linear-b-ideogram-vessel-b207:'\100E6';
+--linear-b-ideogram-vessel-b208:'\100E7';
+--linear-b-ideogram-vessel-b209:'\100E8';
+--linear-b-ideogram-vessel-b210:'\100E9';
+--linear-b-ideogram-vessel-b211:'\100EA';
+--linear-b-ideogram-vessel-b212:'\100EB';
+--linear-b-ideogram-vessel-b213:'\100EC';
+--linear-b-ideogram-vessel-b214:'\100ED';
+--linear-b-ideogram-vessel-b215:'\100EE';
+--linear-b-ideogram-vessel-b216:'\100EF';
+--linear-b-ideogram-vessel-b217:'\100F0';
+--linear-b-ideogram-vessel-b218:'\100F1';
+--linear-b-ideogram-vessel-b219:'\100F2';
+--linear-b-ideogram-vessel-b221:'\100F3';
+--linear-b-ideogram-vessel-b222:'\100F4';
+--linear-b-ideogram-vessel-b226:'\100F5';
+--linear-b-ideogram-vessel-b227:'\100F6';
+--linear-b-ideogram-vessel-b228:'\100F7';
+--linear-b-ideogram-vessel-b229:'\100F8';
+--linear-b-ideogram-vessel-b250:'\100F9';
+--linear-b-ideogram-vessel-b305:'\100FA';
+--linear-b-monogram-b127-kapo:'\10093';
+--linear-b-monogram-b128-kanako:'\10094';
+--linear-b-monogram-b133-arepa:'\10098';
+--linear-b-monogram-b135-meri:'\10099';
+--linear-b-monogram-b156-turo2:'\100A4';
+--linear-b-monogram-b247-dipte:'\100D2';
+}
+
+
+
+.linear-b-ideogram-b100-man::before, .linear-b-ideogram-b100-man-before::before{ content:var(--linear-b-ideogram-b100-man)}
+.linear-b-ideogram-b100-man-after::after{content:var(--linear-b-ideogram-b100-man)}
+.linear-b-ideogram-b100-man-both::after, .linear-b-ideogram-b100-man-both::before {content:var(--linear-b-ideogram-b100-man)}
+.linear-b-ideogram-b100-man-list { list-style: var(--linear-b-ideogram-b100-man)}
+
+
+
+.linear-b-ideogram-b102-woman::before, .linear-b-ideogram-b102-woman-before::before{ content:var(--linear-b-ideogram-b102-woman)}
+.linear-b-ideogram-b102-woman-after::after{content:var(--linear-b-ideogram-b102-woman)}
+.linear-b-ideogram-b102-woman-both::after, .linear-b-ideogram-b102-woman-both::before {content:var(--linear-b-ideogram-b102-woman)}
+.linear-b-ideogram-b102-woman-list { list-style: var(--linear-b-ideogram-b102-woman)}
+
+
+
+.linear-b-ideogram-b104-deer::before, .linear-b-ideogram-b104-deer-before::before{ content:var(--linear-b-ideogram-b104-deer)}
+.linear-b-ideogram-b104-deer-after::after{content:var(--linear-b-ideogram-b104-deer)}
+.linear-b-ideogram-b104-deer-both::after, .linear-b-ideogram-b104-deer-both::before {content:var(--linear-b-ideogram-b104-deer)}
+.linear-b-ideogram-b104-deer-list { list-style: var(--linear-b-ideogram-b104-deer)}
+
+
+
+.linear-b-ideogram-b105-equid::before, .linear-b-ideogram-b105-equid-before::before{ content:var(--linear-b-ideogram-b105-equid)}
+.linear-b-ideogram-b105-equid-after::after{content:var(--linear-b-ideogram-b105-equid)}
+.linear-b-ideogram-b105-equid-both::after, .linear-b-ideogram-b105-equid-both::before {content:var(--linear-b-ideogram-b105-equid)}
+.linear-b-ideogram-b105-equid-list { list-style: var(--linear-b-ideogram-b105-equid)}
+
+
+
+.linear-b-ideogram-b105f-mare::before, .linear-b-ideogram-b105f-mare-before::before{ content:var(--linear-b-ideogram-b105f-mare)}
+.linear-b-ideogram-b105f-mare-after::after{content:var(--linear-b-ideogram-b105f-mare)}
+.linear-b-ideogram-b105f-mare-both::after, .linear-b-ideogram-b105f-mare-both::before {content:var(--linear-b-ideogram-b105f-mare)}
+.linear-b-ideogram-b105f-mare-list { list-style: var(--linear-b-ideogram-b105f-mare)}
+
+
+
+.linear-b-ideogram-b105m-stallion::before, .linear-b-ideogram-b105m-stallion-before::before{ content:var(--linear-b-ideogram-b105m-stallion)}
+.linear-b-ideogram-b105m-stallion-after::after{content:var(--linear-b-ideogram-b105m-stallion)}
+.linear-b-ideogram-b105m-stallion-both::after, .linear-b-ideogram-b105m-stallion-both::before {content:var(--linear-b-ideogram-b105m-stallion)}
+.linear-b-ideogram-b105m-stallion-list { list-style: var(--linear-b-ideogram-b105m-stallion)}
+
+
+
+.linear-b-ideogram-b106f-ewe::before, .linear-b-ideogram-b106f-ewe-before::before{ content:var(--linear-b-ideogram-b106f-ewe)}
+.linear-b-ideogram-b106f-ewe-after::after{content:var(--linear-b-ideogram-b106f-ewe)}
+.linear-b-ideogram-b106f-ewe-both::after, .linear-b-ideogram-b106f-ewe-both::before {content:var(--linear-b-ideogram-b106f-ewe)}
+.linear-b-ideogram-b106f-ewe-list { list-style: var(--linear-b-ideogram-b106f-ewe)}
+
+
+
+.linear-b-ideogram-b106m-ram::before, .linear-b-ideogram-b106m-ram-before::before{ content:var(--linear-b-ideogram-b106m-ram)}
+.linear-b-ideogram-b106m-ram-after::after{content:var(--linear-b-ideogram-b106m-ram)}
+.linear-b-ideogram-b106m-ram-both::after, .linear-b-ideogram-b106m-ram-both::before {content:var(--linear-b-ideogram-b106m-ram)}
+.linear-b-ideogram-b106m-ram-list { list-style: var(--linear-b-ideogram-b106m-ram)}
+
+
+
+.linear-b-ideogram-b107f-she-goat::before, .linear-b-ideogram-b107f-she-goat-before::before{ content:var(--linear-b-ideogram-b107f-she-goat)}
+.linear-b-ideogram-b107f-she-goat-after::after{content:var(--linear-b-ideogram-b107f-she-goat)}
+.linear-b-ideogram-b107f-she-goat-both::after, .linear-b-ideogram-b107f-she-goat-both::before {content:var(--linear-b-ideogram-b107f-she-goat)}
+.linear-b-ideogram-b107f-she-goat-list { list-style: var(--linear-b-ideogram-b107f-she-goat)}
+
+
+
+.linear-b-ideogram-b107m-he-goat::before, .linear-b-ideogram-b107m-he-goat-before::before{ content:var(--linear-b-ideogram-b107m-he-goat)}
+.linear-b-ideogram-b107m-he-goat-after::after{content:var(--linear-b-ideogram-b107m-he-goat)}
+.linear-b-ideogram-b107m-he-goat-both::after, .linear-b-ideogram-b107m-he-goat-both::before {content:var(--linear-b-ideogram-b107m-he-goat)}
+.linear-b-ideogram-b107m-he-goat-list { list-style: var(--linear-b-ideogram-b107m-he-goat)}
+
+
+
+.linear-b-ideogram-b108f-sow::before, .linear-b-ideogram-b108f-sow-before::before{ content:var(--linear-b-ideogram-b108f-sow)}
+.linear-b-ideogram-b108f-sow-after::after{content:var(--linear-b-ideogram-b108f-sow)}
+.linear-b-ideogram-b108f-sow-both::after, .linear-b-ideogram-b108f-sow-both::before {content:var(--linear-b-ideogram-b108f-sow)}
+.linear-b-ideogram-b108f-sow-list { list-style: var(--linear-b-ideogram-b108f-sow)}
+
+
+
+.linear-b-ideogram-b108m-boar::before, .linear-b-ideogram-b108m-boar-before::before{ content:var(--linear-b-ideogram-b108m-boar)}
+.linear-b-ideogram-b108m-boar-after::after{content:var(--linear-b-ideogram-b108m-boar)}
+.linear-b-ideogram-b108m-boar-both::after, .linear-b-ideogram-b108m-boar-both::before {content:var(--linear-b-ideogram-b108m-boar)}
+.linear-b-ideogram-b108m-boar-list { list-style: var(--linear-b-ideogram-b108m-boar)}
+
+
+
+.linear-b-ideogram-b109f-cow::before, .linear-b-ideogram-b109f-cow-before::before{ content:var(--linear-b-ideogram-b109f-cow)}
+.linear-b-ideogram-b109f-cow-after::after{content:var(--linear-b-ideogram-b109f-cow)}
+.linear-b-ideogram-b109f-cow-both::after, .linear-b-ideogram-b109f-cow-both::before {content:var(--linear-b-ideogram-b109f-cow)}
+.linear-b-ideogram-b109f-cow-list { list-style: var(--linear-b-ideogram-b109f-cow)}
+
+
+
+.linear-b-ideogram-b109m-bull::before, .linear-b-ideogram-b109m-bull-before::before{ content:var(--linear-b-ideogram-b109m-bull)}
+.linear-b-ideogram-b109m-bull-after::after{content:var(--linear-b-ideogram-b109m-bull)}
+.linear-b-ideogram-b109m-bull-both::after, .linear-b-ideogram-b109m-bull-both::before {content:var(--linear-b-ideogram-b109m-bull)}
+.linear-b-ideogram-b109m-bull-list { list-style: var(--linear-b-ideogram-b109m-bull)}
+
+
+
+.linear-b-ideogram-b120-wheat::before, .linear-b-ideogram-b120-wheat-before::before{ content:var(--linear-b-ideogram-b120-wheat)}
+.linear-b-ideogram-b120-wheat-after::after{content:var(--linear-b-ideogram-b120-wheat)}
+.linear-b-ideogram-b120-wheat-both::after, .linear-b-ideogram-b120-wheat-both::before {content:var(--linear-b-ideogram-b120-wheat)}
+.linear-b-ideogram-b120-wheat-list { list-style: var(--linear-b-ideogram-b120-wheat)}
+
+
+
+.linear-b-ideogram-b121-barley::before, .linear-b-ideogram-b121-barley-before::before{ content:var(--linear-b-ideogram-b121-barley)}
+.linear-b-ideogram-b121-barley-after::after{content:var(--linear-b-ideogram-b121-barley)}
+.linear-b-ideogram-b121-barley-both::after, .linear-b-ideogram-b121-barley-both::before {content:var(--linear-b-ideogram-b121-barley)}
+.linear-b-ideogram-b121-barley-list { list-style: var(--linear-b-ideogram-b121-barley)}
+
+
+
+.linear-b-ideogram-b122-olive::before, .linear-b-ideogram-b122-olive-before::before{ content:var(--linear-b-ideogram-b122-olive)}
+.linear-b-ideogram-b122-olive-after::after{content:var(--linear-b-ideogram-b122-olive)}
+.linear-b-ideogram-b122-olive-both::after, .linear-b-ideogram-b122-olive-both::before {content:var(--linear-b-ideogram-b122-olive)}
+.linear-b-ideogram-b122-olive-list { list-style: var(--linear-b-ideogram-b122-olive)}
+
+
+
+.linear-b-ideogram-b123-spice::before, .linear-b-ideogram-b123-spice-before::before{ content:var(--linear-b-ideogram-b123-spice)}
+.linear-b-ideogram-b123-spice-after::after{content:var(--linear-b-ideogram-b123-spice)}
+.linear-b-ideogram-b123-spice-both::after, .linear-b-ideogram-b123-spice-both::before {content:var(--linear-b-ideogram-b123-spice)}
+.linear-b-ideogram-b123-spice-list { list-style: var(--linear-b-ideogram-b123-spice)}
+
+
+
+.linear-b-ideogram-b125-cyperus::before, .linear-b-ideogram-b125-cyperus-before::before{ content:var(--linear-b-ideogram-b125-cyperus)}
+.linear-b-ideogram-b125-cyperus-after::after{content:var(--linear-b-ideogram-b125-cyperus)}
+.linear-b-ideogram-b125-cyperus-both::after, .linear-b-ideogram-b125-cyperus-both::before {content:var(--linear-b-ideogram-b125-cyperus)}
+.linear-b-ideogram-b125-cyperus-list { list-style: var(--linear-b-ideogram-b125-cyperus)}
+
+
+
+.linear-b-ideogram-b130-oil::before, .linear-b-ideogram-b130-oil-before::before{ content:var(--linear-b-ideogram-b130-oil)}
+.linear-b-ideogram-b130-oil-after::after{content:var(--linear-b-ideogram-b130-oil)}
+.linear-b-ideogram-b130-oil-both::after, .linear-b-ideogram-b130-oil-both::before {content:var(--linear-b-ideogram-b130-oil)}
+.linear-b-ideogram-b130-oil-list { list-style: var(--linear-b-ideogram-b130-oil)}
+
+
+
+.linear-b-ideogram-b131-wine::before, .linear-b-ideogram-b131-wine-before::before{ content:var(--linear-b-ideogram-b131-wine)}
+.linear-b-ideogram-b131-wine-after::after{content:var(--linear-b-ideogram-b131-wine)}
+.linear-b-ideogram-b131-wine-both::after, .linear-b-ideogram-b131-wine-both::before {content:var(--linear-b-ideogram-b131-wine)}
+.linear-b-ideogram-b131-wine-list { list-style: var(--linear-b-ideogram-b131-wine)}
+
+
+
+.linear-b-ideogram-b132::before, .linear-b-ideogram-b132-before::before{ content:var(--linear-b-ideogram-b132)}
+.linear-b-ideogram-b132-after::after{content:var(--linear-b-ideogram-b132)}
+.linear-b-ideogram-b132-both::after, .linear-b-ideogram-b132-both::before {content:var(--linear-b-ideogram-b132)}
+.linear-b-ideogram-b132-list { list-style: var(--linear-b-ideogram-b132)}
+
+
+
+.linear-b-ideogram-b140-bronze::before, .linear-b-ideogram-b140-bronze-before::before{ content:var(--linear-b-ideogram-b140-bronze)}
+.linear-b-ideogram-b140-bronze-after::after{content:var(--linear-b-ideogram-b140-bronze)}
+.linear-b-ideogram-b140-bronze-both::after, .linear-b-ideogram-b140-bronze-both::before {content:var(--linear-b-ideogram-b140-bronze)}
+.linear-b-ideogram-b140-bronze-list { list-style: var(--linear-b-ideogram-b140-bronze)}
+
+
+
+.linear-b-ideogram-b141-gold::before, .linear-b-ideogram-b141-gold-before::before{ content:var(--linear-b-ideogram-b141-gold)}
+.linear-b-ideogram-b141-gold-after::after{content:var(--linear-b-ideogram-b141-gold)}
+.linear-b-ideogram-b141-gold-both::after, .linear-b-ideogram-b141-gold-both::before {content:var(--linear-b-ideogram-b141-gold)}
+.linear-b-ideogram-b141-gold-list { list-style: var(--linear-b-ideogram-b141-gold)}
+
+
+
+.linear-b-ideogram-b142::before, .linear-b-ideogram-b142-before::before{ content:var(--linear-b-ideogram-b142)}
+.linear-b-ideogram-b142-after::after{content:var(--linear-b-ideogram-b142)}
+.linear-b-ideogram-b142-both::after, .linear-b-ideogram-b142-both::before {content:var(--linear-b-ideogram-b142)}
+.linear-b-ideogram-b142-list { list-style: var(--linear-b-ideogram-b142)}
+
+
+
+.linear-b-ideogram-b145-wool::before, .linear-b-ideogram-b145-wool-before::before{ content:var(--linear-b-ideogram-b145-wool)}
+.linear-b-ideogram-b145-wool-after::after{content:var(--linear-b-ideogram-b145-wool)}
+.linear-b-ideogram-b145-wool-both::after, .linear-b-ideogram-b145-wool-both::before {content:var(--linear-b-ideogram-b145-wool)}
+.linear-b-ideogram-b145-wool-list { list-style: var(--linear-b-ideogram-b145-wool)}
+
+
+
+.linear-b-ideogram-b146::before, .linear-b-ideogram-b146-before::before{ content:var(--linear-b-ideogram-b146)}
+.linear-b-ideogram-b146-after::after{content:var(--linear-b-ideogram-b146)}
+.linear-b-ideogram-b146-both::after, .linear-b-ideogram-b146-both::before {content:var(--linear-b-ideogram-b146)}
+.linear-b-ideogram-b146-list { list-style: var(--linear-b-ideogram-b146)}
+
+
+
+.linear-b-ideogram-b150::before, .linear-b-ideogram-b150-before::before{ content:var(--linear-b-ideogram-b150)}
+.linear-b-ideogram-b150-after::after{content:var(--linear-b-ideogram-b150)}
+.linear-b-ideogram-b150-both::after, .linear-b-ideogram-b150-both::before {content:var(--linear-b-ideogram-b150)}
+.linear-b-ideogram-b150-list { list-style: var(--linear-b-ideogram-b150)}
+
+
+
+.linear-b-ideogram-b151-horn::before, .linear-b-ideogram-b151-horn-before::before{ content:var(--linear-b-ideogram-b151-horn)}
+.linear-b-ideogram-b151-horn-after::after{content:var(--linear-b-ideogram-b151-horn)}
+.linear-b-ideogram-b151-horn-both::after, .linear-b-ideogram-b151-horn-both::before {content:var(--linear-b-ideogram-b151-horn)}
+.linear-b-ideogram-b151-horn-list { list-style: var(--linear-b-ideogram-b151-horn)}
+
+
+
+.linear-b-ideogram-b152::before, .linear-b-ideogram-b152-before::before{ content:var(--linear-b-ideogram-b152)}
+.linear-b-ideogram-b152-after::after{content:var(--linear-b-ideogram-b152)}
+.linear-b-ideogram-b152-both::after, .linear-b-ideogram-b152-both::before {content:var(--linear-b-ideogram-b152)}
+.linear-b-ideogram-b152-list { list-style: var(--linear-b-ideogram-b152)}
+
+
+
+.linear-b-ideogram-b153::before, .linear-b-ideogram-b153-before::before{ content:var(--linear-b-ideogram-b153)}
+.linear-b-ideogram-b153-after::after{content:var(--linear-b-ideogram-b153)}
+.linear-b-ideogram-b153-both::after, .linear-b-ideogram-b153-both::before {content:var(--linear-b-ideogram-b153)}
+.linear-b-ideogram-b153-list { list-style: var(--linear-b-ideogram-b153)}
+
+
+
+.linear-b-ideogram-b154::before, .linear-b-ideogram-b154-before::before{ content:var(--linear-b-ideogram-b154)}
+.linear-b-ideogram-b154-after::after{content:var(--linear-b-ideogram-b154)}
+.linear-b-ideogram-b154-both::after, .linear-b-ideogram-b154-both::before {content:var(--linear-b-ideogram-b154)}
+.linear-b-ideogram-b154-list { list-style: var(--linear-b-ideogram-b154)}
+
+
+
+.linear-b-ideogram-b157::before, .linear-b-ideogram-b157-before::before{ content:var(--linear-b-ideogram-b157)}
+.linear-b-ideogram-b157-after::after{content:var(--linear-b-ideogram-b157)}
+.linear-b-ideogram-b157-both::after, .linear-b-ideogram-b157-both::before {content:var(--linear-b-ideogram-b157)}
+.linear-b-ideogram-b157-list { list-style: var(--linear-b-ideogram-b157)}
+
+
+
+.linear-b-ideogram-b158::before, .linear-b-ideogram-b158-before::before{ content:var(--linear-b-ideogram-b158)}
+.linear-b-ideogram-b158-after::after{content:var(--linear-b-ideogram-b158)}
+.linear-b-ideogram-b158-both::after, .linear-b-ideogram-b158-both::before {content:var(--linear-b-ideogram-b158)}
+.linear-b-ideogram-b158-list { list-style: var(--linear-b-ideogram-b158)}
+
+
+
+.linear-b-ideogram-b159-cloth::before, .linear-b-ideogram-b159-cloth-before::before{ content:var(--linear-b-ideogram-b159-cloth)}
+.linear-b-ideogram-b159-cloth-after::after{content:var(--linear-b-ideogram-b159-cloth)}
+.linear-b-ideogram-b159-cloth-both::after, .linear-b-ideogram-b159-cloth-both::before {content:var(--linear-b-ideogram-b159-cloth)}
+.linear-b-ideogram-b159-cloth-list { list-style: var(--linear-b-ideogram-b159-cloth)}
+
+
+
+.linear-b-ideogram-b160::before, .linear-b-ideogram-b160-before::before{ content:var(--linear-b-ideogram-b160)}
+.linear-b-ideogram-b160-after::after{content:var(--linear-b-ideogram-b160)}
+.linear-b-ideogram-b160-both::after, .linear-b-ideogram-b160-both::before {content:var(--linear-b-ideogram-b160)}
+.linear-b-ideogram-b160-list { list-style: var(--linear-b-ideogram-b160)}
+
+
+
+.linear-b-ideogram-b161::before, .linear-b-ideogram-b161-before::before{ content:var(--linear-b-ideogram-b161)}
+.linear-b-ideogram-b161-after::after{content:var(--linear-b-ideogram-b161)}
+.linear-b-ideogram-b161-both::after, .linear-b-ideogram-b161-both::before {content:var(--linear-b-ideogram-b161)}
+.linear-b-ideogram-b161-list { list-style: var(--linear-b-ideogram-b161)}
+
+
+
+.linear-b-ideogram-b162-garment::before, .linear-b-ideogram-b162-garment-before::before{ content:var(--linear-b-ideogram-b162-garment)}
+.linear-b-ideogram-b162-garment-after::after{content:var(--linear-b-ideogram-b162-garment)}
+.linear-b-ideogram-b162-garment-both::after, .linear-b-ideogram-b162-garment-both::before {content:var(--linear-b-ideogram-b162-garment)}
+.linear-b-ideogram-b162-garment-list { list-style: var(--linear-b-ideogram-b162-garment)}
+
+
+
+.linear-b-ideogram-b163-armour::before, .linear-b-ideogram-b163-armour-before::before{ content:var(--linear-b-ideogram-b163-armour)}
+.linear-b-ideogram-b163-armour-after::after{content:var(--linear-b-ideogram-b163-armour)}
+.linear-b-ideogram-b163-armour-both::after, .linear-b-ideogram-b163-armour-both::before {content:var(--linear-b-ideogram-b163-armour)}
+.linear-b-ideogram-b163-armour-list { list-style: var(--linear-b-ideogram-b163-armour)}
+
+
+
+.linear-b-ideogram-b164::before, .linear-b-ideogram-b164-before::before{ content:var(--linear-b-ideogram-b164)}
+.linear-b-ideogram-b164-after::after{content:var(--linear-b-ideogram-b164)}
+.linear-b-ideogram-b164-both::after, .linear-b-ideogram-b164-both::before {content:var(--linear-b-ideogram-b164)}
+.linear-b-ideogram-b164-list { list-style: var(--linear-b-ideogram-b164)}
+
+
+
+.linear-b-ideogram-b165::before, .linear-b-ideogram-b165-before::before{ content:var(--linear-b-ideogram-b165)}
+.linear-b-ideogram-b165-after::after{content:var(--linear-b-ideogram-b165)}
+.linear-b-ideogram-b165-both::after, .linear-b-ideogram-b165-both::before {content:var(--linear-b-ideogram-b165)}
+.linear-b-ideogram-b165-list { list-style: var(--linear-b-ideogram-b165)}
+
+
+
+.linear-b-ideogram-b166::before, .linear-b-ideogram-b166-before::before{ content:var(--linear-b-ideogram-b166)}
+.linear-b-ideogram-b166-after::after{content:var(--linear-b-ideogram-b166)}
+.linear-b-ideogram-b166-both::after, .linear-b-ideogram-b166-both::before {content:var(--linear-b-ideogram-b166)}
+.linear-b-ideogram-b166-list { list-style: var(--linear-b-ideogram-b166)}
+
+
+
+.linear-b-ideogram-b167::before, .linear-b-ideogram-b167-before::before{ content:var(--linear-b-ideogram-b167)}
+.linear-b-ideogram-b167-after::after{content:var(--linear-b-ideogram-b167)}
+.linear-b-ideogram-b167-both::after, .linear-b-ideogram-b167-both::before {content:var(--linear-b-ideogram-b167)}
+.linear-b-ideogram-b167-list { list-style: var(--linear-b-ideogram-b167)}
+
+
+
+.linear-b-ideogram-b168::before, .linear-b-ideogram-b168-before::before{ content:var(--linear-b-ideogram-b168)}
+.linear-b-ideogram-b168-after::after{content:var(--linear-b-ideogram-b168)}
+.linear-b-ideogram-b168-both::after, .linear-b-ideogram-b168-both::before {content:var(--linear-b-ideogram-b168)}
+.linear-b-ideogram-b168-list { list-style: var(--linear-b-ideogram-b168)}
+
+
+
+.linear-b-ideogram-b169::before, .linear-b-ideogram-b169-before::before{ content:var(--linear-b-ideogram-b169)}
+.linear-b-ideogram-b169-after::after{content:var(--linear-b-ideogram-b169)}
+.linear-b-ideogram-b169-both::after, .linear-b-ideogram-b169-both::before {content:var(--linear-b-ideogram-b169)}
+.linear-b-ideogram-b169-list { list-style: var(--linear-b-ideogram-b169)}
+
+
+
+.linear-b-ideogram-b170::before, .linear-b-ideogram-b170-before::before{ content:var(--linear-b-ideogram-b170)}
+.linear-b-ideogram-b170-after::after{content:var(--linear-b-ideogram-b170)}
+.linear-b-ideogram-b170-both::after, .linear-b-ideogram-b170-both::before {content:var(--linear-b-ideogram-b170)}
+.linear-b-ideogram-b170-list { list-style: var(--linear-b-ideogram-b170)}
+
+
+
+.linear-b-ideogram-b171::before, .linear-b-ideogram-b171-before::before{ content:var(--linear-b-ideogram-b171)}
+.linear-b-ideogram-b171-after::after{content:var(--linear-b-ideogram-b171)}
+.linear-b-ideogram-b171-both::after, .linear-b-ideogram-b171-both::before {content:var(--linear-b-ideogram-b171)}
+.linear-b-ideogram-b171-list { list-style: var(--linear-b-ideogram-b171)}
+
+
+
+.linear-b-ideogram-b172::before, .linear-b-ideogram-b172-before::before{ content:var(--linear-b-ideogram-b172)}
+.linear-b-ideogram-b172-after::after{content:var(--linear-b-ideogram-b172)}
+.linear-b-ideogram-b172-both::after, .linear-b-ideogram-b172-both::before {content:var(--linear-b-ideogram-b172)}
+.linear-b-ideogram-b172-list { list-style: var(--linear-b-ideogram-b172)}
+
+
+
+.linear-b-ideogram-b173-month::before, .linear-b-ideogram-b173-month-before::before{ content:var(--linear-b-ideogram-b173-month)}
+.linear-b-ideogram-b173-month-after::after{content:var(--linear-b-ideogram-b173-month)}
+.linear-b-ideogram-b173-month-both::after, .linear-b-ideogram-b173-month-both::before {content:var(--linear-b-ideogram-b173-month)}
+.linear-b-ideogram-b173-month-list { list-style: var(--linear-b-ideogram-b173-month)}
+
+
+
+.linear-b-ideogram-b174::before, .linear-b-ideogram-b174-before::before{ content:var(--linear-b-ideogram-b174)}
+.linear-b-ideogram-b174-after::after{content:var(--linear-b-ideogram-b174)}
+.linear-b-ideogram-b174-both::after, .linear-b-ideogram-b174-both::before {content:var(--linear-b-ideogram-b174)}
+.linear-b-ideogram-b174-list { list-style: var(--linear-b-ideogram-b174)}
+
+
+
+.linear-b-ideogram-b176-tree::before, .linear-b-ideogram-b176-tree-before::before{ content:var(--linear-b-ideogram-b176-tree)}
+.linear-b-ideogram-b176-tree-after::after{content:var(--linear-b-ideogram-b176-tree)}
+.linear-b-ideogram-b176-tree-both::after, .linear-b-ideogram-b176-tree-both::before {content:var(--linear-b-ideogram-b176-tree)}
+.linear-b-ideogram-b176-tree-list { list-style: var(--linear-b-ideogram-b176-tree)}
+
+
+
+.linear-b-ideogram-b177::before, .linear-b-ideogram-b177-before::before{ content:var(--linear-b-ideogram-b177)}
+.linear-b-ideogram-b177-after::after{content:var(--linear-b-ideogram-b177)}
+.linear-b-ideogram-b177-both::after, .linear-b-ideogram-b177-both::before {content:var(--linear-b-ideogram-b177)}
+.linear-b-ideogram-b177-list { list-style: var(--linear-b-ideogram-b177)}
+
+
+
+.linear-b-ideogram-b178::before, .linear-b-ideogram-b178-before::before{ content:var(--linear-b-ideogram-b178)}
+.linear-b-ideogram-b178-after::after{content:var(--linear-b-ideogram-b178)}
+.linear-b-ideogram-b178-both::after, .linear-b-ideogram-b178-both::before {content:var(--linear-b-ideogram-b178)}
+.linear-b-ideogram-b178-list { list-style: var(--linear-b-ideogram-b178)}
+
+
+
+.linear-b-ideogram-b179::before, .linear-b-ideogram-b179-before::before{ content:var(--linear-b-ideogram-b179)}
+.linear-b-ideogram-b179-after::after{content:var(--linear-b-ideogram-b179)}
+.linear-b-ideogram-b179-both::after, .linear-b-ideogram-b179-both::before {content:var(--linear-b-ideogram-b179)}
+.linear-b-ideogram-b179-list { list-style: var(--linear-b-ideogram-b179)}
+
+
+
+.linear-b-ideogram-b180::before, .linear-b-ideogram-b180-before::before{ content:var(--linear-b-ideogram-b180)}
+.linear-b-ideogram-b180-after::after{content:var(--linear-b-ideogram-b180)}
+.linear-b-ideogram-b180-both::after, .linear-b-ideogram-b180-both::before {content:var(--linear-b-ideogram-b180)}
+.linear-b-ideogram-b180-list { list-style: var(--linear-b-ideogram-b180)}
+
+
+
+.linear-b-ideogram-b181::before, .linear-b-ideogram-b181-before::before{ content:var(--linear-b-ideogram-b181)}
+.linear-b-ideogram-b181-after::after{content:var(--linear-b-ideogram-b181)}
+.linear-b-ideogram-b181-both::after, .linear-b-ideogram-b181-both::before {content:var(--linear-b-ideogram-b181)}
+.linear-b-ideogram-b181-list { list-style: var(--linear-b-ideogram-b181)}
+
+
+
+.linear-b-ideogram-b182::before, .linear-b-ideogram-b182-before::before{ content:var(--linear-b-ideogram-b182)}
+.linear-b-ideogram-b182-after::after{content:var(--linear-b-ideogram-b182)}
+.linear-b-ideogram-b182-both::after, .linear-b-ideogram-b182-both::before {content:var(--linear-b-ideogram-b182)}
+.linear-b-ideogram-b182-list { list-style: var(--linear-b-ideogram-b182)}
+
+
+
+.linear-b-ideogram-b183::before, .linear-b-ideogram-b183-before::before{ content:var(--linear-b-ideogram-b183)}
+.linear-b-ideogram-b183-after::after{content:var(--linear-b-ideogram-b183)}
+.linear-b-ideogram-b183-both::after, .linear-b-ideogram-b183-both::before {content:var(--linear-b-ideogram-b183)}
+.linear-b-ideogram-b183-list { list-style: var(--linear-b-ideogram-b183)}
+
+
+
+.linear-b-ideogram-b184::before, .linear-b-ideogram-b184-before::before{ content:var(--linear-b-ideogram-b184)}
+.linear-b-ideogram-b184-after::after{content:var(--linear-b-ideogram-b184)}
+.linear-b-ideogram-b184-both::after, .linear-b-ideogram-b184-both::before {content:var(--linear-b-ideogram-b184)}
+.linear-b-ideogram-b184-list { list-style: var(--linear-b-ideogram-b184)}
+
+
+
+.linear-b-ideogram-b185::before, .linear-b-ideogram-b185-before::before{ content:var(--linear-b-ideogram-b185)}
+.linear-b-ideogram-b185-after::after{content:var(--linear-b-ideogram-b185)}
+.linear-b-ideogram-b185-both::after, .linear-b-ideogram-b185-both::before {content:var(--linear-b-ideogram-b185)}
+.linear-b-ideogram-b185-list { list-style: var(--linear-b-ideogram-b185)}
+
+
+
+.linear-b-ideogram-b189::before, .linear-b-ideogram-b189-before::before{ content:var(--linear-b-ideogram-b189)}
+.linear-b-ideogram-b189-after::after{content:var(--linear-b-ideogram-b189)}
+.linear-b-ideogram-b189-both::after, .linear-b-ideogram-b189-both::before {content:var(--linear-b-ideogram-b189)}
+.linear-b-ideogram-b189-list { list-style: var(--linear-b-ideogram-b189)}
+
+
+
+.linear-b-ideogram-b190::before, .linear-b-ideogram-b190-before::before{ content:var(--linear-b-ideogram-b190)}
+.linear-b-ideogram-b190-after::after{content:var(--linear-b-ideogram-b190)}
+.linear-b-ideogram-b190-both::after, .linear-b-ideogram-b190-both::before {content:var(--linear-b-ideogram-b190)}
+.linear-b-ideogram-b190-list { list-style: var(--linear-b-ideogram-b190)}
+
+
+
+.linear-b-ideogram-b191-helmet::before, .linear-b-ideogram-b191-helmet-before::before{ content:var(--linear-b-ideogram-b191-helmet)}
+.linear-b-ideogram-b191-helmet-after::after{content:var(--linear-b-ideogram-b191-helmet)}
+.linear-b-ideogram-b191-helmet-both::after, .linear-b-ideogram-b191-helmet-both::before {content:var(--linear-b-ideogram-b191-helmet)}
+.linear-b-ideogram-b191-helmet-list { list-style: var(--linear-b-ideogram-b191-helmet)}
+
+
+
+.linear-b-ideogram-b220-footstool::before, .linear-b-ideogram-b220-footstool-before::before{ content:var(--linear-b-ideogram-b220-footstool)}
+.linear-b-ideogram-b220-footstool-after::after{content:var(--linear-b-ideogram-b220-footstool)}
+.linear-b-ideogram-b220-footstool-both::after, .linear-b-ideogram-b220-footstool-both::before {content:var(--linear-b-ideogram-b220-footstool)}
+.linear-b-ideogram-b220-footstool-list { list-style: var(--linear-b-ideogram-b220-footstool)}
+
+
+
+.linear-b-ideogram-b225-bathtub::before, .linear-b-ideogram-b225-bathtub-before::before{ content:var(--linear-b-ideogram-b225-bathtub)}
+.linear-b-ideogram-b225-bathtub-after::after{content:var(--linear-b-ideogram-b225-bathtub)}
+.linear-b-ideogram-b225-bathtub-both::after, .linear-b-ideogram-b225-bathtub-both::before {content:var(--linear-b-ideogram-b225-bathtub)}
+.linear-b-ideogram-b225-bathtub-list { list-style: var(--linear-b-ideogram-b225-bathtub)}
+
+
+
+.linear-b-ideogram-b230-spear::before, .linear-b-ideogram-b230-spear-before::before{ content:var(--linear-b-ideogram-b230-spear)}
+.linear-b-ideogram-b230-spear-after::after{content:var(--linear-b-ideogram-b230-spear)}
+.linear-b-ideogram-b230-spear-both::after, .linear-b-ideogram-b230-spear-both::before {content:var(--linear-b-ideogram-b230-spear)}
+.linear-b-ideogram-b230-spear-list { list-style: var(--linear-b-ideogram-b230-spear)}
+
+
+
+.linear-b-ideogram-b231-arrow::before, .linear-b-ideogram-b231-arrow-before::before{ content:var(--linear-b-ideogram-b231-arrow)}
+.linear-b-ideogram-b231-arrow-after::after{content:var(--linear-b-ideogram-b231-arrow)}
+.linear-b-ideogram-b231-arrow-both::after, .linear-b-ideogram-b231-arrow-both::before {content:var(--linear-b-ideogram-b231-arrow)}
+.linear-b-ideogram-b231-arrow-list { list-style: var(--linear-b-ideogram-b231-arrow)}
+
+
+
+.linear-b-ideogram-b232::before, .linear-b-ideogram-b232-before::before{ content:var(--linear-b-ideogram-b232)}
+.linear-b-ideogram-b232-after::after{content:var(--linear-b-ideogram-b232)}
+.linear-b-ideogram-b232-both::after, .linear-b-ideogram-b232-both::before {content:var(--linear-b-ideogram-b232)}
+.linear-b-ideogram-b232-list { list-style: var(--linear-b-ideogram-b232)}
+
+
+
+.linear-b-ideogram-b233-sword::before, .linear-b-ideogram-b233-sword-before::before{ content:var(--linear-b-ideogram-b233-sword)}
+.linear-b-ideogram-b233-sword-after::after{content:var(--linear-b-ideogram-b233-sword)}
+.linear-b-ideogram-b233-sword-both::after, .linear-b-ideogram-b233-sword-both::before {content:var(--linear-b-ideogram-b233-sword)}
+.linear-b-ideogram-b233-sword-list { list-style: var(--linear-b-ideogram-b233-sword)}
+
+
+
+.linear-b-ideogram-b234::before, .linear-b-ideogram-b234-before::before{ content:var(--linear-b-ideogram-b234)}
+.linear-b-ideogram-b234-after::after{content:var(--linear-b-ideogram-b234)}
+.linear-b-ideogram-b234-both::after, .linear-b-ideogram-b234-both::before {content:var(--linear-b-ideogram-b234)}
+.linear-b-ideogram-b234-list { list-style: var(--linear-b-ideogram-b234)}
+
+
+
+.linear-b-ideogram-b236::before, .linear-b-ideogram-b236-before::before{ content:var(--linear-b-ideogram-b236)}
+.linear-b-ideogram-b236-after::after{content:var(--linear-b-ideogram-b236)}
+.linear-b-ideogram-b236-both::after, .linear-b-ideogram-b236-both::before {content:var(--linear-b-ideogram-b236)}
+.linear-b-ideogram-b236-list { list-style: var(--linear-b-ideogram-b236)}
+
+
+
+.linear-b-ideogram-b240-wheeled-chariot::before, .linear-b-ideogram-b240-wheeled-chariot-before::before{ content:var(--linear-b-ideogram-b240-wheeled-chariot)}
+.linear-b-ideogram-b240-wheeled-chariot-after::after{content:var(--linear-b-ideogram-b240-wheeled-chariot)}
+.linear-b-ideogram-b240-wheeled-chariot-both::after, .linear-b-ideogram-b240-wheeled-chariot-both::before {content:var(--linear-b-ideogram-b240-wheeled-chariot)}
+.linear-b-ideogram-b240-wheeled-chariot-list { list-style: var(--linear-b-ideogram-b240-wheeled-chariot)}
+
+
+
+.linear-b-ideogram-b241-chariot::before, .linear-b-ideogram-b241-chariot-before::before{ content:var(--linear-b-ideogram-b241-chariot)}
+.linear-b-ideogram-b241-chariot-after::after{content:var(--linear-b-ideogram-b241-chariot)}
+.linear-b-ideogram-b241-chariot-both::after, .linear-b-ideogram-b241-chariot-both::before {content:var(--linear-b-ideogram-b241-chariot)}
+.linear-b-ideogram-b241-chariot-list { list-style: var(--linear-b-ideogram-b241-chariot)}
+
+
+
+.linear-b-ideogram-b242-chariot-frame::before, .linear-b-ideogram-b242-chariot-frame-before::before{ content:var(--linear-b-ideogram-b242-chariot-frame)}
+.linear-b-ideogram-b242-chariot-frame-after::after{content:var(--linear-b-ideogram-b242-chariot-frame)}
+.linear-b-ideogram-b242-chariot-frame-both::after, .linear-b-ideogram-b242-chariot-frame-both::before {content:var(--linear-b-ideogram-b242-chariot-frame)}
+.linear-b-ideogram-b242-chariot-frame-list { list-style: var(--linear-b-ideogram-b242-chariot-frame)}
+
+
+
+.linear-b-ideogram-b243-wheel::before, .linear-b-ideogram-b243-wheel-before::before{ content:var(--linear-b-ideogram-b243-wheel)}
+.linear-b-ideogram-b243-wheel-after::after{content:var(--linear-b-ideogram-b243-wheel)}
+.linear-b-ideogram-b243-wheel-both::after, .linear-b-ideogram-b243-wheel-both::before {content:var(--linear-b-ideogram-b243-wheel)}
+.linear-b-ideogram-b243-wheel-list { list-style: var(--linear-b-ideogram-b243-wheel)}
+
+
+
+.linear-b-ideogram-b245::before, .linear-b-ideogram-b245-before::before{ content:var(--linear-b-ideogram-b245)}
+.linear-b-ideogram-b245-after::after{content:var(--linear-b-ideogram-b245)}
+.linear-b-ideogram-b245-both::after, .linear-b-ideogram-b245-both::before {content:var(--linear-b-ideogram-b245)}
+.linear-b-ideogram-b245-list { list-style: var(--linear-b-ideogram-b245)}
+
+
+
+.linear-b-ideogram-b246::before, .linear-b-ideogram-b246-before::before{ content:var(--linear-b-ideogram-b246)}
+.linear-b-ideogram-b246-after::after{content:var(--linear-b-ideogram-b246)}
+.linear-b-ideogram-b246-both::after, .linear-b-ideogram-b246-both::before {content:var(--linear-b-ideogram-b246)}
+.linear-b-ideogram-b246-list { list-style: var(--linear-b-ideogram-b246)}
+
+
+
+.linear-b-ideogram-b248::before, .linear-b-ideogram-b248-before::before{ content:var(--linear-b-ideogram-b248)}
+.linear-b-ideogram-b248-after::after{content:var(--linear-b-ideogram-b248)}
+.linear-b-ideogram-b248-both::after, .linear-b-ideogram-b248-both::before {content:var(--linear-b-ideogram-b248)}
+.linear-b-ideogram-b248-list { list-style: var(--linear-b-ideogram-b248)}
+
+
+
+.linear-b-ideogram-b249::before, .linear-b-ideogram-b249-before::before{ content:var(--linear-b-ideogram-b249)}
+.linear-b-ideogram-b249-after::after{content:var(--linear-b-ideogram-b249)}
+.linear-b-ideogram-b249-both::after, .linear-b-ideogram-b249-both::before {content:var(--linear-b-ideogram-b249)}
+.linear-b-ideogram-b249-list { list-style: var(--linear-b-ideogram-b249)}
+
+
+
+.linear-b-ideogram-b251::before, .linear-b-ideogram-b251-before::before{ content:var(--linear-b-ideogram-b251)}
+.linear-b-ideogram-b251-after::after{content:var(--linear-b-ideogram-b251)}
+.linear-b-ideogram-b251-both::after, .linear-b-ideogram-b251-both::before {content:var(--linear-b-ideogram-b251)}
+.linear-b-ideogram-b251-list { list-style: var(--linear-b-ideogram-b251)}
+
+
+
+.linear-b-ideogram-b252::before, .linear-b-ideogram-b252-before::before{ content:var(--linear-b-ideogram-b252)}
+.linear-b-ideogram-b252-after::after{content:var(--linear-b-ideogram-b252)}
+.linear-b-ideogram-b252-both::after, .linear-b-ideogram-b252-both::before {content:var(--linear-b-ideogram-b252)}
+.linear-b-ideogram-b252-list { list-style: var(--linear-b-ideogram-b252)}
+
+
+
+.linear-b-ideogram-b253::before, .linear-b-ideogram-b253-before::before{ content:var(--linear-b-ideogram-b253)}
+.linear-b-ideogram-b253-after::after{content:var(--linear-b-ideogram-b253)}
+.linear-b-ideogram-b253-both::after, .linear-b-ideogram-b253-both::before {content:var(--linear-b-ideogram-b253)}
+.linear-b-ideogram-b253-list { list-style: var(--linear-b-ideogram-b253)}
+
+
+
+.linear-b-ideogram-b254-dart::before, .linear-b-ideogram-b254-dart-before::before{ content:var(--linear-b-ideogram-b254-dart)}
+.linear-b-ideogram-b254-dart-after::after{content:var(--linear-b-ideogram-b254-dart)}
+.linear-b-ideogram-b254-dart-both::after, .linear-b-ideogram-b254-dart-both::before {content:var(--linear-b-ideogram-b254-dart)}
+.linear-b-ideogram-b254-dart-list { list-style: var(--linear-b-ideogram-b254-dart)}
+
+
+
+.linear-b-ideogram-b255::before, .linear-b-ideogram-b255-before::before{ content:var(--linear-b-ideogram-b255)}
+.linear-b-ideogram-b255-after::after{content:var(--linear-b-ideogram-b255)}
+.linear-b-ideogram-b255-both::after, .linear-b-ideogram-b255-both::before {content:var(--linear-b-ideogram-b255)}
+.linear-b-ideogram-b255-list { list-style: var(--linear-b-ideogram-b255)}
+
+
+
+.linear-b-ideogram-b256::before, .linear-b-ideogram-b256-before::before{ content:var(--linear-b-ideogram-b256)}
+.linear-b-ideogram-b256-after::after{content:var(--linear-b-ideogram-b256)}
+.linear-b-ideogram-b256-both::after, .linear-b-ideogram-b256-both::before {content:var(--linear-b-ideogram-b256)}
+.linear-b-ideogram-b256-list { list-style: var(--linear-b-ideogram-b256)}
+
+
+
+.linear-b-ideogram-b257::before, .linear-b-ideogram-b257-before::before{ content:var(--linear-b-ideogram-b257)}
+.linear-b-ideogram-b257-after::after{content:var(--linear-b-ideogram-b257)}
+.linear-b-ideogram-b257-both::after, .linear-b-ideogram-b257-both::before {content:var(--linear-b-ideogram-b257)}
+.linear-b-ideogram-b257-list { list-style: var(--linear-b-ideogram-b257)}
+
+
+
+.linear-b-ideogram-b258::before, .linear-b-ideogram-b258-before::before{ content:var(--linear-b-ideogram-b258)}
+.linear-b-ideogram-b258-after::after{content:var(--linear-b-ideogram-b258)}
+.linear-b-ideogram-b258-both::after, .linear-b-ideogram-b258-both::before {content:var(--linear-b-ideogram-b258)}
+.linear-b-ideogram-b258-list { list-style: var(--linear-b-ideogram-b258)}
+
+
+
+.linear-b-ideogram-b259::before, .linear-b-ideogram-b259-before::before{ content:var(--linear-b-ideogram-b259)}
+.linear-b-ideogram-b259-after::after{content:var(--linear-b-ideogram-b259)}
+.linear-b-ideogram-b259-both::after, .linear-b-ideogram-b259-both::before {content:var(--linear-b-ideogram-b259)}
+.linear-b-ideogram-b259-list { list-style: var(--linear-b-ideogram-b259)}
+
+
+
+.linear-b-ideogram-vessel-b155::before, .linear-b-ideogram-vessel-b155-before::before{ content:var(--linear-b-ideogram-vessel-b155)}
+.linear-b-ideogram-vessel-b155-after::after{content:var(--linear-b-ideogram-vessel-b155)}
+.linear-b-ideogram-vessel-b155-both::after, .linear-b-ideogram-vessel-b155-both::before {content:var(--linear-b-ideogram-vessel-b155)}
+.linear-b-ideogram-vessel-b155-list { list-style: var(--linear-b-ideogram-vessel-b155)}
+
+
+
+.linear-b-ideogram-vessel-b200::before, .linear-b-ideogram-vessel-b200-before::before{ content:var(--linear-b-ideogram-vessel-b200)}
+.linear-b-ideogram-vessel-b200-after::after{content:var(--linear-b-ideogram-vessel-b200)}
+.linear-b-ideogram-vessel-b200-both::after, .linear-b-ideogram-vessel-b200-both::before {content:var(--linear-b-ideogram-vessel-b200)}
+.linear-b-ideogram-vessel-b200-list { list-style: var(--linear-b-ideogram-vessel-b200)}
+
+
+
+.linear-b-ideogram-vessel-b201::before, .linear-b-ideogram-vessel-b201-before::before{ content:var(--linear-b-ideogram-vessel-b201)}
+.linear-b-ideogram-vessel-b201-after::after{content:var(--linear-b-ideogram-vessel-b201)}
+.linear-b-ideogram-vessel-b201-both::after, .linear-b-ideogram-vessel-b201-both::before {content:var(--linear-b-ideogram-vessel-b201)}
+.linear-b-ideogram-vessel-b201-list { list-style: var(--linear-b-ideogram-vessel-b201)}
+
+
+
+.linear-b-ideogram-vessel-b202::before, .linear-b-ideogram-vessel-b202-before::before{ content:var(--linear-b-ideogram-vessel-b202)}
+.linear-b-ideogram-vessel-b202-after::after{content:var(--linear-b-ideogram-vessel-b202)}
+.linear-b-ideogram-vessel-b202-both::after, .linear-b-ideogram-vessel-b202-both::before {content:var(--linear-b-ideogram-vessel-b202)}
+.linear-b-ideogram-vessel-b202-list { list-style: var(--linear-b-ideogram-vessel-b202)}
+
+
+
+.linear-b-ideogram-vessel-b203::before, .linear-b-ideogram-vessel-b203-before::before{ content:var(--linear-b-ideogram-vessel-b203)}
+.linear-b-ideogram-vessel-b203-after::after{content:var(--linear-b-ideogram-vessel-b203)}
+.linear-b-ideogram-vessel-b203-both::after, .linear-b-ideogram-vessel-b203-both::before {content:var(--linear-b-ideogram-vessel-b203)}
+.linear-b-ideogram-vessel-b203-list { list-style: var(--linear-b-ideogram-vessel-b203)}
+
+
+
+.linear-b-ideogram-vessel-b204::before, .linear-b-ideogram-vessel-b204-before::before{ content:var(--linear-b-ideogram-vessel-b204)}
+.linear-b-ideogram-vessel-b204-after::after{content:var(--linear-b-ideogram-vessel-b204)}
+.linear-b-ideogram-vessel-b204-both::after, .linear-b-ideogram-vessel-b204-both::before {content:var(--linear-b-ideogram-vessel-b204)}
+.linear-b-ideogram-vessel-b204-list { list-style: var(--linear-b-ideogram-vessel-b204)}
+
+
+
+.linear-b-ideogram-vessel-b205::before, .linear-b-ideogram-vessel-b205-before::before{ content:var(--linear-b-ideogram-vessel-b205)}
+.linear-b-ideogram-vessel-b205-after::after{content:var(--linear-b-ideogram-vessel-b205)}
+.linear-b-ideogram-vessel-b205-both::after, .linear-b-ideogram-vessel-b205-both::before {content:var(--linear-b-ideogram-vessel-b205)}
+.linear-b-ideogram-vessel-b205-list { list-style: var(--linear-b-ideogram-vessel-b205)}
+
+
+
+.linear-b-ideogram-vessel-b206::before, .linear-b-ideogram-vessel-b206-before::before{ content:var(--linear-b-ideogram-vessel-b206)}
+.linear-b-ideogram-vessel-b206-after::after{content:var(--linear-b-ideogram-vessel-b206)}
+.linear-b-ideogram-vessel-b206-both::after, .linear-b-ideogram-vessel-b206-both::before {content:var(--linear-b-ideogram-vessel-b206)}
+.linear-b-ideogram-vessel-b206-list { list-style: var(--linear-b-ideogram-vessel-b206)}
+
+
+
+.linear-b-ideogram-vessel-b207::before, .linear-b-ideogram-vessel-b207-before::before{ content:var(--linear-b-ideogram-vessel-b207)}
+.linear-b-ideogram-vessel-b207-after::after{content:var(--linear-b-ideogram-vessel-b207)}
+.linear-b-ideogram-vessel-b207-both::after, .linear-b-ideogram-vessel-b207-both::before {content:var(--linear-b-ideogram-vessel-b207)}
+.linear-b-ideogram-vessel-b207-list { list-style: var(--linear-b-ideogram-vessel-b207)}
+
+
+
+.linear-b-ideogram-vessel-b208::before, .linear-b-ideogram-vessel-b208-before::before{ content:var(--linear-b-ideogram-vessel-b208)}
+.linear-b-ideogram-vessel-b208-after::after{content:var(--linear-b-ideogram-vessel-b208)}
+.linear-b-ideogram-vessel-b208-both::after, .linear-b-ideogram-vessel-b208-both::before {content:var(--linear-b-ideogram-vessel-b208)}
+.linear-b-ideogram-vessel-b208-list { list-style: var(--linear-b-ideogram-vessel-b208)}
+
+
+
+.linear-b-ideogram-vessel-b209::before, .linear-b-ideogram-vessel-b209-before::before{ content:var(--linear-b-ideogram-vessel-b209)}
+.linear-b-ideogram-vessel-b209-after::after{content:var(--linear-b-ideogram-vessel-b209)}
+.linear-b-ideogram-vessel-b209-both::after, .linear-b-ideogram-vessel-b209-both::before {content:var(--linear-b-ideogram-vessel-b209)}
+.linear-b-ideogram-vessel-b209-list { list-style: var(--linear-b-ideogram-vessel-b209)}
+
+
+
+.linear-b-ideogram-vessel-b210::before, .linear-b-ideogram-vessel-b210-before::before{ content:var(--linear-b-ideogram-vessel-b210)}
+.linear-b-ideogram-vessel-b210-after::after{content:var(--linear-b-ideogram-vessel-b210)}
+.linear-b-ideogram-vessel-b210-both::after, .linear-b-ideogram-vessel-b210-both::before {content:var(--linear-b-ideogram-vessel-b210)}
+.linear-b-ideogram-vessel-b210-list { list-style: var(--linear-b-ideogram-vessel-b210)}
+
+
+
+.linear-b-ideogram-vessel-b211::before, .linear-b-ideogram-vessel-b211-before::before{ content:var(--linear-b-ideogram-vessel-b211)}
+.linear-b-ideogram-vessel-b211-after::after{content:var(--linear-b-ideogram-vessel-b211)}
+.linear-b-ideogram-vessel-b211-both::after, .linear-b-ideogram-vessel-b211-both::before {content:var(--linear-b-ideogram-vessel-b211)}
+.linear-b-ideogram-vessel-b211-list { list-style: var(--linear-b-ideogram-vessel-b211)}
+
+
+
+.linear-b-ideogram-vessel-b212::before, .linear-b-ideogram-vessel-b212-before::before{ content:var(--linear-b-ideogram-vessel-b212)}
+.linear-b-ideogram-vessel-b212-after::after{content:var(--linear-b-ideogram-vessel-b212)}
+.linear-b-ideogram-vessel-b212-both::after, .linear-b-ideogram-vessel-b212-both::before {content:var(--linear-b-ideogram-vessel-b212)}
+.linear-b-ideogram-vessel-b212-list { list-style: var(--linear-b-ideogram-vessel-b212)}
+
+
+
+.linear-b-ideogram-vessel-b213::before, .linear-b-ideogram-vessel-b213-before::before{ content:var(--linear-b-ideogram-vessel-b213)}
+.linear-b-ideogram-vessel-b213-after::after{content:var(--linear-b-ideogram-vessel-b213)}
+.linear-b-ideogram-vessel-b213-both::after, .linear-b-ideogram-vessel-b213-both::before {content:var(--linear-b-ideogram-vessel-b213)}
+.linear-b-ideogram-vessel-b213-list { list-style: var(--linear-b-ideogram-vessel-b213)}
+
+
+
+.linear-b-ideogram-vessel-b214::before, .linear-b-ideogram-vessel-b214-before::before{ content:var(--linear-b-ideogram-vessel-b214)}
+.linear-b-ideogram-vessel-b214-after::after{content:var(--linear-b-ideogram-vessel-b214)}
+.linear-b-ideogram-vessel-b214-both::after, .linear-b-ideogram-vessel-b214-both::before {content:var(--linear-b-ideogram-vessel-b214)}
+.linear-b-ideogram-vessel-b214-list { list-style: var(--linear-b-ideogram-vessel-b214)}
+
+
+
+.linear-b-ideogram-vessel-b215::before, .linear-b-ideogram-vessel-b215-before::before{ content:var(--linear-b-ideogram-vessel-b215)}
+.linear-b-ideogram-vessel-b215-after::after{content:var(--linear-b-ideogram-vessel-b215)}
+.linear-b-ideogram-vessel-b215-both::after, .linear-b-ideogram-vessel-b215-both::before {content:var(--linear-b-ideogram-vessel-b215)}
+.linear-b-ideogram-vessel-b215-list { list-style: var(--linear-b-ideogram-vessel-b215)}
+
+
+
+.linear-b-ideogram-vessel-b216::before, .linear-b-ideogram-vessel-b216-before::before{ content:var(--linear-b-ideogram-vessel-b216)}
+.linear-b-ideogram-vessel-b216-after::after{content:var(--linear-b-ideogram-vessel-b216)}
+.linear-b-ideogram-vessel-b216-both::after, .linear-b-ideogram-vessel-b216-both::before {content:var(--linear-b-ideogram-vessel-b216)}
+.linear-b-ideogram-vessel-b216-list { list-style: var(--linear-b-ideogram-vessel-b216)}
+
+
+
+.linear-b-ideogram-vessel-b217::before, .linear-b-ideogram-vessel-b217-before::before{ content:var(--linear-b-ideogram-vessel-b217)}
+.linear-b-ideogram-vessel-b217-after::after{content:var(--linear-b-ideogram-vessel-b217)}
+.linear-b-ideogram-vessel-b217-both::after, .linear-b-ideogram-vessel-b217-both::before {content:var(--linear-b-ideogram-vessel-b217)}
+.linear-b-ideogram-vessel-b217-list { list-style: var(--linear-b-ideogram-vessel-b217)}
+
+
+
+.linear-b-ideogram-vessel-b218::before, .linear-b-ideogram-vessel-b218-before::before{ content:var(--linear-b-ideogram-vessel-b218)}
+.linear-b-ideogram-vessel-b218-after::after{content:var(--linear-b-ideogram-vessel-b218)}
+.linear-b-ideogram-vessel-b218-both::after, .linear-b-ideogram-vessel-b218-both::before {content:var(--linear-b-ideogram-vessel-b218)}
+.linear-b-ideogram-vessel-b218-list { list-style: var(--linear-b-ideogram-vessel-b218)}
+
+
+
+.linear-b-ideogram-vessel-b219::before, .linear-b-ideogram-vessel-b219-before::before{ content:var(--linear-b-ideogram-vessel-b219)}
+.linear-b-ideogram-vessel-b219-after::after{content:var(--linear-b-ideogram-vessel-b219)}
+.linear-b-ideogram-vessel-b219-both::after, .linear-b-ideogram-vessel-b219-both::before {content:var(--linear-b-ideogram-vessel-b219)}
+.linear-b-ideogram-vessel-b219-list { list-style: var(--linear-b-ideogram-vessel-b219)}
+
+
+
+.linear-b-ideogram-vessel-b221::before, .linear-b-ideogram-vessel-b221-before::before{ content:var(--linear-b-ideogram-vessel-b221)}
+.linear-b-ideogram-vessel-b221-after::after{content:var(--linear-b-ideogram-vessel-b221)}
+.linear-b-ideogram-vessel-b221-both::after, .linear-b-ideogram-vessel-b221-both::before {content:var(--linear-b-ideogram-vessel-b221)}
+.linear-b-ideogram-vessel-b221-list { list-style: var(--linear-b-ideogram-vessel-b221)}
+
+
+
+.linear-b-ideogram-vessel-b222::before, .linear-b-ideogram-vessel-b222-before::before{ content:var(--linear-b-ideogram-vessel-b222)}
+.linear-b-ideogram-vessel-b222-after::after{content:var(--linear-b-ideogram-vessel-b222)}
+.linear-b-ideogram-vessel-b222-both::after, .linear-b-ideogram-vessel-b222-both::before {content:var(--linear-b-ideogram-vessel-b222)}
+.linear-b-ideogram-vessel-b222-list { list-style: var(--linear-b-ideogram-vessel-b222)}
+
+
+
+.linear-b-ideogram-vessel-b226::before, .linear-b-ideogram-vessel-b226-before::before{ content:var(--linear-b-ideogram-vessel-b226)}
+.linear-b-ideogram-vessel-b226-after::after{content:var(--linear-b-ideogram-vessel-b226)}
+.linear-b-ideogram-vessel-b226-both::after, .linear-b-ideogram-vessel-b226-both::before {content:var(--linear-b-ideogram-vessel-b226)}
+.linear-b-ideogram-vessel-b226-list { list-style: var(--linear-b-ideogram-vessel-b226)}
+
+
+
+.linear-b-ideogram-vessel-b227::before, .linear-b-ideogram-vessel-b227-before::before{ content:var(--linear-b-ideogram-vessel-b227)}
+.linear-b-ideogram-vessel-b227-after::after{content:var(--linear-b-ideogram-vessel-b227)}
+.linear-b-ideogram-vessel-b227-both::after, .linear-b-ideogram-vessel-b227-both::before {content:var(--linear-b-ideogram-vessel-b227)}
+.linear-b-ideogram-vessel-b227-list { list-style: var(--linear-b-ideogram-vessel-b227)}
+
+
+
+.linear-b-ideogram-vessel-b228::before, .linear-b-ideogram-vessel-b228-before::before{ content:var(--linear-b-ideogram-vessel-b228)}
+.linear-b-ideogram-vessel-b228-after::after{content:var(--linear-b-ideogram-vessel-b228)}
+.linear-b-ideogram-vessel-b228-both::after, .linear-b-ideogram-vessel-b228-both::before {content:var(--linear-b-ideogram-vessel-b228)}
+.linear-b-ideogram-vessel-b228-list { list-style: var(--linear-b-ideogram-vessel-b228)}
+
+
+
+.linear-b-ideogram-vessel-b229::before, .linear-b-ideogram-vessel-b229-before::before{ content:var(--linear-b-ideogram-vessel-b229)}
+.linear-b-ideogram-vessel-b229-after::after{content:var(--linear-b-ideogram-vessel-b229)}
+.linear-b-ideogram-vessel-b229-both::after, .linear-b-ideogram-vessel-b229-both::before {content:var(--linear-b-ideogram-vessel-b229)}
+.linear-b-ideogram-vessel-b229-list { list-style: var(--linear-b-ideogram-vessel-b229)}
+
+
+
+.linear-b-ideogram-vessel-b250::before, .linear-b-ideogram-vessel-b250-before::before{ content:var(--linear-b-ideogram-vessel-b250)}
+.linear-b-ideogram-vessel-b250-after::after{content:var(--linear-b-ideogram-vessel-b250)}
+.linear-b-ideogram-vessel-b250-both::after, .linear-b-ideogram-vessel-b250-both::before {content:var(--linear-b-ideogram-vessel-b250)}
+.linear-b-ideogram-vessel-b250-list { list-style: var(--linear-b-ideogram-vessel-b250)}
+
+
+
+.linear-b-ideogram-vessel-b305::before, .linear-b-ideogram-vessel-b305-before::before{ content:var(--linear-b-ideogram-vessel-b305)}
+.linear-b-ideogram-vessel-b305-after::after{content:var(--linear-b-ideogram-vessel-b305)}
+.linear-b-ideogram-vessel-b305-both::after, .linear-b-ideogram-vessel-b305-both::before {content:var(--linear-b-ideogram-vessel-b305)}
+.linear-b-ideogram-vessel-b305-list { list-style: var(--linear-b-ideogram-vessel-b305)}
+
+
+
+.linear-b-monogram-b127-kapo::before, .linear-b-monogram-b127-kapo-before::before{ content:var(--linear-b-monogram-b127-kapo)}
+.linear-b-monogram-b127-kapo-after::after{content:var(--linear-b-monogram-b127-kapo)}
+.linear-b-monogram-b127-kapo-both::after, .linear-b-monogram-b127-kapo-both::before {content:var(--linear-b-monogram-b127-kapo)}
+.linear-b-monogram-b127-kapo-list { list-style: var(--linear-b-monogram-b127-kapo)}
+
+
+
+.linear-b-monogram-b128-kanako::before, .linear-b-monogram-b128-kanako-before::before{ content:var(--linear-b-monogram-b128-kanako)}
+.linear-b-monogram-b128-kanako-after::after{content:var(--linear-b-monogram-b128-kanako)}
+.linear-b-monogram-b128-kanako-both::after, .linear-b-monogram-b128-kanako-both::before {content:var(--linear-b-monogram-b128-kanako)}
+.linear-b-monogram-b128-kanako-list { list-style: var(--linear-b-monogram-b128-kanako)}
+
+
+
+.linear-b-monogram-b133-arepa::before, .linear-b-monogram-b133-arepa-before::before{ content:var(--linear-b-monogram-b133-arepa)}
+.linear-b-monogram-b133-arepa-after::after{content:var(--linear-b-monogram-b133-arepa)}
+.linear-b-monogram-b133-arepa-both::after, .linear-b-monogram-b133-arepa-both::before {content:var(--linear-b-monogram-b133-arepa)}
+.linear-b-monogram-b133-arepa-list { list-style: var(--linear-b-monogram-b133-arepa)}
+
+
+
+.linear-b-monogram-b135-meri::before, .linear-b-monogram-b135-meri-before::before{ content:var(--linear-b-monogram-b135-meri)}
+.linear-b-monogram-b135-meri-after::after{content:var(--linear-b-monogram-b135-meri)}
+.linear-b-monogram-b135-meri-both::after, .linear-b-monogram-b135-meri-both::before {content:var(--linear-b-monogram-b135-meri)}
+.linear-b-monogram-b135-meri-list { list-style: var(--linear-b-monogram-b135-meri)}
+
+
+
+.linear-b-monogram-b156-turo2::before, .linear-b-monogram-b156-turo2-before::before{ content:var(--linear-b-monogram-b156-turo2)}
+.linear-b-monogram-b156-turo2-after::after{content:var(--linear-b-monogram-b156-turo2)}
+.linear-b-monogram-b156-turo2-both::after, .linear-b-monogram-b156-turo2-both::before {content:var(--linear-b-monogram-b156-turo2)}
+.linear-b-monogram-b156-turo2-list { list-style: var(--linear-b-monogram-b156-turo2)}
+
+
+
+.linear-b-monogram-b247-dipte::before, .linear-b-monogram-b247-dipte-before::before{ content:var(--linear-b-monogram-b247-dipte)}
+.linear-b-monogram-b247-dipte-after::after{content:var(--linear-b-monogram-b247-dipte)}
+.linear-b-monogram-b247-dipte-both::after, .linear-b-monogram-b247-dipte-both::before {content:var(--linear-b-monogram-b247-dipte)}
+.linear-b-monogram-b247-dipte-list { list-style: var(--linear-b-monogram-b247-dipte)}
+}
