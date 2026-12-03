@@ -74,16 +74,7 @@ if (Test-Path ../../keyframes/show.ps1) {
     ../../keyframes/show.ps1 -KeyframeDefinition $allKeyframes -SelectType Both
 }
 
-#region View Source
-"<details id='view-source'>"
-"<summary>View Source</summary>"
-"<pre><code class='language-powershell'>"
-[Web.HttpUtility]::HtmlEncode("$($MyInvocation.MyCommand.ScriptBlock)")
-"</code></pre>"
-"</details>"
-#endregion View Source
-
-
+/includes/viewSource -Command $MyInvocation.MyCommand
 
 Pop-Location
 
