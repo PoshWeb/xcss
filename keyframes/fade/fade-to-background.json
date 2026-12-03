@@ -1,8 +1,6 @@
-{
-  "fade-to-background": {
-    "to": {
-      "opacity": 1,
-      "color": "var(--background)"
-    }
+[
+  {
+    "opacity": 1,
+    "color": "var(--background)"
   }
-}
+]

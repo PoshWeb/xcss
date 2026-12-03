@@ -1,7 +1,7 @@
 @keyframes fade-from-white {
   from {
-    opacity: 0;
     color: var(--white);
+    opacity: 0;
   }
 }
 

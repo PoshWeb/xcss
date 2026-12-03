@@ -1,8 +1,6 @@
-{
-  "fade-to-green": {
-    "to": {
-      "opacity": 1,
-      "color": "var(--green)"
-    }
+[
+  {
+    "opacity": 1,
+    "color": "var(--green)"
   }
-}
+]

@@ -1,8 +1,6 @@
-{
-  "fade-to-blue": {
-    "to": {
-      "opacity": 1,
-      "color": "var(--blue)"
-    }
+[
+  {
+    "opacity": 1,
+    "color": "var(--blue)"
   }
-}
+]

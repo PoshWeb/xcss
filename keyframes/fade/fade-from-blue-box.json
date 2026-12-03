@@ -1,9 +1,7 @@
-{
-  "fade-from-blue-box": {
-    "from": {
-      "opacity": 0,
-      "color": "var(--blue)",
-      "background-color": "var(--blue)"
-    }
+[
+  {
+    "opacity": 0,
+    "color": "var(--blue)",
+    "background-color": "var(--blue)"
   }
-}
+]

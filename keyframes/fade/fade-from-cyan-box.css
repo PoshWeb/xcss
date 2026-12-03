@@ -1,8 +1,8 @@
 @keyframes fade-from-cyan-box {
   from {
-    opacity: 0;
-    color: var(--cyan);
     background-color: var(--cyan);
+    color: var(--cyan);
+    opacity: 0;
   }
 }
 

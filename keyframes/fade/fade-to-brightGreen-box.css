@@ -1,8 +1,8 @@
 @keyframes fade-to-brightGreen-box {
   to {
-    opacity: 1;
-    color: var(--brightGreen);
     background-color: var(--brightGreen);
+    color: var(--brightGreen);
+    opacity: 1;
   }
 }
 

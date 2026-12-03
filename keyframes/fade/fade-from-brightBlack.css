@@ -1,7 +1,7 @@
 @keyframes fade-from-brightBlack {
   from {
-    opacity: 0;
     color: var(--brightBlack);
+    opacity: 0;
   }
 }
 

@@ -1,9 +1,7 @@
-{
-  "fade-from-brightBlack-box": {
-    "from": {
-      "opacity": 0,
-      "color": "var(--brightBlack)",
-      "background-color": "var(--brightBlack)"
-    }
+[
+  {
+    "opacity": 0,
+    "color": "var(--brightBlack)",
+    "background-color": "var(--brightBlack)"
   }
-}
+]

@@ -1,8 +1,6 @@
-{
-  "fade-from-red": {
-    "from": {
-      "opacity": 0,
-      "color": "var(--red)"
-    }
+[
+  {
+    "opacity": 0,
+    "color": "var(--red)"
   }
-}
+]

@@ -1,8 +1,6 @@
-{
-  "fade-to-brightPurple": {
-    "to": {
-      "opacity": 1,
-      "color": "var(--brightPurple)"
-    }
+[
+  {
+    "opacity": 1,
+    "color": "var(--brightPurple)"
   }
-}
+]

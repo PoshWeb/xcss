@@ -1,7 +1,7 @@
 @keyframes fade-from-brightWhite {
   from {
-    opacity: 0;
     color: var(--brightWhite);
+    opacity: 0;
   }
 }
 

@@ -1,7 +1,7 @@
 @keyframes fade-from-background {
   from {
-    opacity: 0;
     color: var(--background);
+    opacity: 0;
   }
 }
 

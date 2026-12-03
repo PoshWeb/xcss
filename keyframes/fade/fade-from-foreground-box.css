@@ -1,8 +1,8 @@
 @keyframes fade-from-foreground-box {
   from {
-    opacity: 0;
-    color: var(--foreground);
     background-color: var(--foreground);
+    color: var(--foreground);
+    opacity: 0;
   }
 }
 

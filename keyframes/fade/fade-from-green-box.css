@@ -1,8 +1,8 @@
 @keyframes fade-from-green-box {
   from {
-    opacity: 0;
-    color: var(--green);
     background-color: var(--green);
+    color: var(--green);
+    opacity: 0;
   }
 }
 

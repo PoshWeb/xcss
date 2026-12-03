@@ -1,7 +1,7 @@
 @keyframes fade-from-cyan {
   from {
-    opacity: 0;
     color: var(--cyan);
+    opacity: 0;
   }
 }
 

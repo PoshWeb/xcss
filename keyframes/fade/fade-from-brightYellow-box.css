@@ -1,8 +1,8 @@
 @keyframes fade-from-brightYellow-box {
   from {
-    opacity: 0;
-    color: var(--brightYellow);
     background-color: var(--brightYellow);
+    color: var(--brightYellow);
+    opacity: 0;
   }
 }
 

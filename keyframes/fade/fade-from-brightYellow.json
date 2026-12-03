@@ -1,8 +1,6 @@
-{
-  "fade-from-brightYellow": {
-    "from": {
-      "opacity": 0,
-      "color": "var(--brightYellow)"
-    }
+[
+  {
+    "opacity": 0,
+    "color": "var(--brightYellow)"
   }
-}
+]

@@ -1,9 +1,7 @@
-{
-  "fade-from-brightGreen-box": {
-    "from": {
-      "opacity": 0,
-      "color": "var(--brightGreen)",
-      "background-color": "var(--brightGreen)"
-    }
+[
+  {
+    "opacity": 0,
+    "color": "var(--brightGreen)",
+    "background-color": "var(--brightGreen)"
   }
-}
+]

@@ -1,8 +1,6 @@
-{
-  "fade-to-purple": {
-    "to": {
-      "opacity": 1,
-      "color": "var(--purple)"
-    }
+[
+  {
+    "opacity": 1,
+    "color": "var(--purple)"
   }
-}
+]

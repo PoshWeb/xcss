@@ -1,8 +1,8 @@
 @keyframes fade-from-white-box {
   from {
-    opacity: 0;
-    color: var(--white);
     background-color: var(--white);
+    color: var(--white);
+    opacity: 0;
   }
 }
 

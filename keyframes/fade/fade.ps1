@@ -40,23 +40,22 @@ $myHelp.alertSet.alert.text |
 
 #region Generate Keyframes
 
-$keyframes = [Ordered]@{}
+$keyframes = @()
 
 # Classic fades first:
-foreach ($direction in 'in', 'out') {
+$keyframes += foreach ($direction in 'in', 'out') {
     $keyframeName = "fade", $direction -join '-'
     
     $toOpacity = if ($direction -eq 'in') { 1 } else { 0 }
     $fromOpacity = if ($direction -eq 'in') { 0 } else { 1 }
     
-    $keyframe = [Ordered]@{
+    [Ordered]@{
         $keyframeName=
             [Ordered]@{
                 "from"=@{opacity=$fromOpacity}
                 "to"=@{opacity=$toOpacity}                
             }
-    }
-    $keyframes[$keyframeName] = $keyframe[$keyframeName]
+    }    
 }
 
 $ColorOrder = @(
@@ -65,7 +64,7 @@ $ColorOrder = @(
             'brightBlack', 'brightRed', 'brightGreen', 'brightYellow', 'brightBlue', 'brightPurple', 'brightCyan', 'brightWhite'
 )
 
-foreach ($boxed in '', 'box') {
+$keyframes += foreach ($boxed in '', 'box') {
     foreach ($direction in 'from', 'to') {
         foreach ($color in $ColorOrder) {
             $keyframeName = "fade", $direction, $color, $boxed -ne '' -join '-'
@@ -87,30 +86,30 @@ foreach ($boxed in '', 'box') {
                 $fade.$keyframeName."$direction".'background-color' = "var(--$color)"
             }
                         
-            $keyframes[$keyframeName] = $fade[$keyframeName]
+            $fade
         }   
     }
 }
 #endregion Generate Keyframes
 
 #region Export Keyframes
-#Now that we have all of our keyframes calculated, let's make them into CSS and JSON.
-$jsonKeyframes = $keyframes | ConvertTo-Json -Depth 5
-$jsonKeyframes > "./$myName.json"
-$cssKeyframes = Get-CssKeyframe -Keyframe $keyframes 
+# Now that we have all of our keyframes calculated,
+# let's make them into CSS and JSON.
+$cssKeyframes = $keyframes | Get-CssKeyframe 
 $cssKeyframes > "./$myName.css"
-
-foreach ($animationName in $keyframes.Keys) {
-    $keyframe = [Ordered]@{$animationName=$keyframes[$animationName]}
-    $keyframe | ConvertTo-Json -Depth 5 > "./$animationName.json"
+$allKeyframes = [Ordered]@{}
+foreach ($keyframe in $keyframes) {
+    $animationName = @($keyframe.Keys)[0]
+    $keyframe | Get-CssKeyframe -OutputType json > "./$animationName.json"
     $keyframe | Get-CssKeyframe > "./$animationName.css"
+    $allKeyframes[$animationName] = $keyframe
 }
+$keyframes | Get-CssKeyframe -OutputType json > "./$myName.json"
 #endregion Export Keyframes
 
 "<style>$cssKeyframes</style>"
-
 if (Test-Path ../../keyframes/show.ps1) {
-    ../../keyframes/show.ps1 -KeyframeDefinition $keyframes -SelectType Both
+    ../../keyframes/show.ps1 -KeyframeDefinition $allKeyframes -SelectType Both
 }
 
 #region View Source

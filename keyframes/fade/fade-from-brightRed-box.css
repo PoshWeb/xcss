@@ -1,8 +1,8 @@
 @keyframes fade-from-brightRed-box {
   from {
-    opacity: 0;
-    color: var(--brightRed);
     background-color: var(--brightRed);
+    color: var(--brightRed);
+    opacity: 0;
   }
 }
 
