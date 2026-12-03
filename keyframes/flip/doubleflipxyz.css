@@ -1,8 +1,0 @@
-@keyframes doubleflipxyz {
-  to {
-    transform: rotateX(360deg) rotateY(360180deg) rotateZ(360180deg);
-  }
-}
-
-.doubleflipxyz { animation-name: doubleflipxyz; }
-

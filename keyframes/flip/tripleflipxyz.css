@@ -1,8 +1,0 @@
-@keyframes tripleflipxyz {
-  to {
-    transform: rotateX(540deg) rotateY(540180deg) rotateZ(540180deg);
-  }
-}
-
-.tripleflipxyz { animation-name: tripleflipxyz; }
-

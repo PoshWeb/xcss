@@ -64,16 +64,6 @@
       "transform": "rotateZ(360180deg)"
     }
   ],
-  "doubleflipxy": [
-    {
-      "transform": "rotateX(360deg) rotateY(360180deg)"
-    }
-  ],
-  "doubleflipxyz": [
-    {
-      "transform": "rotateX(360deg) rotateY(360180deg) rotateZ(360180deg)"
-    }
-  ],
   "doublebackflipx": [
     {
       "transform": "rotateX(-360deg)"
@@ -87,16 +77,6 @@
   "doublebackflipz": [
     {
       "transform": "rotateZ(-360180deg)"
-    }
-  ],
-  "doublebackflipxy": [
-    {
-      "transform": "rotateX(-360deg) rotateY(-360180deg)"
-    }
-  ],
-  "doublebackflipxyz": [
-    {
-      "transform": "rotateX(-360deg) rotateY(-360180deg) rotateZ(-360180deg)"
     }
   ],
   "tripleflipx": [
@@ -114,16 +94,6 @@
       "transform": "rotateZ(540180deg)"
     }
   ],
-  "tripleflipxy": [
-    {
-      "transform": "rotateX(540deg) rotateY(540180deg)"
-    }
-  ],
-  "tripleflipxyz": [
-    {
-      "transform": "rotateX(540deg) rotateY(540180deg) rotateZ(540180deg)"
-    }
-  ],
   "triplebackflipx": [
     {
       "transform": "rotateX(-540deg)"
@@ -137,16 +107,6 @@
   "triplebackflipz": [
     {
       "transform": "rotateZ(-540180deg)"
-    }
-  ],
-  "triplebackflipxy": [
-    {
-      "transform": "rotateX(-540deg) rotateY(-540180deg)"
-    }
-  ],
-  "triplebackflipxyz": [
-    {
-      "transform": "rotateX(-540deg) rotateY(-540180deg) rotateZ(-540180deg)"
     }
   ]
 }

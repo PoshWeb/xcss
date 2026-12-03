@@ -43,7 +43,14 @@ $keyframes = @(
             default { 180 }
         }
         foreach ($direction in '', 'back') {
-            foreach ($axis in 'x', 'y', 'z', 'xy', 'xyz') {            
+            foreach ($axis in 'x', 'y', 'z', 'xy', 'xyz') { 
+
+                # If we are flipping on more than one axis
+                # multiple flips will look too hectic
+                if ($axis.Length -gt 1 -and $flipCount) {
+                    # and should be skipped
+                    continue
+                }           
                 $keyframeName = "${FlipCount}${direction}flip", $axis -join ''
                 $sign = if ($direction -eq 'back') { '-'} else {''}
                 @{
