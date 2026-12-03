@@ -35,29 +35,39 @@ $myHelp.alertSet.alert.text |
 
 
 #region Generate Keyframes
-$keyframes = @(foreach ($direction in '', 'back') {
-    foreach ($axis in 'x', 'y', 'z', 'xy', 'xyz') {
-        $keyframeName = "${direction}flip", $axis -join ''
-        $sign = if ($direction -eq 'back') { '-'} else {''}
-        @{
-            $keyframeName = @{
-                "to" = @{
-                    "transform" = @(
-                        if ($axis -match 'x') {
-                            "rotateX(${sign}180deg)"
+$keyframes = @(
+    foreach ($flipCount in '', 'double', 'triple') {
+        $degrees = switch ($flipCount) {
+            double { 360 }
+            triple { 540 }
+            default { 180 }
+        }
+        foreach ($direction in '', 'back') {
+            foreach ($axis in 'x', 'y', 'z', 'xy', 'xyz') {            
+                $keyframeName = "${FlipCount}${direction}flip", $axis -join ''
+                $sign = if ($direction -eq 'back') { '-'} else {''}
+                @{
+                    $keyframeName = @{
+                        "to" = @{
+                            "transform" = @(
+                                if ($axis -match 'x') {
+                                    "rotateX(${sign}${degrees}deg)"
+                                }
+                                if ($axis -match 'y') {
+                                    "rotateY(${sign}${degrees}180deg)"
+                                }
+                                if ($axis -match 'z') {
+                                    "rotateZ(${sign}${degrees}180deg)"
+                                }
+                            ) -join ' '
                         }
-                        if ($axis -match 'y') {
-                            "rotateY(${sign}180deg)"
-                        }
-                        if ($axis -match 'z') {
-                            "rotateZ(${sign}180deg)"
-                        }
-                    ) -join ' '                
-                }
+                    }
+                }                                
             }
-        }                                
+        }
     }
-})
+    
+)
 #endregion Generate Keyframes
 
 #region Export Keyframes

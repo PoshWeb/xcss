@@ -1,0 +1,8 @@
+@keyframes doublebackflipy {
+  to {
+    transform: rotateY(-360180deg);
+  }
+}
+
+.doublebackflipy { animation-name: doublebackflipy; }
+

@@ -1,0 +1,8 @@
+@keyframes tripleflipx {
+  to {
+    transform: rotateX(540deg);
+  }
+}
+
+.tripleflipx { animation-name: tripleflipx; }
+

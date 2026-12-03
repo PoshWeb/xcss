@@ -1,0 +1,8 @@
+@keyframes doublebackflipx {
+  to {
+    transform: rotateX(-360deg);
+  }
+}
+
+.doublebackflipx { animation-name: doublebackflipx; }
+

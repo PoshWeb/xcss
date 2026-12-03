@@ -1,0 +1,8 @@
+@keyframes tripleflipz {
+  to {
+    transform: rotateZ(540180deg);
+  }
+}
+
+.tripleflipz { animation-name: tripleflipz; }
+

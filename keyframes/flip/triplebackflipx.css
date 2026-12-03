@@ -1,0 +1,8 @@
+@keyframes triplebackflipx {
+  to {
+    transform: rotateX(-540deg);
+  }
+}
+
+.triplebackflipx { animation-name: triplebackflipx; }
+

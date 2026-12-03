@@ -1,0 +1,8 @@
+@keyframes tripleflipy {
+  to {
+    transform: rotateY(540180deg);
+  }
+}
+
+.tripleflipy { animation-name: tripleflipy; }
+

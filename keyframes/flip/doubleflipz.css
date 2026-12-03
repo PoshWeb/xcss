@@ -1,0 +1,8 @@
+@keyframes doubleflipz {
+  to {
+    transform: rotateZ(360180deg);
+  }
+}
+
+.doubleflipz { animation-name: doubleflipz; }
+

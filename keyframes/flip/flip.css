@@ -8,7 +8,7 @@
 
 @keyframes flipy {
   to {
-    transform: rotateY(180deg);
+    transform: rotateY(180180deg);
   }
 }
 
@@ -16,7 +16,7 @@
 
 @keyframes flipz {
   to {
-    transform: rotateZ(180deg);
+    transform: rotateZ(180180deg);
   }
 }
 
@@ -24,7 +24,7 @@
 
 @keyframes flipxy {
   to {
-    transform: rotateX(180deg) rotateY(180deg);
+    transform: rotateX(180deg) rotateY(180180deg);
   }
 }
 
@@ -32,7 +32,7 @@
 
 @keyframes flipxyz {
   to {
-    transform: rotateX(180deg) rotateY(180deg) rotateZ(180deg);
+    transform: rotateX(180deg) rotateY(180180deg) rotateZ(180180deg);
   }
 }
 
@@ -48,7 +48,7 @@
 
 @keyframes backflipy {
   to {
-    transform: rotateY(-180deg);
+    transform: rotateY(-180180deg);
   }
 }
 
@@ -56,7 +56,7 @@
 
 @keyframes backflipz {
   to {
-    transform: rotateZ(-180deg);
+    transform: rotateZ(-180180deg);
   }
 }
 
@@ -64,7 +64,7 @@
 
 @keyframes backflipxy {
   to {
-    transform: rotateX(-180deg) rotateY(-180deg);
+    transform: rotateX(-180deg) rotateY(-180180deg);
   }
 }
 
@@ -72,9 +72,169 @@
 
 @keyframes backflipxyz {
   to {
-    transform: rotateX(-180deg) rotateY(-180deg) rotateZ(-180deg);
+    transform: rotateX(-180deg) rotateY(-180180deg) rotateZ(-180180deg);
   }
 }
 
 .backflipxyz { animation-name: backflipxyz; }
+
+@keyframes doubleflipx {
+  to {
+    transform: rotateX(360deg);
+  }
+}
+
+.doubleflipx { animation-name: doubleflipx; }
+
+@keyframes doubleflipy {
+  to {
+    transform: rotateY(360180deg);
+  }
+}
+
+.doubleflipy { animation-name: doubleflipy; }
+
+@keyframes doubleflipz {
+  to {
+    transform: rotateZ(360180deg);
+  }
+}
+
+.doubleflipz { animation-name: doubleflipz; }
+
+@keyframes doubleflipxy {
+  to {
+    transform: rotateX(360deg) rotateY(360180deg);
+  }
+}
+
+.doubleflipxy { animation-name: doubleflipxy; }
+
+@keyframes doubleflipxyz {
+  to {
+    transform: rotateX(360deg) rotateY(360180deg) rotateZ(360180deg);
+  }
+}
+
+.doubleflipxyz { animation-name: doubleflipxyz; }
+
+@keyframes doublebackflipx {
+  to {
+    transform: rotateX(-360deg);
+  }
+}
+
+.doublebackflipx { animation-name: doublebackflipx; }
+
+@keyframes doublebackflipy {
+  to {
+    transform: rotateY(-360180deg);
+  }
+}
+
+.doublebackflipy { animation-name: doublebackflipy; }
+
+@keyframes doublebackflipz {
+  to {
+    transform: rotateZ(-360180deg);
+  }
+}
+
+.doublebackflipz { animation-name: doublebackflipz; }
+
+@keyframes doublebackflipxy {
+  to {
+    transform: rotateX(-360deg) rotateY(-360180deg);
+  }
+}
+
+.doublebackflipxy { animation-name: doublebackflipxy; }
+
+@keyframes doublebackflipxyz {
+  to {
+    transform: rotateX(-360deg) rotateY(-360180deg) rotateZ(-360180deg);
+  }
+}
+
+.doublebackflipxyz { animation-name: doublebackflipxyz; }
+
+@keyframes tripleflipx {
+  to {
+    transform: rotateX(540deg);
+  }
+}
+
+.tripleflipx { animation-name: tripleflipx; }
+
+@keyframes tripleflipy {
+  to {
+    transform: rotateY(540180deg);
+  }
+}
+
+.tripleflipy { animation-name: tripleflipy; }
+
+@keyframes tripleflipz {
+  to {
+    transform: rotateZ(540180deg);
+  }
+}
+
+.tripleflipz { animation-name: tripleflipz; }
+
+@keyframes tripleflipxy {
+  to {
+    transform: rotateX(540deg) rotateY(540180deg);
+  }
+}
+
+.tripleflipxy { animation-name: tripleflipxy; }
+
+@keyframes tripleflipxyz {
+  to {
+    transform: rotateX(540deg) rotateY(540180deg) rotateZ(540180deg);
+  }
+}
+
+.tripleflipxyz { animation-name: tripleflipxyz; }
+
+@keyframes triplebackflipx {
+  to {
+    transform: rotateX(-540deg);
+  }
+}
+
+.triplebackflipx { animation-name: triplebackflipx; }
+
+@keyframes triplebackflipy {
+  to {
+    transform: rotateY(-540180deg);
+  }
+}
+
+.triplebackflipy { animation-name: triplebackflipy; }
+
+@keyframes triplebackflipz {
+  to {
+    transform: rotateZ(-540180deg);
+  }
+}
+
+.triplebackflipz { animation-name: triplebackflipz; }
+
+@keyframes triplebackflipxy {
+  to {
+    transform: rotateX(-540deg) rotateY(-540180deg);
+  }
+}
+
+.triplebackflipxy { animation-name: triplebackflipxy; }
+
+@keyframes triplebackflipxyz {
+  to {
+    transform: rotateX(-540deg) rotateY(-540180deg) rotateZ(-540180deg);
+  }
+}
+
+.triplebackflipxyz { animation-name: triplebackflipxyz; }
 

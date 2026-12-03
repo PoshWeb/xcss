@@ -6,22 +6,22 @@
   ],
   "flipy": [
     {
-      "transform": "rotateY(180deg)"
+      "transform": "rotateY(180180deg)"
     }
   ],
   "flipz": [
     {
-      "transform": "rotateZ(180deg)"
+      "transform": "rotateZ(180180deg)"
     }
   ],
   "flipxy": [
     {
-      "transform": "rotateX(180deg) rotateY(180deg)"
+      "transform": "rotateX(180deg) rotateY(180180deg)"
     }
   ],
   "flipxyz": [
     {
-      "transform": "rotateX(180deg) rotateY(180deg) rotateZ(180deg)"
+      "transform": "rotateX(180deg) rotateY(180180deg) rotateZ(180180deg)"
     }
   ],
   "backflipx": [
@@ -31,22 +31,122 @@
   ],
   "backflipy": [
     {
-      "transform": "rotateY(-180deg)"
+      "transform": "rotateY(-180180deg)"
     }
   ],
   "backflipz": [
     {
-      "transform": "rotateZ(-180deg)"
+      "transform": "rotateZ(-180180deg)"
     }
   ],
   "backflipxy": [
     {
-      "transform": "rotateX(-180deg) rotateY(-180deg)"
+      "transform": "rotateX(-180deg) rotateY(-180180deg)"
     }
   ],
   "backflipxyz": [
     {
-      "transform": "rotateX(-180deg) rotateY(-180deg) rotateZ(-180deg)"
+      "transform": "rotateX(-180deg) rotateY(-180180deg) rotateZ(-180180deg)"
+    }
+  ],
+  "doubleflipx": [
+    {
+      "transform": "rotateX(360deg)"
+    }
+  ],
+  "doubleflipy": [
+    {
+      "transform": "rotateY(360180deg)"
+    }
+  ],
+  "doubleflipz": [
+    {
+      "transform": "rotateZ(360180deg)"
+    }
+  ],
+  "doubleflipxy": [
+    {
+      "transform": "rotateX(360deg) rotateY(360180deg)"
+    }
+  ],
+  "doubleflipxyz": [
+    {
+      "transform": "rotateX(360deg) rotateY(360180deg) rotateZ(360180deg)"
+    }
+  ],
+  "doublebackflipx": [
+    {
+      "transform": "rotateX(-360deg)"
+    }
+  ],
+  "doublebackflipy": [
+    {
+      "transform": "rotateY(-360180deg)"
+    }
+  ],
+  "doublebackflipz": [
+    {
+      "transform": "rotateZ(-360180deg)"
+    }
+  ],
+  "doublebackflipxy": [
+    {
+      "transform": "rotateX(-360deg) rotateY(-360180deg)"
+    }
+  ],
+  "doublebackflipxyz": [
+    {
+      "transform": "rotateX(-360deg) rotateY(-360180deg) rotateZ(-360180deg)"
+    }
+  ],
+  "tripleflipx": [
+    {
+      "transform": "rotateX(540deg)"
+    }
+  ],
+  "tripleflipy": [
+    {
+      "transform": "rotateY(540180deg)"
+    }
+  ],
+  "tripleflipz": [
+    {
+      "transform": "rotateZ(540180deg)"
+    }
+  ],
+  "tripleflipxy": [
+    {
+      "transform": "rotateX(540deg) rotateY(540180deg)"
+    }
+  ],
+  "tripleflipxyz": [
+    {
+      "transform": "rotateX(540deg) rotateY(540180deg) rotateZ(540180deg)"
+    }
+  ],
+  "triplebackflipx": [
+    {
+      "transform": "rotateX(-540deg)"
+    }
+  ],
+  "triplebackflipy": [
+    {
+      "transform": "rotateY(-540180deg)"
+    }
+  ],
+  "triplebackflipz": [
+    {
+      "transform": "rotateZ(-540180deg)"
+    }
+  ],
+  "triplebackflipxy": [
+    {
+      "transform": "rotateX(-540deg) rotateY(-540180deg)"
+    }
+  ],
+  "triplebackflipxyz": [
+    {
+      "transform": "rotateX(-540deg) rotateY(-540180deg) rotateZ(-540180deg)"
     }
   ]
 }

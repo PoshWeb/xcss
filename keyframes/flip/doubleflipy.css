@@ -1,0 +1,8 @@
+@keyframes doubleflipy {
+  to {
+    transform: rotateY(360180deg);
+  }
+}
+
+.doubleflipy { animation-name: doubleflipy; }
+

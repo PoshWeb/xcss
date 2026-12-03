@@ -1,6 +1,6 @@
 @keyframes flipxy {
   to {
-    transform: rotateX(180deg) rotateY(180deg);
+    transform: rotateX(180deg) rotateY(180180deg);
   }
 }
 
