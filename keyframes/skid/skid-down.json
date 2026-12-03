@@ -1,0 +1,12 @@
+[
+  {
+    "transform": "skewY(0deg)"
+  },
+  {
+    "transform": "skewY(30deg)",
+    "offset": 0.2
+  },
+  {
+    "transform": "skewY(0deg)"
+  }
+]

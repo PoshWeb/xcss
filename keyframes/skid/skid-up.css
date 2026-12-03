@@ -1,0 +1,11 @@
+@keyframes skid-up {
+  0%,100% {
+    transform: skewY(0deg);
+  }
+  20% {
+    transform: skewY(-30deg);
+  }
+}
+
+.skid-up { animation-name: skid-up; }
+

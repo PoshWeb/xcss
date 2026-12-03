@@ -1,0 +1,50 @@
+{
+  "skid-left": [
+    {
+      "transform": "skewX(0deg)"
+    },
+    {
+      "transform": "skewX(30deg)",
+      "offset": 0.2
+    },
+    {
+      "transform": "skewX(0deg)"
+    }
+  ],
+  "skid-right": [
+    {
+      "transform": "skewX(0deg)"
+    },
+    {
+      "transform": "skewX(-30deg)",
+      "offset": 0.2
+    },
+    {
+      "transform": "skewX(0deg)"
+    }
+  ],
+  "skid-up": [
+    {
+      "transform": "skewY(0deg)"
+    },
+    {
+      "transform": "skewY(-30deg)",
+      "offset": 0.2
+    },
+    {
+      "transform": "skewY(0deg)"
+    }
+  ],
+  "skid-down": [
+    {
+      "transform": "skewY(0deg)"
+    },
+    {
+      "transform": "skewY(30deg)",
+      "offset": 0.2
+    },
+    {
+      "transform": "skewY(0deg)"
+    }
+  ]
+}

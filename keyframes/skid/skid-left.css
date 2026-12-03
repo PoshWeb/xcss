@@ -1,0 +1,11 @@
+@keyframes skid-left {
+  0%,100% {
+    transform: skewX(0deg);
+  }
+  20% {
+    transform: skewX(30deg);
+  }
+}
+
+.skid-left { animation-name: skid-left; }
+
